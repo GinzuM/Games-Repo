@@ -1,0 +1,130 @@
+# Listas, aprendizado e build (128)
+
+- [electron/electron](https://github.com/electron/electron) — 124431⭐ · C++ — Empacotar jogo web como app desktop (Chromium).
+- [tauri-apps/tauri](https://github.com/tauri-apps/tauri) — 113907⭐ · Rust — Empacotar jogo web como app desktop leve.
+- [microsoft/TypeScript](https://github.com/microsoft/TypeScript) — 112105⭐ · Go — JS com tipos; projeto grande de jogo sem quebrar.
+- [microsoft/playwright](https://github.com/microsoft/playwright) — 102979⭐ · TypeScript — Testar jogo no navegador automatizado (screenshot, clique, multiplayer).
+- [vitejs/vite](https://github.com/vitejs/vite) — 84581⭐ · TypeScript — Build/dev server rápido; padrão atual p/ jogo web.
+- [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) — 62278⭐ · Dart — Lista curada de bibliotecas e ferramentas Flutter
+- [docker/awesome-compose](https://github.com/docker/awesome-compose) — 46877⭐ · HTML — Exemplos prontos de stacks com Docker Compose
+- [babel/babel](https://github.com/babel/babel) — 44091⭐ · TypeScript — Compilador para JavaScript moderno
+- [evanw/esbuild](https://github.com/evanw/esbuild) — 40266⭐ · Go — Bundler web extremamente rápido
+- [jondot/awesome-react-native](https://github.com/jondot/awesome-react-native) — 35718⭐ — Lista focada de componentes e ferramentas de React Native
+- [tastejs/todomvc](https://github.com/tastejs/todomvc) — 28975⭐ · JavaScript — Mesmo app Todo implementado em vários frameworks para comparar sintaxe e arquitetura.
+- [sdras/awesome-actions](https://github.com/sdras/awesome-actions) — 28541⭐ — Lista curada de actions úteis para GitHub Actions
+- [alexpate/awesome-design-systems](https://github.com/alexpate/awesome-design-systems) — 26592⭐ — Coleção focada de design systems reais.
+- [microsoft/typescript-go](https://github.com/microsoft/typescript-go) — 26009⭐ · Go — Port nativo do compilador TypeScript em Go, build muito mais rápido.
+- [zhanymkanov/fastapi-best-practices](https://github.com/zhanymkanov/fastapi-best-practices) — 18417⭐ — Convenções e boas práticas reais de FastAPI
+- [ionic-team/capacitor](https://github.com/ionic-team/capacitor) — 17318⭐ · TypeScript — Empacotar jogo web como app Android/iOS.
+- [vitejs/awesome-vite](https://github.com/vitejs/awesome-vite) — 17314⭐ · JavaScript — Lista curada de plugins e recursos do Vite
+- [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — 16805⭐ · Python — Skills de agente de IA para Godot, Unity, Unreal, Bevy, Phaser e three.js; ajuda a prototipar e refinar jogo com playtest.
+- [terkelg/awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding) — 15754⭐ · HTML — Lista de creative coding, arte generativa e interação; referência de efeito e visual para jogo.
+- [webrtc/samples](https://github.com/webrtc/samples) — 14645⭐ · JavaScript — Demos e exemplos oficiais de WebRTC
+- [rolldown/rolldown](https://github.com/rolldown/rolldown) — 14182⭐ · Rust — Bundler rápido em Rust compatível com a API do Rollup.
+- [FormidableLabs/webpack-dashboard](https://github.com/FormidableLabs/webpack-dashboard) — 13940⭐ · JavaScript — Dashboard de CLI para o dev server do webpack
+- [nestjs/awesome-nestjs](https://github.com/nestjs/awesome-nestjs) — 13226⭐ — Recursos curados do ecossistema NestJS.
+- [Unity-Technologies/UnityCsReference](https://github.com/Unity-Technologies/UnityCsReference) — 13115⭐ · C# — Código C# de referência do Unity p/ estudar API.
+- [humiaozuzu/awesome-flask](https://github.com/humiaozuzu/awesome-flask) — 12816⭐ — Lista curada de recursos e plugins Flask
+- [JoeyDeVries/LearnOpenGL](https://github.com/JoeyDeVries/LearnOpenGL) — 12722⭐ · C++ — O tutorial clássico de OpenGL/render 3D.
+- [madd86/awesome-system-design](https://github.com/madd86/awesome-system-design) — 12691⭐ — Recursos curados de arquitetura e sistemas distribuídos
+- [ansible/ansible-examples](https://github.com/ansible/ansible-examples) — 12062⭐ · Shell — Exemplos iniciais de playbooks Ansible para automação de servidores.
+- [gibbok/typescript-book](https://github.com/gibbok/typescript-book) — 10366⭐ · TypeScript — Livro conciso e gratuito de TypeScript
+- [davidfowl/AspNetCoreDiagnosticScenarios](https://github.com/davidfowl/AspNetCoreDiagnosticScenarios) — 8508⭐ · C# — Exemplos de padrões quebrados e diagnóstico em ASP.NET Core
+- [tauri-apps/awesome-tauri](https://github.com/tauri-apps/awesome-tauri) — 8227⭐ — Lista curada de apps e plugins Tauri
+- [webpack/webpack-dev-server](https://github.com/webpack/webpack-dev-server) — 7850⭐ · JavaScript — Servidor de desenvolvimento do webpack com recarregamento no navegador.
+- [htdt/godogen](https://github.com/htdt/godogen) — 7769⭐ · Python — Skills para agentes de código construírem jogos e cenas renderizáveis por engine; fluxo de produção assistida por IA.
+- [jlfwong/speedscope](https://github.com/jlfwong/speedscope) — 6796⭐ · TypeScript — Visualizador de profile de performance; achar onde o jogo está gastando CPU e travando.
+- [godotengine/godot-docs](https://github.com/godotengine/godot-docs) — 6000⭐ · reStructuredText — Documentação oficial do Godot.
+- [dockersamples/example-voting-app](https://github.com/dockersamples/example-voting-app) — 5879⭐ · C# — Exemplo de app distribuído em vários contêineres Docker
+- [kornelski/pngquant](https://github.com/kornelski/pngquant) — 5794⭐ · C — Compressor de PNG com perda para otimizar imagens
+- [PerryTS/perry](https://github.com/PerryTS/perry) — 5268⭐ · Rust — Compila TypeScript direto para executável nativo.
+- [gfxfundamentals/webgl-fundamentals](https://github.com/gfxfundamentals/webgl-fundamentals) — 5037⭐ · HTML — WebGL explicado do zero, sem mágica.
+- [pythonguis/pythonguis-examples](https://github.com/pythonguis/pythonguis-examples) — 4658⭐ · Python — Exemplos de apps desktop Python com vários toolkits de GUI
+- [hepengwei/visualization-collection](https://github.com/hepengwei/visualization-collection) — 4601⭐ · TypeScript — Coleção com centenas de exemplos de efeito visual front-end: CSS, Canvas e Three.js para garimpar ideia de efeito.
+- [gmh5225/awesome-game-security](https://github.com/gmh5225/awesome-game-security) — 3840⭐ · Python — Lista de segurança em jogos: anti-cheat, proteção de cliente e servidor para jogo online.
+- [dawdle-deer/awesome-learn-gamedev](https://github.com/dawdle-deer/awesome-learn-gamedev) — 3658⭐ — Coleção curada de recursos para aprender desenvolvimento de jogos.
+- [unjs/unplugin](https://github.com/unjs/unplugin) — 3619⭐ · TypeScript — Sistema de plugins unificado para Vite, Rollup, Webpack e esbuild
+- [privatenumber/esbuild-loader](https://github.com/privatenumber/esbuild-loader) — 3597⭐ · TypeScript — Acelera o webpack usando esbuild
+- [open-telemetry/opentelemetry-demo](https://github.com/open-telemetry/opentelemetry-demo) — 3505⭐ · TypeScript — Exemplo realista de sistema distribuído instrumentado com OpenTelemetry
+- [michelpereira/awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games) — 3501⭐ — Jogos open-source p/ estudar código de verdade.
+- [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games) — 3397⭐ · Python — Lista de jogos descompilados, source ports e remakes de engine; estudar código de jogo clássico.
+- [matschik/component-party.dev](https://github.com/matschik/component-party.dev) — 3349⭐ · TypeScript — Compara frameworks JS lado a lado pela sintaxe e recursos de componentes.
+- [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev) — 3288⭐ — Lista gigante de recursos gratuitos p/ fazer jogo.
+- [immersive-web/webxr](https://github.com/immersive-web/webxr) — 3170⭐ · Bikeshed — Especificação oficial da WebXR Device API; referência para VR/AR no navegador.
+- [webpack/postcss-loader](https://github.com/webpack/postcss-loader) — 2839⭐ · JavaScript — Loader PostCSS para webpack
+- [rollup/awesome](https://github.com/rollup/awesome) — 2711⭐ — Lista curada de plugins e recursos Rollup
+- [jsuarezruiz/awesome-dotnet-maui](https://github.com/jsuarezruiz/awesome-dotnet-maui) — 2672⭐ — Lista curada de bibliotecas e recursos .NET MAUI
+- [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) — 2656⭐ — Coleção de jogos e mundos 3D web jogáveis com previews; repertório de exemplos para estudar.
+- [luruke/awesome-casestudy](https://github.com/luruke/awesome-casestudy) — 2625⭐ — Lista curada de estudos de caso técnicos de WebGL e desenvolvimento criativo.
+- [nature-of-code/noc-examples-processing](https://github.com/nature-of-code/noc-examples-processing) — 2583⭐ · Processing — Física, agentes e sistemas naturais em código (Nature of Code).
+- [roninoss/create-expo-stack](https://github.com/roninoss/create-expo-stack) — 2576⭐ · TypeScript — CLI p/ criar app React Native/Expo já com opção de backend Firebase ou Supabase.
+- [ykob/sketch-threejs](https://github.com/ykob/sketch-threejs) — 2550⭐ · JavaScript — Coleção de sketches interativos em three.js; garimpar efeito visual e técnica de render para reaproveitar.
+- [mattvh/jekyllthemes](https://github.com/mattvh/jekyllthemes) — 2331⭐ · CSS — Diretório de temas para blogs Jekyll
+- [MarcSkovMadsen/awesome-streamlit](https://github.com/MarcSkovMadsen/awesome-streamlit) — 2281⭐ · HTML — Recursos e exemplos do Streamlit
+- [csstools/postcss-preset-env](https://github.com/csstools/postcss-preset-env) — 2186⭐ · CSS — Converte CSS moderno para navegadores antigos
+- [michelpereira/awesome-games-of-coding](https://github.com/michelpereira/awesome-games-of-coding) — 2184⭐ — Lista curada de jogos que ensinam programação; referência de game design educativo e mecânicas de código.
+- [mobxjs/awesome-mobx](https://github.com/mobxjs/awesome-mobx) — 2179⭐ — Lista curada do ecossistema MobX
+- [zingchart/awesome-charting](https://github.com/zingchart/awesome-charting) — 2125⭐ — Lista curada de bibliotecas de gráficos e dataviz
+- [brabadu/awesome-fonts](https://github.com/brabadu/awesome-fonts) — 2123⭐ — Lista curada de fontes e ferramentas tipográficas
+- [Caerind/AwesomeCppGameDev](https://github.com/Caerind/AwesomeCppGameDev) — 2106⭐ · Markdown — Lista curada de bibliotecas e recursos C++ para desenvolvimento de jogos.
+- [mikbry/awesome-webgpu](https://github.com/mikbry/awesome-webgpu) — 2033⭐ — Lista curada do ecossistema WebGPU: bibliotecas, exemplos e recursos.
+- [Elanis/web-to-desktop-framework-comparison](https://github.com/Elanis/web-to-desktop-framework-comparison) — 2008⭐ · JavaScript — Comparação objetiva de frameworks desktop web.
+- [hstcscolor/awesome-gameserver-cn](https://github.com/hstcscolor/awesome-gameserver-cn) — 1978⭐ — Lista de recursos de servidor de jogo (em chinês); referência de backend multiplayer.
+- [jonschlinkert/markdown-toc](https://github.com/jonschlinkert/markdown-toc) — 1758⭐ · JavaScript — Gera sumário de arquivos Markdown
+- [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) — 1754⭐ — Recursos curados do ecossistema Vuetify
+- [radek-sprta/awesome-game-remakes](https://github.com/radek-sprta/awesome-game-remakes) — 1658⭐ — Lista mantida de remakes open-source de jogos para estudar código de gênero clássico.
+- [mxschmitt/awesome-playwright](https://github.com/mxschmitt/awesome-playwright) — 1640⭐ — Ferramentas e recursos curados do Playwright
+- [JesseTG/awesome-qt](https://github.com/JesseTG/awesome-qt) — 1632⭐ — Lista focada de ferramentas e bibliotecas do ecossistema Qt.
+- [sjfricke/awesome-webgl](https://github.com/sjfricke/awesome-webgl) — 1553⭐ — Lista curada de WebGL: libs, exemplos e tutoriais.
+- [stevinz/awesome-game-engine-dev](https://github.com/stevinz/awesome-game-engine-dev) — 1479⭐ — Lista de recursos para desenvolver engine de jogo.
+- [godotengine/godot-proposals](https://github.com/godotengine/godot-proposals) — 1473⭐ — Propostas e discussão de recursos do Godot.
+- [Yuan-ManX/ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools) — 1447⭐ · JavaScript — Hub de ferramentas de IA para game dev: imagem, textura, shader, modelo 3D, animação, áudio e voz.
+- [puxiao/threejs-tutorial](https://github.com/puxiao/threejs-tutorial) — 1342⭐ — Tutorial completo de Three.js (em chinês) para estudar render 3D web passo a passo.
+- [PyHAT-stack/awesome-python-htmx](https://github.com/PyHAT-stack/awesome-python-htmx) — 1334⭐ — Lista curada de desenvolvimento web Python com htmx
+- [marukrap/RoguelikeDevResources](https://github.com/marukrap/RoguelikeDevResources) — 1326⭐ — Lista curada de recursos para desenvolver roguelike.
+- [Siilwyn/awesome-pixel-art](https://github.com/Siilwyn/awesome-pixel-art) — 1312⭐ — Lista curada de tudo sobre pixel art: ferramenta, tutorial, paleta e referência.
+- [sturobson/Awesome-Design-Tokens](https://github.com/sturobson/Awesome-Design-Tokens) — 1298⭐ — Recursos curados sobre design tokens
+- [yrgo/awesome-educational-games](https://github.com/yrgo/awesome-educational-games) — 1219⭐ — Lista de jogos educativos para aprender editor, linguagem e programação jogando.
+- [PostHog/posthog.com](https://github.com/PostHog/posthog.com) — 1209⭐ · TypeScript — Documentação e handbook do PostHog
+- [hzoo/awesome-gametalks](https://github.com/hzoo/awesome-gametalks) — 1194⭐ — Lista curada de palestras de desenvolvimento e design de jogos para estudar com quem faz.
+- [bestofjs/javascript-risingstars](https://github.com/bestofjs/javascript-risingstars) — 1186⭐ · Astro — Panorama anual do ecossistema JavaScript e frontend
+- [OTFCG/Awesome-Game-Analysis](https://github.com/OTFCG/Awesome-Game-Analysis) — 1182⭐ · Python — Coleção de recursos de análise técnica de videogames para estudar como jogos funcionam.
+- [xiaoiver/infinite-canvas-tutorial](https://github.com/xiaoiver/infinite-canvas-tutorial) — 1129⭐ · TypeScript — Tutorial de canvas infinito; base para editor, mapa ou mundo 2D navegável.
+- [simoninithomas/awesome-ai-tools-for-game-dev](https://github.com/simoninithomas/awesome-ai-tools-for-game-dev) — 1077⭐ — Lista curada de ferramentas de IA para desenvolvedores de jogos.
+- [webgpu/webgpufundamentals](https://github.com/webgpu/webgpufundamentals) — 1070⭐ · HTML — WebGPU explicado do zero com exemplos; aprender a API gráfica nova do navegador.
+- [spookylukey/django-htmx-patterns](https://github.com/spookylukey/django-htmx-patterns) — 1070⭐ · JavaScript — Padrões Django + htmx com código de exemplo completo
+- [stefanjudis/tiny-helpers](https://github.com/stefanjudis/tiny-helpers) — 1047⭐ · Nunjucks — Coleção de ferramentas web úteis para desenvolvimento
+- [egoist/esbuild-register](https://github.com/egoist/esbuild-register) — 1012⭐ · TypeScript — Transpila JSX, TypeScript e ESNext na hora usando esbuild.
+- [preactjs/awesome-preact](https://github.com/preactjs/awesome-preact) — 1010⭐ — Lista curada do ecossistema Preact
+- [proyecto26/awesome-jsgames](https://github.com/proyecto26/awesome-jsgames) — 1001⭐ — Lista curada de jogos em JavaScript para estudar e jogar.
+- [matt-auckland/retro-css](https://github.com/matt-auckland/retro-css) — 963⭐ — Lista de frameworks CSS retrô p/ UI com cara de console antigo.
+- [module-federation/vite](https://github.com/module-federation/vite) — 908⭐ · TypeScript — Plugin Vite para Module Federation, microfrontends compartilhando código.
+- [gkjohnson/threejs-sandbox](https://github.com/gkjohnson/threejs-sandbox) — 875⭐ · Roff — Experimentos e extensões do Three.js de um dos principais contribuidores do ecossistema.
+- [Swatinem/rollup-plugin-dts](https://github.com/Swatinem/rollup-plugin-dts) — 873⭐ · TypeScript — Gera arquivos de tipos .d.ts no build com Rollup
+- [looeee/discoverthreejs-site](https://github.com/looeee/discoverthreejs-site) — 841⭐ · JavaScript — Site e código do livro Discover three.js; aprender Three.js com exemplos.
+- [mattpocock/xstate-catalogue](https://github.com/mattpocock/xstate-catalogue) — 835⭐ · TypeScript — Catálogo interativo de máquinas de estado XState bem projetadas.
+- [javafx-maven-plugin/javafx-maven-plugin](https://github.com/javafx-maven-plugin/javafx-maven-plugin) — 830⭐ · Java — Plugin Maven para build de apps JavaFX
+- [dragonir/threejs-odessey](https://github.com/dragonir/threejs-odessey) — 764⭐ · JavaScript — Projeto de curso avançado de Three.js/WebGL com exemplos práticos de técnicas visuais.
+- [postcss/gulp-postcss](https://github.com/postcss/gulp-postcss) — 762⭐ · JavaScript — Processar CSS com PostCSS no Gulp
+- [a7ul/esbuild-node-tsc](https://github.com/a7ul/esbuild-node-tsc) — 696⭐ · JavaScript — Build rápido de projetos Node TypeScript com esbuild
+- [ritwickdey/vscode-live-sass-compiler](https://github.com/ritwickdey/vscode-live-sass-compiler) — 647⭐ · TypeScript — Compila Sass/SCSS em tempo real no VS Code com live reload.
+- [eliemichel/LearnWebGPU](https://github.com/eliemichel/LearnWebGPU) — 643⭐ · C++ — Guia para usar WebGPU em aplicações gráficas nativas em C++.
+- [egoist/rollup-plugin-esbuild](https://github.com/egoist/rollup-plugin-esbuild) — 640⭐ · TypeScript — Usa esbuild dentro do Rollup
+- [uheartbeast/youtube-tutorials](https://github.com/uheartbeast/youtube-tutorials) — 628⭐ · GDScript — Tutoriais de God/GameMaker com código.
+- [scssphp/scssphp](https://github.com/scssphp/scssphp) — 626⭐ · PHP — Compilador SCSS em PHP
+- [droptheplot/awesome-phoenix](https://github.com/droptheplot/awesome-phoenix) — 617⭐ · Elixir — Lista curada de apps e recursos Phoenix
+- [pradel/create-react-app-esbuild](https://github.com/pradel/create-react-app-esbuild) — 559⭐ · JavaScript — Usa esbuild no Create React App p/ compilar mais rápido
+- [hjlld/LearningWebGPU](https://github.com/hjlld/LearningWebGPU) — 557⭐ · TypeScript — Tutoriais de WebGPU com WGSL e GLSL/SPIR-V; aprender a API gráfica nova do navegador.
+- [raghur/mermaid-filter](https://github.com/raghur/mermaid-filter) — 551⭐ · JavaScript — Filtro Pandoc para renderizar diagramas Mermaid em documentos Markdown.
+- [samdauwe/webgpu-native-examples](https://github.com/samdauwe/webgpu-native-examples) — 539⭐ · C — Exemplos em C de renderização e computação em WebGPU nativo.
+- [DioxusLabs/example-projects](https://github.com/DioxusLabs/example-projects) — 527⭐ · Rust — Projetos de exemplo de interfaces em Rust com Dioxus
+- [FatehAK/vite-plugin-image-optimizer](https://github.com/FatehAK/vite-plugin-image-optimizer) — 521⭐ · TypeScript — Otimiza imagens do build Vite com Sharp e SVGO
+- [playcanvas/awesome-playcanvas](https://github.com/playcanvas/awesome-playcanvas) — 512⭐ — Lista curada de assets e recursos de PlayCanvas para garimpar exemplo e ferramenta da engine.
+- [liveviews/liveviews](https://github.com/liveviews/liveviews) — 504⭐ — Lista de equivalentes ao Phoenix LiveView em outras linguagens
+- [mikeroyal/Game-Console-Dev-Guide](https://github.com/mikeroyal/Game-Console-Dev-Guide) — 362⭐ · C++ — Guia de desenvolvimento p/ Xbox Series, PS5, Switch e Steam Deck com Unreal/Unity/Godot.
+- [Bozar/GodotRoguelikeTutorial](https://github.com/Bozar/GodotRoguelikeTutorial) — 279⭐ · GDScript — Guia passo a passo para construir um roguelike no Godot.
+- [ABelliqueux/nolibgs_hello_worlds](https://github.com/ABelliqueux/nolibgs_hello_worlds) — 217⭐ · C — Exemplos básicos de programação PS1 (PsyQ sem libgs); estudar homebrew e render retrô.
+- [psx-spx/psx-spx.github.io](https://github.com/psx-spx/psx-spx.github.io) — 177⭐ · Awk — Referência técnica do hardware original do PlayStation; base para homebrew e para emular o visual PS1 com fidelidade.
+- [wh0am1-dev/pico8-api](https://github.com/wh0am1-dev/pico8-api) — 156⭐ · HTML — Documentação organizada da API do PICO-8, console de fantasia retrô.
+- [harismuneer/Awesome-Python-Games](https://github.com/harismuneer/Awesome-Python-Games) — 135⭐ · Python — Coleção de jogos interativos em Python para aprender programando: exemplos pequenos e legíveis de mecânica.
+- [justxor/awesome-decomp-games-ru](https://github.com/justxor/awesome-decomp-games-ru) — 120⭐ · Python — Catálogo de descompilações, recompilações e ports nativos de jogos clássicos para PC, mobile e navegador.

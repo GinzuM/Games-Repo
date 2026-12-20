@@ -1,0 +1,70 @@
+# Procedural, IA e pathfinding (68)
+
+- [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) — 38251⭐ · C++ — Tracking de corpo/mão/rosto em tempo real (controle por câmera).
+- [mxgmn/WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) — 25649⭐ · C# — WFC original; referência p/ geração procedural de nível/cidade.
+- [tensorflow/tfjs](https://github.com/tensorflow/tfjs) — 19157⭐ · TypeScript — Machine learning no navegador (visão, pose, classificação).
+- [BrainJS/brain.js](https://github.com/BrainJS/brain.js) — 14849⭐ · TypeScript — Rede neural simples em JS (NPC que aprende padrão).
+- [qiao/PathFinding.js](https://github.com/qiao/PathFinding.js) — 8735⭐ · JavaScript — Algoritmos de pathfinding em grade (A*, Dijkstra, JPS).
+- [mxgmn/MarkovJunior](https://github.com/mxgmn/MarkovJunior) — 8674⭐ · C# — Linguagem probabilística de geração procedural por padrões e restrições, com 153 exemplos: mapa, nível e textura gerados por regra.
+- [ml5js/ml5-library](https://github.com/ml5js/ml5-library) — 6579⭐ · JavaScript — ML amigável p/ criativo: pose, mão, rosto, som.
+- [BehaviorTree/BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) — 4344⭐ · C++ — Behavior tree C++ robusta p/ IA de NPC.
+- [bitbrain/beehave](https://github.com/bitbrain/beehave) — 3353⭐ · GDScript — Behavior tree de IA p/ NPCs no Godot.
+- [limbonaut/limboai](https://github.com/limbonaut/limboai) — 3207⭐ · C++ — Behavior trees e máquinas de estado para Godot 4; IA de inimigo e NPC no editor.
+- [Tencent/behaviac](https://github.com/Tencent/behaviac) — 3055⭐ · C# — Framework de IA de jogo com behavior tree, máquina de estados e HTN, com ferramenta de design.
+- [ondras/rot.js](https://github.com/ondras/rot.js) — 2742⭐ · JavaScript — Toolkit roguelike: mapa procedural, FOV, pathfinding, RNG.
+- [mapbox/delaunator](https://github.com/mapbox/delaunator) — 2655⭐ · JavaScript — Triangulação Delaunay rapidíssima (mapa, terreno, malha).
+- [LingDong-/fishdraw](https://github.com/LingDong-/fishdraw) — 2570⭐ · JavaScript — Desenhos de peixes gerados proceduralmente; exemplo charmoso de geração procedural de criatura/sprite.
+- [galaxykate/tracery](https://github.com/galaxykate/tracery) — 2228⭐ · JavaScript — Gramática geradora de texto: nome, diálogo e quest procedural.
+- [davidbau/seedrandom](https://github.com/davidbau/seedrandom) — 2132⭐ · JavaScript — Aleatório com seed reproduzível (mesmo mundo p/ todos).
+- [prettymuchbryce/easystarjs](https://github.com/prettymuchbryce/easystarjs) — 1939⭐ · JavaScript — A* assíncrono p/ grade 2D (NPC andando no tilemap).
+- [jwagner/simplex-noise.js](https://github.com/jwagner/simplex-noise.js) — 1860⭐ · TypeScript — Ruído simplex rápido; terreno, nuvem, variação procedural.
+- [amethyst/bracket-lib](https://github.com/amethyst/bracket-lib) — 1695⭐ · Rust — Toolkit Rust para roguelike: mapa, FOV, pathfinding e render em terminal/2D.
+- [YGYOOO/WorldX](https://github.com/YGYOOO/WorldX) — 1668⭐ · TypeScript — Mundo dirigido por IA a partir de uma frase: gera mapas e personagens e simula histórias; referência de mundo/NPC autônomo.
+- [AsPJT/DungeonTemplateLibrary](https://github.com/AsPJT/DungeonTemplateLibrary) — 1474⭐ · C++ — Recursos e geração procedural de terreno e masmorra para roguelike.
+- [donmccurdy/three-pathfinding](https://github.com/donmccurdy/three-pathfinding) — 1384⭐ · JavaScript — Pathfinding em navmesh p/ Three.js.
+- [pravj/geopattern](https://github.com/pravj/geopattern) — 1287⭐ · Go — Gera padrões de imagem generativos a partir de texto; fundos e texturas procedurais.
+- [ashblue/fluid-behavior-tree](https://github.com/ashblue/fluid-behavior-tree) — 1191⭐ · C# — Behavior trees para Unity com API fluente em código.
+- [Sollimann/bonsai](https://github.com/Sollimann/bonsai) — 1118⭐ · Rust — Behavior trees determinísticas em Rust (com bindings Python) p/ IA de NPC.
+- [friggog/tree-gen](https://github.com/friggog/tree-gen) — 981⭐ · Python — Geração procedural de árvores no Blender; vegetação de cenário sem modelar uma a uma.
+- [trekhleb/self-parking-car-evolution](https://github.com/trekhleb/self-parking-car-evolution) — 766⭐ · TypeScript — Carro que aprende a estacionar com algoritmo genético; exemplo de IA evolutiva para NPC e veículo.
+- [SebLague/Pathfinding](https://github.com/SebLague/Pathfinding) — 709⭐ · C# — A* explicado com código e visualização.
+- [FaronBracy/RogueSharp](https://github.com/FaronBracy/RogueSharp) — 637⭐ · C# — Biblioteca .NET de geração de mapa, pathfinding e campo de visão para roguelike e jogo 2D em grade (inspirada no libtcod).
+- [PhiloLabs/fable51-worlds](https://github.com/PhiloLabs/fable51-worlds) — 537⭐ · JavaScript — Mundos gerados via código; referência de geração procedural de cenário/mundo.
+- [linkdd/aitoolkit](https://github.com/linkdd/aitoolkit) — 533⭐ · C++ — Toolkit para dar cérebro/comportamento a NPCs.
+- [kchapelier/wavefunctioncollapse](https://github.com/kchapelier/wavefunctioncollapse) — 529⭐ · JavaScript — Wave Function Collapse em JS: gerar mapa/fase por regras de tile.
+- [quabug/EntitiesBT](https://github.com/quabug/EntitiesBT) — 497⭐ · C# — Behavior tree para Unity ECS/DOTS; IA de NPC em arquitetura de entidades.
+- [Tw1ddle/MarkovNameGenerator](https://github.com/Tw1ddle/MarkovNameGenerator) — 472⭐ · JavaScript — Gerador procedural de nomes e palavras com cadeia de Markov; nome de NPC, cidade e item.
+- [redblobgames/mapgen2](https://github.com/redblobgames/mapgen2) — 456⭐ · JavaScript — Gerador de mapa procedural comentado (Red Blob Games).
+- [behavior3/behavior3js](https://github.com/behavior3/behavior3js) — 430⭐ · JavaScript — Behavior tree p/ IA de NPC/inimigo.
+- [chengmarc/minecraft-citygen](https://github.com/chengmarc/minecraft-citygen) — 415⭐ · Python — Gera uma cidade inteira a partir das suas construções no Minecraft.
+- [honzaap/Pathfinding](https://github.com/honzaap/Pathfinding) — 412⭐ · JavaScript — Pathfinding sobre mapa real em qualquer lugar do mundo; rota de NPC/unidade em mapa de verdade.
+- [mikewesthad/navmesh](https://github.com/mikewesthad/navmesh) — 381⭐ · JavaScript — Pathfinding com navmesh em JS, com wrappers para Phaser; NPC andando pelo cenário 2D.
+- [Azgaar/Armoria](https://github.com/Azgaar/Armoria) — 373⭐ · JavaScript — Gerador e editor de heráldica; brasão procedural para reino, guilda e facção de RPG.
+- [LingDong-/ndwfc](https://github.com/LingDong-/ndwfc) — 343⭐ · JavaScript — Wave Function Collapse N-dimensional com canvas infinito; gerar mapa e padrão procedural por regra.
+- [StarKnightt/jungle-trail](https://github.com/StarKnightt/jungle-trail) — 327⭐ · JavaScript — Selva em primeira pessoa 100% procedural em Three.js, sem asset externo: textura, malha e som gerados em código.
+- [PrismarineJS/mineflayer-pathfinder](https://github.com/PrismarineJS/mineflayer-pathfinder) — 319⭐ · JavaScript — Pathfinding que leva bot do ponto A ao B em mundo voxel; base para NPC que navega em terreno 3D em blocos.
+- [paulofmandown/rotLove](https://github.com/paulofmandown/rotLove) — 292⭐ · Lua — Toolkit roguelike para LÖVE/Lua (port do rot.js): mapa procedural, FOV e pathfinding.
+- [Zengkailin/parametric-topdown-pixel-architecture](https://github.com/Zengkailin/parametric-topdown-pixel-architecture) — 291⭐ · JavaScript — Ferramenta web que renderiza arquitetura 3D paramétrica como pixel art top-down 2D.
+- [AkiKurisu/AkiBT](https://github.com/AkiKurisu/AkiBT) — 269⭐ · C# — Editor visual de behavior tree para Unity com GraphView.
+- [xcoding1024/behavior3editor](https://github.com/xcoding1024/behavior3editor) — 267⭐ · TypeScript — Editor de behavior tree web; desenhar IA de NPC em grafo e exportar.
+- [kchapelier/poisson-disk-sampling](https://github.com/kchapelier/poisson-disk-sampling) — 256⭐ · JavaScript — Amostragem Poisson disk p/ espalhar objetos/árvores sem sobreposição.
+- [arvidsson/BrainTree](https://github.com/arvidsson/BrainTree) — 246⭐ · C++ — Behavior tree C++ em um header só p/ IA de NPC.
+- [marukrap/ProceduralMapGenerator](https://github.com/marukrap/ProceduralMapGenerator) — 225⭐ · C++ — Gerador procedural de mapa para roguelike em C++.
+- [randovania/randovania](https://github.com/randovania/randovania) — 223⭐ · Python — Plataforma de randomizer para vários jogos; referência de embaralhar itens/mundo com lógica de progressão.
+- [kagenash1/godot-behavior-tree](https://github.com/kagenash1/godot-behavior-tree) — 219⭐ · GDScript — Plugin de behavior tree p/ IA de NPC no Godot.
+- [yantra-core/Labyrinthos.js](https://github.com/yantra-core/Labyrinthos.js) — 206⭐ · JavaScript — Gerador procedural de labirintos, terrenos e biomas em JavaScript com API simples.
+- [Rubonnek/quest-manager](https://github.com/Rubonnek/quest-manager) — 202⭐ · GDScript — Sistema de gerenciamento de quests para Godot.
+- [Sollimann/Dstar-lite-pathplanner](https://github.com/Sollimann/Dstar-lite-pathplanner) — 198⭐ · Python — Implementação Python do algoritmo D* Lite de replanejamento de caminho.
+- [pruttned/owl-bt](https://github.com/pruttned/owl-bt) — 187⭐ · JavaScript — Editor visual de behavior trees estilo Unreal p/ IA de NPC.
+- [yurkth/astraea](https://github.com/yurkth/astraea) — 177⭐ · JavaScript — Gerador procedural de planeta inspirado em Planetarium.
+- [shun126/DungeonGenerator](https://github.com/shun126/DungeonGenerator) — 173⭐ · C++ — Plugin Unreal 5 que gera dungeon 3D procedural com minimapa e missões.
+- [Al-Asl/AutoLevel](https://github.com/Al-Asl/AutoLevel) — 152⭐ · C# — Gerador procedural gratuito de fases para Unity.
+- [nikkorn/mistreevous](https://github.com/nikkorn/mistreevous) — 150⭐ · TypeScript — Construir e executar behaviour trees em JavaScript/TypeScript.
+- [kietran99/BehaviorTree](https://github.com/kietran99/BehaviorTree) — 147⭐ · C# — Editor visual de behavior tree p/ criar IA no Unity.
+- [xcoding1024/behavior3lua](https://github.com/xcoding1024/behavior3lua) — 145⭐ · Lua — Behavior tree em Lua p/ IA de inimigos e NPCs.
+- [don-tnowe/godot-worldmap-builder](https://github.com/don-tnowe/godot-worldmap-builder) — 144⭐ · GDScript — Construtor de árvore de habilidades e tela de seleção de fases no Godot 4.
+- [SnoringCatGames/surfacer](https://github.com/SnoringCatGames/surfacer) — 119⭐ — IA e pathfinding para platformer 2D em Godot.
+- [active-logic/activelogic-cs](https://github.com/active-logic/activelogic-cs) — 112⭐ · C# — Behavior trees e lógica de decisão em C# p/ IA de jogo.
+- [SilenceSu/Easy3dNav](https://github.com/SilenceSu/Easy3dNav) — 65⭐ · Java — Componente Java de pathfinding 3D com NavMesh (recast4j) para servidor: NPC achando caminho no servidor.
+- [mpewsey/ManiaMap](https://github.com/mpewsey/ManiaMap) — 60⭐ · C# — Geração procedural de mapa estilo metroidvania (salas conectadas).
+- [mpewsey/ManiaMap.Unity](https://github.com/mpewsey/ManiaMap.Unity) — 45⭐ · C# — Geração procedural de mapas estilo metroidvania para Unity.

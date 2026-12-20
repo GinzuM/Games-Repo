@@ -1,0 +1,400 @@
+# Backend, hosting e APIs (398)
+
+- [vercel/next.js](https://github.com/vercel/next.js) — 144078⭐ · JavaScript — Framework React full-stack p/ site do jogo, páginas, API routes e deploy na Vercel.
+- [fastapi/fastapi](https://github.com/fastapi/fastapi) — 105588⭐ · Python — Framework Python rápido para APIs REST com validação e docs automáticas.
+- [gin-gonic/gin](https://github.com/gin-gonic/gin) — 89764⭐ · Go — Framework HTTP rápido em Go para APIs REST
+- [laravel/laravel](https://github.com/laravel/laravel) — 85553⭐ · Blade — Framework PHP completo para aplicações web.
+- [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) — 82021⭐ · Java — Framework Java para aplicações e serviços prontos para produção
+- [caddyserver/caddy](https://github.com/caddyserver/caddy) — 80275⭐ · Go — Servidor web rápido com HTTPS automático, ótimo reverse proxy
+- [elastic/elasticsearch](https://github.com/elastic/elasticsearch) — 79621⭐ · Java — Motor de busca distribuído e RESTful
+- [redis/redis](https://github.com/redis/redis) — 78096⭐ · C — Cache e banco em memória rápido para dados em tempo real
+- [nestjs/nest](https://github.com/nestjs/nest) — 77298⭐ · TypeScript — Framework Node estruturado p/ backend grande.
+- [pallets/flask](https://github.com/pallets/flask) — 73691⭐ · Python — Microframework Python simples para aplicações e APIs web.
+- [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) — 69989⭐ · C — Processamento de áudio e vídeo: converter, cortar e transmitir
+- [coollabsio/coolify](https://github.com/coollabsio/coolify) — 68497⭐ · PHP — Deploy self-hosted de site/API/banco num servidor seu.
+- [minio/minio](https://github.com/minio/minio) — 61227⭐ · Go — Storage S3 self-hosted p/ asset/save.
+- [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) — 60270⭐ · Rust — Motor de busca rápido via API para sites e apps
+- [prisma/orm](https://github.com/prisma/orm) — 47830⭐ · TypeScript — ORM TypeScript p/ banco do jogo (contas, ranking, save) com queries tipadas em vez de SQL cru.
+- [serverless/serverless](https://github.com/serverless/serverless) — 46933⭐ · JavaScript — Framework serverless p/ subir funções de backend do jogo (AWS Lambda e outros) sem servidor fixo.
+- [grpc/grpc](https://github.com/grpc/grpc) — 45506⭐ · C++ — RPC de alta performance entre serviços, com clientes em várias linguagens
+- [colinhacks/zod](https://github.com/colinhacks/zod) — 44630⭐ · TypeScript — Validação de dados/schema; nunca confiar no cliente.
+- [Kong/kong](https://github.com/Kong/kong) — 44517⭐ · Lua — API gateway p/ proteger backend do jogo com autenticação, rate limit e roteamento.
+- [PostHog/posthog](https://github.com/PostHog/posthog) — 41668⭐ · Python — Analytics de produto open-source (funil, retenção).
+- [gofiber/fiber](https://github.com/gofiber/fiber) — 41114⭐ · Go — Framework web rápido em Go.
+- [trpc/trpc](https://github.com/trpc/trpc) — 41020⭐ · TypeScript — API tipada de ponta a ponta sem escrever schema REST.
+- [umami-software/umami](https://github.com/umami-software/umami) — 40911⭐ · TypeScript — Analytics web privacy-first self-hosted ou cloud: tráfego, comportamento e conversão do site do jogo sem cookies.
+- [pingcap/tidb](https://github.com/pingcap/tidb) — 40845⭐ · Go — Banco de dados distribuído compatível com MySQL, com transações ACID e busca vetorial, p/ backend de jogo que cresce.
+- [directus/directus](https://github.com/directus/directus) — 39013⭐ · TypeScript — Backend headless que transforma o banco em CMS e APIs
+- [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) — 38584⭐ · C# — Framework web multiplataforma da Microsoft.
+- [fastify/fastify](https://github.com/fastify/fastify) — 37537⭐ · JavaScript — Framework Node rápido p/ API/servidor de jogo.
+- [rustfs/rustfs](https://github.com/rustfs/rustfs) — 37414⭐ · Rust — Storage de objetos compatível com S3 e self-hosted, para guardar assets, saves e uploads do jogo.
+- [typeorm/typeorm](https://github.com/typeorm/typeorm) — 36704⭐ · TypeScript — ORM TypeScript/Node p/ contas, ranking e saves em Postgres, MySQL ou SQLite.
+- [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) — 36693⭐ · Go — Storage distribuído compatível com S3 para guardar assets, saves e uploads do jogo em escala.
+- [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) — 36616⭐ · TypeScript — ORM TypeScript leve e type-safe p/ Postgres/MySQL/SQLite; camada de banco do servidor do jogo.
+- [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) — 35082⭐ · JavaScript — Interface simples para gerenciar proxies reversos Nginx em Docker.
+- [nginx/nginx](https://github.com/nginx/nginx) — 34555⭐ · C — Servidor web e proxy reverso.
+- [apache/kafka](https://github.com/apache/kafka) — 34518⭐ · Java — Streaming de eventos distribuído em larga escala
+- [honojs/hono](https://github.com/honojs/hono) — 33488⭐ · TypeScript — Framework web leve p/ edge/serverless (API do jogo).
+- [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) — 33452⭐ · Rust — Banco documento-grafo distribuído p/ web em tempo real; alternativa p/ estado e dados do jogo.
+- [lovell/sharp](https://github.com/lovell/sharp) — 32940⭐ · JavaScript — Redimensionar e converter imagens rápido no Node.js
+- [vercel/swr](https://github.com/vercel/swr) — 32502⭐ · TypeScript — Hooks React de busca/cache de dados; ranking, perfil e inventário no site do jogo.
+- [dokku/dokku](https://github.com/dokku/dokku) — 32282⭐ · Go — PaaS self-hosted estilo Heroku num VPS seu.
+- [vercel/turborepo](https://github.com/vercel/turborepo) — 31491⭐ · Rust — Monorepo rápido p/ jogo + site + API juntos.
+- [better-auth/better-auth](https://github.com/better-auth/better-auth) — 31161⭐ · TypeScript — Framework de autenticação completo para contas de jogador: login, sessão e provedores sociais.
+- [sequelize/sequelize](https://github.com/sequelize/sequelize) — 30358⭐ · TypeScript — ORM Node maduro p/ banco relacional do jogo, com migrations e transações.
+- [encode/django-rest-framework](https://github.com/encode/django-rest-framework) — 30268⭐ · Python — APIs web REST para Django
+- [authelia/authelia](https://github.com/authelia/authelia) — 29977⭐ · Go — Portal de login único (SSO) com autenticação multifator p/ proteger painel e contas do jogo.
+- [celery/celery](https://github.com/celery/celery) — 29385⭐ · Python — Fila de tarefas distribuídas em Python
+- [nextauthjs/next-auth](https://github.com/nextauthjs/next-auth) — 28386⭐ · TypeScript — Autenticação para Next.js/web, caminho padrão de conta e sessão em jogo hospedado na Vercel.
+- [tokio-rs/axum](https://github.com/tokio-rs/axum) — 28291⭐ · Rust — Framework HTTP ergonômico em Rust, do ecossistema Tokio
+- [digitalocean/nginxconfig.io](https://github.com/digitalocean/nginxconfig.io) — 28225⭐ · JavaScript — Gerador de configuração NGINX segura p/ hospedar site/API do jogo em VPS.
+- [typesense/typesense](https://github.com/typesense/typesense) — 27271⭐ · C++ — Busca rápida tolerante a erros, alternativa ao Algolia
+- [openfaas/faas](https://github.com/openfaas/faas) — 26276⭐ · Go — Funções serverless self-hosted; rodar lógica de backend (ranking, webhook) sem gerenciar servidor.
+- [pulumi/pulumi](https://github.com/pulumi/pulumi) — 26017⭐ · Go — Infraestrutura como código p/ provisionar servidor, banco e hosting do jogo de forma reproduzível.
+- [actix/actix-web](https://github.com/actix/actix-web) — 25045⭐ · Rust — Framework web Rust extremamente rápido
+- [redisson/redisson](https://github.com/redisson/redisson) — 24447⭐ · Java — Cliente Redis/Valkey para Java com filas, locks e estruturas distribuídas
+- [neondatabase/neon](https://github.com/neondatabase/neon) — 23535⭐ · Rust — Postgres serverless com branching e escala a zero; alternativa/complemento de banco ao Supabase.
+- [openobserve/openobserve](https://github.com/openobserve/openobserve) — 23462⭐ · TypeScript — Observabilidade open-source: logs, métricas e traces p/ monitorar servidor do jogo.
+- [grpc/grpc-go](https://github.com/grpc/grpc-go) — 23146⭐ · Go — Implementação gRPC em Go
+- [redis/go-redis](https://github.com/redis/go-redis) — 22305⭐ · Go — Cliente Redis para Go
+- [vitessio/vitess](https://github.com/vitessio/vitess) — 21455⭐ · Go — Clusterização e escala horizontal de MySQL
+- [parse-community/parse-server](https://github.com/parse-community/parse-server) — 21400⭐ · JavaScript — Backend open-source Node/Express com usuários, banco e push p/ jogo online.
+- [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) — 20018⭐ · Go — Gera proxy JSON/REST a partir de serviços gRPC seguindo a especificação HTTP.
+- [shadcn-ui/taxonomy](https://github.com/shadcn-ui/taxonomy) — 19285⭐ · TypeScript — App completo em Next.js (App Router e Server Components) para estudar a estrutura de um site de jogo moderno.
+- [redis/node-redis](https://github.com/redis/node-redis) — 17607⭐ · TypeScript — Cliente oficial Redis para Node.js, cache e filas em tempo real.
+- [tursodatabase/libsql](https://github.com/tursodatabase/libsql) — 17488⭐ · C — SQLite distribuído (Turso) p/ banco na edge.
+- [apache/apisix](https://github.com/apache/apisix) — 17453⭐ · Lua — API gateway cloud-native p/ proteger e rotear as APIs do jogo.
+- [emqx/emqx](https://github.com/emqx/emqx) — 17020⭐ · Erlang — Broker MQTT escalável para IoT e tempo real
+- [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) — 16988⭐ · TypeScript — Jobs e workflows duráveis em background: ranking, e-mail, recompensa e tarefas agendadas do jogo.
+- [pion/webrtc](https://github.com/pion/webrtc) — 16972⭐ · Go — WebRTC puro em Go para vídeo e dados em tempo real
+- [vercel/vercel](https://github.com/vercel/vercel) — 16792⭐ · TypeScript — CLI/plataforma Vercel p/ publicar site e funções serverless do jogo.
+- [casdoor/casdoor](https://github.com/casdoor/casdoor) — 15133⭐ · Go — Servidor de identidade/auth open-source com OAuth, OIDC, MFA e WebAuthn p/ contas de jogador.
+- [logto-io/logto](https://github.com/logto-io/logto) — 15071⭐ · TypeScript — Infraestrutura de autenticação OIDC/OAuth 2.1 com SSO e RBAC para contas e permissões.
+- [vercel/satori](https://github.com/vercel/satori) — 14312⭐ · TypeScript — Converte HTML/CSS em SVG/imagem; gerar card de compartilhamento e imagem social do jogo no servidor.
+- [QuestPDF/QuestPDF](https://github.com/QuestPDF/QuestPDF) — 14235⭐ · C# — Geração de PDFs com layouts complexos em C#
+- [arut/nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module) — 14027⭐ · C — Servidor de streaming de vídeo RTMP/HLS sobre Nginx
+- [rabbitmq/rabbitmq-server](https://github.com/rabbitmq/rabbitmq-server) — 14017⭐ · JavaScript — Servidor de filas de mensagens RabbitMQ
+- [apollographql/apollo-server](https://github.com/apollographql/apollo-server) — 13959⭐ · TypeScript — Servidor GraphQL pronto para produção em JavaScript
+- [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) — 13953⭐ · TypeScript — SDK oficial TypeScript para servidores e clientes MCP.
+- [QwikDev/partytown](https://github.com/QwikDev/partytown) — 13836⭐ · TypeScript — Move scripts de terceiros para web worker, deixando a thread principal livre para o jogo.
+- [redis/redis-py](https://github.com/redis/redis-py) — 13680⭐ · Python — Cliente oficial de Redis para Python
+- [spatie/laravel-permission](https://github.com/spatie/laravel-permission) — 12993⭐ · PHP — Papéis e permissões no Laravel.
+- [convex/convex-backend](https://github.com/convex/convex-backend) — 12868⭐ · TypeScript — Backend reativo TypeScript com banco em tempo real.
+- [encoredev/encore](https://github.com/encoredev/encore) — 12862⭐ · Rust — Framework backend p/ publicar API do jogo na própria nuvem com segurança e escala.
+- [codecentric/spring-boot-admin](https://github.com/codecentric/spring-boot-admin) — 12856⭐ · Java — Painel de administração e monitoramento para apps Spring Boot
+- [SpartnerNL/Laravel-Excel](https://github.com/SpartnerNL/Laravel-Excel) — 12703⭐ · PHP — Importação e exportação Excel no Laravel.
+- [grpc/grpc-rust](https://github.com/grpc/grpc-rust) — 12664⭐ · Rust — Cliente e servidor gRPC nativo em Rust com async
+- [redis/jedis](https://github.com/redis/jedis) — 12390⭐ · Java — Cliente Redis para Java.
+- [sqlalchemy/sqlalchemy](https://github.com/sqlalchemy/sqlalchemy) — 12367⭐ · Python — Toolkit de banco de dados e ORM para Python
+- [invertase/react-native-firebase](https://github.com/invertase/react-native-firebase) — 12340⭐ · TypeScript — Firebase completo no React Native: auth, banco, storage e push no jogo mobile.
+- [provectus/kafka-ui](https://github.com/provectus/kafka-ui) — 12334⭐ · Java — Interface web open source para gerenciar clusters Apache Kafka.
+- [firebase/functions-samples](https://github.com/firebase/functions-samples) — 12222⭐ · JavaScript — Exemplos oficiais de Cloud Functions Firebase: auth, banco, storage e triggers.
+- [grpc/grpc-java](https://github.com/grpc/grpc-java) — 12090⭐ · Java — Implementação gRPC em Java
+- [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) — 12035⭐ · Python — Expõe endpoints FastAPI como ferramentas MCP.
+- [0xJacky/nginx-ui](https://github.com/0xJacky/nginx-ui) — 11972⭐ · Go — Interface web para configurar e monitorar o Nginx.
+- [openresty/lua-nginx-module](https://github.com/openresty/lua-nginx-module) — 11807⭐ · C — Lua dentro do NGINX para lógica no servidor.
+- [php/frankenphp](https://github.com/php/frankenphp) — 11606⭐ · Go — Servidor de aplicações PHP moderno, rápido e com suporte a workers.
+- [eclipse-mosquitto/mosquitto](https://github.com/eclipse-mosquitto/mosquitto) — 11586⭐ · C — Broker MQTT leve, ideal para jogos, IoT e mensagens em tempo real
+- [serverless/examples](https://github.com/serverless/examples) — 11519⭐ · JavaScript — Boilerplates serverless p/ API do jogo em AWS, Azure ou Google Cloud.
+- [z-song/laravel-admin](https://github.com/z-song/laravel-admin) — 11125⭐ · PHP — Interface administrativa completa para Laravel
+- [aws/chalice](https://github.com/aws/chalice) — 11059⭐ · Python — Microframework Python serverless na AWS p/ API leve do jogo sem gerenciar servidor.
+- [kkroening/ffmpeg-python](https://github.com/kkroening/ffmpeg-python) — 11029⭐ · Python — Bindings Python para FFmpeg com filtros complexos
+- [99designs/gqlgen](https://github.com/99designs/gqlgen) — 10774⭐ · Go — Servidor GraphQL em Go gerado a partir do schema
+- [helmetjs/helmet](https://github.com/helmetjs/helmet) — 10754⭐ · TypeScript — Headers de segurança HTTP p/ Express/Node.
+- [foliojs/pdfkit](https://github.com/foliojs/pdfkit) — 10750⭐ · JavaScript — Geração de PDF em JavaScript, no Node e no navegador
+- [vercel/micro](https://github.com/vercel/micro) — 10634⭐ · TypeScript — Microframework HTTP assíncrono da Vercel p/ microsserviços e APIs enxutas.
+- [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) — 10593⭐ · Python — Feature flags, configuração remota e experimentos self-hosted ou cloud
+- [pennersr/django-allauth](https://github.com/pennersr/django-allauth) — 10391⭐ · Python — Autenticação, cadastro e login social p/ backend Django do jogo.
+- [phpredis/phpredis](https://github.com/phpredis/phpredis) — 10215⭐ · C — Extensão PHP para Redis
+- [ClickHouse/ClickStack](https://github.com/ClickHouse/ClickStack) — 10156⭐ · TypeScript — Observabilidade open-source: logs, métricas, erros e replay de sessão do jogo online.
+- [gomodule/redigo](https://github.com/gomodule/redigo) — 9837⭐ · Go — Cliente Redis para Go
+- [loco-rs/loco](https://github.com/loco-rs/loco) — 9815⭐ · Rust — Framework Rust estilo Rails para projetos solo
+- [taskforcesh/bullmq](https://github.com/taskforcesh/bullmq) — 9688⭐ · TypeScript — Filas e processamento em lote com Redis ou PostgreSQL
+- [aws/serverless-application-model](https://github.com/aws/serverless-application-model) — 9591⭐ · Python — AWS SAM: definir e publicar backend serverless (funções e APIs) na AWS por template.
+- [aws-amplify/amplify-js](https://github.com/aws-amplify/amplify-js) — 9554⭐ · TypeScript — Biblioteca JS da AWS p/ auth, API, storage e hosting de app/jogo web.
+- [nhost/nhost](https://github.com/nhost/nhost) — 9415⭐ · TypeScript — Alternativa open-source ao Firebase com GraphQL, auth e storage.
+- [mikro-orm/mikro-orm](https://github.com/mikro-orm/mikro-orm) — 9290⭐ · TypeScript — ORM TypeScript para Node com Postgres, MySQL, SQLite e MongoDB; camada de banco do backend do jogo.
+- [firebase/flutterfire](https://github.com/firebase/flutterfire) — 9283⭐ · Dart — Plugins do Firebase para apps Flutter
+- [grpc/grpc-web](https://github.com/grpc/grpc-web) — 9270⭐ · JavaScript — gRPC para clientes web
+- [meetecho/janus-gateway](https://github.com/meetecho/janus-gateway) — 9219⭐ · C — Servidor WebRTC para vídeo, áudio e dados em tempo real
+- [artilleryio/artillery](https://github.com/artilleryio/artillery) — 9137⭐ · TypeScript — Teste de carga de API HTTP/GraphQL/WebSocket; simular muitos jogadores antes do lançamento.
+- [teamhanko/hanko](https://github.com/teamhanko/hanko) — 9100⭐ · Go — Autenticação open-source alternativa a Auth0/Clerk p/ contas de jogador.
+- [GoAdminGroup/go-admin](https://github.com/GoAdminGroup/go-admin) — 9009⭐ · Go — Framework Go para painel administrativo e visualização de dados
+- [getsentry/sentry-javascript](https://github.com/getsentry/sentry-javascript) — 8811⭐ · TypeScript — Monitoramento de erro em produção (jogo/site).
+- [growthbook/growthbook](https://github.com/growthbook/growthbook) — 8733⭐ · TypeScript — Feature flags, testes A/B e analytics de produto open-source para ligar/desligar recursos do jogo online.
+- [segmentio/kafka-go](https://github.com/segmentio/kafka-go) — 8644⭐ · Go — Cliente Kafka para Go
+- [tinyauthapp/tinyauth](https://github.com/tinyauthapp/tinyauth) — 8624⭐ · Go — Servidor leve de autenticação/autorização OpenID
+- [graphql-hive/graphql-yoga](https://github.com/graphql-hive/graphql-yoga) — 8538⭐ · TypeScript — Servidor GraphQL fácil de configurar e performático
+- [openapi-ts/openapi-typescript](https://github.com/openapi-ts/openapi-typescript) — 8454⭐ · TypeScript — Gerar tipos TypeScript a partir de especificações OpenAPI
+- [fluent-ffmpeg/node-fluent-ffmpeg](https://github.com/fluent-ffmpeg/node-fluent-ffmpeg) — 8222⭐ · JavaScript — API Node para processar vídeo com FFmpeg.
+- [SixLabors/ImageSharp](https://github.com/SixLabors/ImageSharp) — 8057⭐ · C# — Processamento de imagem 2D multiplataforma em .NET
+- [panva/jose](https://github.com/panva/jose) — 7930⭐ · TypeScript — JWT/JOSE seguro p/ token de sessão.
+- [midwayjs/midway](https://github.com/midwayjs/midway) — 7753⭐ · TypeScript — Framework Node serverless/full-stack p/ API do jogo em nuvem ou servidor próprio.
+- [supabase/realtime](https://github.com/supabase/realtime) — 7712⭐ · Elixir — Realtime do Supabase (broadcast, presença, mudanças no banco).
+- [labring/laf](https://github.com/labring/laf) — 7530⭐ · TypeScript — Plataforma cloud com funções, banco de dados e storage p/ backend do jogo.
+- [ixartz/SaaS-Boilerplate](https://github.com/ixartz/SaaS-Boilerplate) — 7510⭐ · TypeScript — Boilerplate Next.js com auth, papéis/permissões, banco e testes; esqueleto de conta e painel do jogo.
+- [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) — 7401⭐ · TypeScript — Analytics de produto open-source (alternativa ao Mixpanel) p/ medir retenção e funil do jogo.
+- [mher/flower](https://github.com/mher/flower) — 7245⭐ · Python — Monitor e painel web para filas de tarefas Celery
+- [deepstreamIO/deepstream.io](https://github.com/deepstreamIO/deepstream.io) — 7175⭐ · TypeScript — Servidor realtime de dados e eventos, opção para estado compartilhado e presença online.
+- [hexclave/hexclave](https://github.com/hexclave/hexclave) — 6903⭐ · TypeScript — Infraestrutura de usuários pronta: contas, auth e permissões p/ plugar no seu frontend/backend.
+- [flask-restful/flask-restful](https://github.com/flask-restful/flask-restful) — 6897⭐ · Python — Criação rápida de APIs REST com Flask
+- [grpc-ecosystem/go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware) — 6763⭐ · Go — Middlewares gRPC em Go: auth, log, retry e mais
+- [fastapi-users/fastapi-users](https://github.com/fastapi-users/fastapi-users) — 6268⭐ · Python — Gestão de usuários pronta para FastAPI
+- [express-validator/express-validator](https://github.com/express-validator/express-validator) — 6227⭐ · TypeScript — Middleware de validação para Express
+- [seredis/StackExchange.Redis](https://github.com/seredis/StackExchange.Redis) — 6206⭐ · C# — Cliente Redis de alto desempenho para .NET.
+- [pallets-eco/flask-admin](https://github.com/pallets-eco/flask-admin) — 6078⭐ · Python — Interface administrativa pronta para Flask
+- [elastic/go-elasticsearch](https://github.com/elastic/go-elasticsearch) — 6065⭐ · Go — Cliente oficial Go para Elasticsearch
+- [graphql-rust/juniper](https://github.com/graphql-rust/juniper) — 5977⭐ · Rust — Servidor GraphQL em Rust
+- [fullstorydev/grpcui](https://github.com/fullstorydev/grpcui) — 5935⭐ · JavaScript — Interface web interativa para testar serviços gRPC
+- [dpkp/kafka-python](https://github.com/dpkp/kafka-python) — 5904⭐ · Python — Cliente Kafka para Python
+- [arthenica/ffmpeg-kit](https://github.com/arthenica/ffmpeg-kit) — 5860⭐ · C — FFmpeg empacotado para Android, iOS, Flutter, React Native e desktop.
+- [middleapi/orpc](https://github.com/middleapi/orpc) — 5837⭐ · TypeScript — APIs type-safe em TypeScript entre cliente e servidor do jogo.
+- [redis/lettuce](https://github.com/redis/lettuce) — 5797⭐ · Java — Cliente Redis avançado para Java
+- [excalidraw/excalidraw-mcp](https://github.com/excalidraw/excalidraw-mcp) — 5774⭐ · TypeScript — Servidor MCP para criar diagramas Excalidraw a partir de agentes de IA.
+- [ChilliCream/graphql-platform](https://github.com/ChilliCream/graphql-platform) — 5773⭐ · C# — Servidor GraphQL Hot Chocolate e cliente para .NET
+- [kanidm/kanidm](https://github.com/kanidm/kanidm) — 5698⭐ · Rust — Plataforma de identidade segura e rápida (SSO, MFA) self-hosted em Rust.
+- [rmax/scrapy-redis](https://github.com/rmax/scrapy-redis) — 5650⭐ · Python — Componentes baseados em Redis para o Scrapy
+- [livebud/bud](https://github.com/livebud/bud) — 5583⭐ · JavaScript — Framework full-stack para Go
+- [domaindrivendev/Swashbuckle.AspNetCore](https://github.com/domaindrivendev/Swashbuckle.AspNetCore) — 5493⭐ · C# — Documentação Swagger automática para APIs ASP.NET Core
+- [pingdotgg/uploadthing](https://github.com/pingdotgg/uploadthing) — 5395⭐ · TypeScript — Upload de arquivo tipado p/ Next.js.
+- [elastic/elasticsearch-php](https://github.com/elastic/elasticsearch-php) — 5326⭐ · PHP — Cliente oficial PHP para busca e análise com Elasticsearch.
+- [elastic/elasticsearch-js](https://github.com/elastic/elasticsearch-js) — 5284⭐ · TypeScript — Cliente oficial do Elasticsearch para Node.js
+- [webrtc-rs/webrtc](https://github.com/webrtc-rs/webrtc) — 5210⭐ · Rust — WebRTC assíncrono em Rust.
+- [vercel/examples](https://github.com/vercel/examples) — 5176⭐ · TypeScript — Exemplos oficiais da Vercel de padrões de deploy, API, banco e autenticação para copiar a estrutura.
+- [firebase/firebase-js-sdk](https://github.com/firebase/firebase-js-sdk) — 5166⭐ · TypeScript — Firebase: auth, Firestore, storage, hosting (alternativa Google).
+- [jeremyevans/sequel](https://github.com/jeremyevans/sequel) — 5095⭐ · Ruby — Toolkit de banco de dados maduro e flexível para Ruby.
+- [dotnet/MQTTnet](https://github.com/dotnet/MQTTnet) — 5088⭐ · C# — Cliente e broker MQTT de alta performance em .NET
+- [deuxfleurs-org/garage](https://github.com/deuxfleurs-org/garage) — 5061⭐ · Rust — Armazenamento de objetos compatível com S3 e auto-hospedável p/ assets e saves.
+- [PHP-FFMpeg/PHP-FFMpeg](https://github.com/PHP-FFMpeg/PHP-FFMpeg) — 5011⭐ · PHP — Driver orientado a objetos em PHP para processar vídeo com FFmpeg.
+- [dpgaspar/Flask-AppBuilder](https://github.com/dpgaspar/Flask-AppBuilder) — 4962⭐ · Python — Framework sobre Flask com segurança, CRUD automático e gráficos.
+- [hunvreus/devpush](https://github.com/hunvreus/devpush) — 4844⭐ · TypeScript — PaaS self-hosted estilo Vercel p/ Docker Compose; publicar jogo/servidor no seu próprio VPS.
+- [grpc/grpc-node](https://github.com/grpc/grpc-node) — 4842⭐ · TypeScript — gRPC para Node.js
+- [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) — 4832⭐ · TypeScript — Cloudflare Workers/D1/R2: API e hosting global barato.
+- [orchidsoftware/platform](https://github.com/orchidsoftware/platform) — 4793⭐ · PHP — Painéis administrativos e dashboards rápidos em Laravel
+- [graph-gophers/graphql-go](https://github.com/graph-gophers/graphql-go) — 4750⭐ · Go — Servidor GraphQL em Go focado em facilidade de uso
+- [supabase/supabase-js](https://github.com/supabase/supabase-js) — 4645⭐ · TypeScript — Cliente JS oficial do Supabase: banco, realtime, storage, RPC e edge functions do jogo.
+- [php-amqplib/php-amqplib](https://github.com/php-amqplib/php-amqplib) — 4602⭐ · PHP — Cliente RabbitMQ para PHP
+- [sqlalchemy/alembic](https://github.com/sqlalchemy/alembic) — 4514⭐ · Python — Migrações de banco para SQLAlchemy
+- [kubero-dev/kubero](https://github.com/kubero-dev/kubero) — 4501⭐ · TypeScript — PaaS self-hosted em Kubernetes, alternativa a Heroku/Vercel p/ hospedar backend do jogo.
+- [grpc/grpc-dotnet](https://github.com/grpc/grpc-dotnet) — 4484⭐ · C# — gRPC para .NET
+- [elastic/elasticsearch-py](https://github.com/elastic/elasticsearch-py) — 4392⭐ · Python — Cliente oficial Python para Elasticsearch.
+- [jazzband/djangorestframework-simplejwt](https://github.com/jazzband/djangorestframework-simplejwt) — 4337⭐ · Python — Autenticação JWT para Django REST Framework
+- [nestjsx/crud](https://github.com/nestjsx/crud) — 4315⭐ · TypeScript — CRUD para APIs REST em NestJS
+- [pallets-eco/flask-sqlalchemy](https://github.com/pallets-eco/flask-sqlalchemy) — 4300⭐ · Python — Integração do SQLAlchemy com Flask para acesso a banco de dados.
+- [simov/grant](https://github.com/simov/grant) — 4163⭐ · JavaScript — Proxy OAuth p/ login social seguro no site do jogo.
+- [vvo/iron-session](https://github.com/vvo/iron-session) — 4163⭐ · TypeScript — Sessão segura em cookie criptografado, sem banco de sessão, para login leve no Next.js.
+- [tulios/kafkajs](https://github.com/tulios/kafkajs) — 3996⭐ · JavaScript — Cliente Kafka moderno para Node.js.
+- [flippercloud/flipper](https://github.com/flippercloud/flipper) — 3975⭐ · Ruby — Feature flags para ligar e desligar recursos sem deploy
+- [openai-php/laravel](https://github.com/openai-php/laravel) — 3765⭐ · PHP — Cliente OpenAI integrado ao Laravel.
+- [grpc-ecosystem/grpc-spring](https://github.com/grpc-ecosystem/grpc-spring) — 3701⭐ · Java — Integração gRPC para aplicações Spring Boot
+- [async-graphql/async-graphql](https://github.com/async-graphql/async-graphql) — 3694⭐ · Rust — Servidor GraphQL em Rust.
+- [Crinsane/LaravelShoppingcart](https://github.com/Crinsane/LaravelShoppingcart) — 3691⭐ · PHP — Carrinho de compras pronto para Laravel
+- [maxcountryman/flask-login](https://github.com/maxcountryman/flask-login) — 3672⭐ · Python — Gerenciamento de sessão e login de usuário no Flask
+- [elastic/elasticsearch-net](https://github.com/elastic/elasticsearch-net) — 3649⭐ · C# — Cliente oficial Elasticsearch para .NET
+- [animir/node-rate-limiter-flexible](https://github.com/animir/node-rate-limiter-flexible) — 3611⭐ · JavaScript — Rate limiting flexível em Node para proteger login, API e ranking contra abuso e força bruta.
+- [mpromonet/webrtc-streamer](https://github.com/mpromonet/webrtc-streamer) — 3591⭐ · C++ — Streaming de câmeras e tela via WebRTC.
+- [maticzav/graphql-shield](https://github.com/maticzav/graphql-shield) — 3571⭐ · TypeScript — Camada de permissões e autorização para GraphQL
+- [lynndylanhurley/devise_token_auth](https://github.com/lynndylanhurley/devise_token_auth) — 3565⭐ · Ruby — Autenticação por token para APIs Rails
+- [workos/authkit](https://github.com/workos/authkit) — 3367⭐ · TypeScript — Componentes de tela de login prontos p/ conta de jogador.
+- [express-rate-limit/express-rate-limit](https://github.com/express-rate-limit/express-rate-limit) — 3321⭐ · TypeScript — Middleware clássico de rate limit para Express; freio simples contra spam e ataque na API.
+- [remult/remult](https://github.com/remult/remult) — 3219⭐ · TypeScript — CRUD full-stack tipado em TypeScript p/ API e admin do jogo.
+- [stefanprodan/AspNetCoreRateLimit](https://github.com/stefanprodan/AspNetCoreRateLimit) — 3162⭐ · C# — Middleware de rate limit p/ ASP.NET Core, proteção contra abuso de API.
+- [jpadilla/django-rest-framework-jwt](https://github.com/jpadilla/django-rest-framework-jwt) — 3161⭐ · Python — Suporte JWT para Django REST Framework
+- [celery/kombu](https://github.com/celery/kombu) — 3159⭐ · Python — Camada de mensageria do Celery em Python.
+- [CacheControl/json-rules-engine](https://github.com/CacheControl/json-rules-engine) — 3154⭐ · JavaScript — Motor de regras de negócio expressas em JSON
+- [msgbyte/tianji](https://github.com/msgbyte/tianji) — 3135⭐ · TypeScript — Analytics de site + monitor de uptime e status do servidor em um painel só.
+- [aspen-cloud/triplit](https://github.com/aspen-cloud/triplit) — 3126⭐ · TypeScript — Banco com sincronização cliente-servidor via WebSocket; estado compartilhado e offline.
+- [elastic/elasticsearch-rails](https://github.com/elastic/elasticsearch-rails) — 3077⭐ · Ruby — Integração Elasticsearch com Ruby on Rails
+- [EasyNetQ/EasyNetQ](https://github.com/EasyNetQ/EasyNetQ) — 3061⭐ · C# — API simples de RabbitMQ para .NET
+- [zenstackhq/zenstack](https://github.com/zenstackhq/zenstack) — 2976⭐ · TypeScript — Camada de dados TypeScript com ORM e controle de acesso embutido, para proteger dados do jogador.
+- [spring-projects/spring-data-elasticsearch](https://github.com/spring-projects/spring-data-elasticsearch) — 2961⭐ · Java — Integração Spring com Elasticsearch no estilo repositório
+- [voidauth/voidauth](https://github.com/voidauth/voidauth) — 2959⭐ · TypeScript — Single Sign-On self-hosted para centralizar login das suas aplicações.
+- [sequelize/sequelize-auto](https://github.com/sequelize/sequelize-auto) — 2912⭐ · TypeScript — Gera modelos Sequelize automaticamente a partir de um banco existente.
+- [matrix-construct/tuwunel](https://github.com/matrix-construct/tuwunel) — 2910⭐ · Rust — Servidor Matrix em Rust para chat federado auto-hospedado
+- [aws-amplify/amplify-cli](https://github.com/aws-amplify/amplify-cli) — 2874⭐ · TypeScript — CLI da AWS Amplify para backend serverless web/mobile: auth, API, storage e hosting.
+- [smithyhq/sqladmin](https://github.com/smithyhq/sqladmin) — 2874⭐ · Python — Painel admin SQLAlchemy p/ FastAPI e Starlette
+- [sequelize/sequelize-typescript](https://github.com/sequelize/sequelize-typescript) — 2833⭐ · TypeScript — Decorators TypeScript para o ORM Sequelize
+- [golevelup/nestjs](https://github.com/golevelup/nestjs) — 2756⭐ · TypeScript — Módulos utilitários para NestJS.
+- [supabase/supabase-py](https://github.com/supabase/supabase-py) — 2647⭐ · Python — Cliente Python oficial do Supabase: Postgres, auth e políticas de segurança.
+- [supabase/auth](https://github.com/supabase/auth) — 2624⭐ · Go — Serviço de autenticação do Supabase: usuários, JWT e login social.
+- [sequelize/cli](https://github.com/sequelize/cli) — 2552⭐ · JavaScript — CLI do ORM Sequelize
+- [spring-projects/spring-kafka](https://github.com/spring-projects/spring-kafka) — 2529⭐ · Java — Abstrações Spring para Apache Kafka
+- [aspnet-contrib/AspNet.Security.OAuth.Providers](https://github.com/aspnet-contrib/AspNet.Security.OAuth.Providers) — 2503⭐ · C# — Provedores de login social OAuth para ASP.NET Core
+- [mercurius-js/mercurius](https://github.com/mercurius-js/mercurius) — 2492⭐ · JavaScript — GraphQL rápido sobre Fastify.
+- [supabase/cli](https://github.com/supabase/cli) — 2486⭐ · TypeScript — CLI oficial do Supabase: migrações, ambiente local, edge functions e tipos do banco.
+- [unjs/ipx](https://github.com/unjs/ipx) — 2464⭐ · TypeScript — Otimizador de imagens rápido e seguro para servidor
+- [moquette-io/moquette](https://github.com/moquette-io/moquette) — 2460⭐ · Java — Broker MQTT leve em Java
+- [MasterKale/SimpleWebAuthn](https://github.com/MasterKale/SimpleWebAuthn) — 2423⭐ · TypeScript — Bibliotecas WebAuthn/passkeys em TypeScript p/ login sem senha seguro no navegador e Node.
+- [go-eagle/eagle](https://github.com/go-eagle/eagle) — 2418⭐ · Go — Framework Go para APIs e microserviços com boas práticas embutidas.
+- [thomseddon/traefik-forward-auth](https://github.com/thomseddon/traefik-forward-auth) — 2397⭐ · Go — Autenticação OAuth/OpenID para o proxy Traefik
+- [agronholm/sqlacodegen](https://github.com/agronholm/sqlacodegen) — 2376⭐ · Python — Gera modelos SQLAlchemy a partir de um banco existente
+- [scosman/CMSaasStarter](https://github.com/scosman/CMSaasStarter) — 2374⭐ · Svelte — Template SaaS SvelteKit + Supabase com auth, assinaturas, dashboard e página de preços.
+- [Notifuse/notifuse](https://github.com/Notifuse/notifuse) — 2340⭐ · Go — E-mail transacional e newsletter self-hosted; confirmação de conta e avisos do jogo.
+- [rabbitmq/rabbitmq-delayed-message-exchange](https://github.com/rabbitmq/rabbitmq-delayed-message-exchange) — 2303⭐ · Erlang — Mensagens com atraso para RabbitMQ
+- [greenpau/caddy-security](https://github.com/greenpau/caddy-security) — 2297⭐ · Go — Autenticação/autorização p/ Caddy com OAuth, OIDC, SAML, MFA e JWT; proteger área do jogo.
+- [rabbitmq/rabbitmq-dotnet-client](https://github.com/rabbitmq/rabbitmq-dotnet-client) — 2284⭐ · C# — Cliente RabbitMQ para .NET.
+- [trpc/trpc-openapi](https://github.com/trpc/trpc-openapi) — 2275⭐ · TypeScript — Suporte a OpenAPI/Swagger para APIs tRPC.
+- [steebchen/prisma-client-go](https://github.com/steebchen/prisma-client-go) — 2267⭐ · Go — Cliente de banco type-safe gerado pelo Prisma para Go
+- [benvinegar/counterscale](https://github.com/benvinegar/counterscale) — 2230⭐ · TypeScript — Analytics web self-hosted na Cloudflare, leve e sob seu controle.
+- [sergiodxa/remix-auth](https://github.com/sergiodxa/remix-auth) — 2199⭐ · TypeScript — Autenticação simples p/ Remix (login social, credenciais) no site do jogo.
+- [samchon/nestia](https://github.com/samchon/nestia) — 2186⭐ · TypeScript — Helpers tipados e chatbot para NestJS.
+- [duckdb/duckdb-wasm](https://github.com/duckdb/duckdb-wasm) — 2185⭐ · TypeScript — Banco analítico DuckDB rodando no navegador via WASM; consultar dados e estatísticas localmente.
+- [phoenixframework/phoenix_live_dashboard](https://github.com/phoenixframework/phoenix_live_dashboard) — 2179⭐ · Elixir — Dashboard em tempo real de métricas e requisições Phoenix
+- [authgear/authgear-server](https://github.com/authgear/authgear-server) — 2178⭐ · Go — Servidor de auth open-source com passkeys, MFA e login sem senha.
+- [nestjs/typeorm](https://github.com/nestjs/typeorm) — 2173⭐ · TypeScript — Integração do ORM TypeORM com NestJS
+- [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) — 2171⭐ · Go — Feature flags self-hosted leve em Go, padrão OpenFeature.
+- [pycontribs/jira](https://github.com/pycontribs/jira) — 2140⭐ · Python — Cliente Python da API do Jira
+- [vyuldashev/laravel-queue-rabbitmq](https://github.com/vyuldashev/laravel-queue-rabbitmq) — 2131⭐ · PHP — Driver RabbitMQ para filas do Laravel
+- [rosenbjerg/FFMpegCore](https://github.com/rosenbjerg/FFMpegCore) — 2111⭐ · C# — Wrapper .NET para FFmpeg/FFProbe
+- [mkhorasani/Streamlit-Authenticator](https://github.com/mkhorasani/Streamlit-Authenticator) — 2087⭐ · Python — Autenticação segura de usuários para apps Streamlit.
+- [RobertCraigie/prisma-client-py](https://github.com/RobertCraigie/prisma-client-py) — 2086⭐ · Python — Cliente Prisma tipado para Python.
+- [talivia-group/talivia](https://github.com/talivia-group/talivia) — 2081⭐ · TypeScript — Analytics web self-hosted com replay de sessão e receita; medir jogadores sem depender de terceiros.
+- [upstash/ratelimit-js](https://github.com/upstash/ratelimit-js) — 2056⭐ · TypeScript — Rate limiting para runtime serverless/edge, combinando com deploy tipo Vercel.
+- [SGrondin/bottleneck](https://github.com/SGrondin/bottleneck) — 2008⭐ · JavaScript — Rate limiter e agendador de tarefas p/ proteger API do jogo contra abuso.
+- [scality/cloudserver](https://github.com/scality/cloudserver) — 1960⭐ · JavaScript — Implementação open-source do protocolo S3 p/ storage de arquivos/assets self-hosted.
+- [celery/django-celery-beat](https://github.com/celery/django-celery-beat) — 1959⭐ · Python — Tarefas periódicas Celery usando o ORM do Django
+- [marmelab/json-graphql-server](https://github.com/marmelab/json-graphql-server) — 1950⭐ · JavaScript — API GraphQL falsa instantânea a partir de um JSON, para prototipar
+- [FoalTS/foal](https://github.com/FoalTS/foal) — 1937⭐ · TypeScript — Framework Node.js completo p/ backend do jogo.
+- [YeautyYE/netty-websocket-spring-boot-starter](https://github.com/YeautyYE/netty-websocket-spring-boot-starter) — 1936⭐ · Java — Framework WebSocket leve e rápido para Spring Boot
+- [iMerica/dj-rest-auth](https://github.com/iMerica/dj-rest-auth) — 1879⭐ · Python — Autenticação para Django REST Framework
+- [mickhansen/graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — 1879⭐ · JavaScript — GraphQL e Relay sobre MySQL/Postgres usando Sequelize.
+- [yackermann/awesome-webauthn](https://github.com/yackermann/awesome-webauthn) — 1867⭐ — Lista curada de WebAuthn/passkeys; referência para login sem senha seguro.
+- [dj-bolt/django-bolt](https://github.com/dj-bolt/django-bolt) — 1824⭐ · Python — Framework web Python rápido com servidor Rust e ORM Django
+- [privacyidea/privacyidea](https://github.com/privacyidea/privacyidea) — 1811⭐ · Python — Sistema MFA/2FA open-source (OTP, FIDO) p/ proteger contas.
+- [clerk/javascript](https://github.com/clerk/javascript) — 1792⭐ · TypeScript — SDK oficial do Clerk p/ login, cadastro e sessão de jogadores.
+- [openappsec/openappsec](https://github.com/openappsec/openappsec) — 1781⭐ · C++ — WAF open-source p/ proteger aplicação e API do jogo contra ataques.
+- [chr0nzz/traefik-manager](https://github.com/chr0nzz/traefik-manager) — 1763⭐ · Python — Interface web self-hosted para gerenciar o proxy reverso Traefik.
+- [forwardemail/forwardemail.net](https://github.com/forwardemail/forwardemail.net) — 1743⭐ · JavaScript — Serviço de e-mail open-source self-hosted com API e webhooks p/ e-mails de conta do jogo.
+- [better-auth-ui/better-auth-ui](https://github.com/better-auth-ui/better-auth-ui) — 1740⭐ · TypeScript — Componentes de UI de autenticação prontos p/ Better Auth.
+- [pilcrowonpaper/arctic](https://github.com/pilcrowonpaper/arctic) — 1715⭐ · TypeScript — Clientes OAuth 2.0 p/ login com Google, Discord, GitHub e outros.
+- [reliese/laravel](https://github.com/reliese/laravel) — 1702⭐ · PHP — Gerador de models Laravel a partir do banco
+- [FrigadeHQ/trench](https://github.com/FrigadeHQ/trench) — 1683⭐ · TypeScript — Infraestrutura open-source de analytics de eventos p/ medir jogadores e retenção.
+- [haydenbleasel/files-sdk](https://github.com/haydenbleasel/files-sdk) — 1627⭐ · TypeScript — SDK TypeScript único de storage: mesma API para S3, R2, Vercel Blob, GCS e Azure.
+- [atinux/nuxt-auth-utils](https://github.com/atinux/nuxt-auth-utils) — 1613⭐ · TypeScript — Autenticação Nuxt com sessão em cookie selado e seguro.
+- [sebadob/rauthy](https://github.com/sebadob/rauthy) — 1554⭐ · Rust — SSO open-source via OpenID Connect/OAuth 2 p/ contas do jogo.
+- [sidebase/nuxt-auth](https://github.com/sidebase/nuxt-auth) — 1549⭐ · TypeScript — Autenticação p/ Nuxt com OAuth, credenciais e link mágico por e-mail.
+- [elixir-grpc/grpc](https://github.com/elixir-grpc/grpc) — 1530⭐ · Elixir — Implementação de gRPC para Elixir.
+- [Kononnable/typeorm-model-generator](https://github.com/Kononnable/typeorm-model-generator) — 1517⭐ · TypeScript — Gera modelos TypeORM a partir de um banco de dados existente.
+- [measure-sh/measure](https://github.com/measure-sh/measure) — 1474⭐ · TypeScript — Monitoramento open-source de crash, ANR e performance em app mobile, alternativa ao Crashlytics.
+- [passwordless-lib/fido2-net-lib](https://github.com/passwordless-lib/fido2-net-lib) — 1464⭐ · C# — Passkeys/WebAuthn em .NET p/ login sem senha.
+- [prisma/prisma-client-js](https://github.com/prisma/prisma-client-js) — 1461⭐ · TypeScript — Cliente de banco tipado para TypeScript.
+- [ff4j/ff4j](https://github.com/ff4j/ff4j) — 1451⭐ · Java — Feature flags simples para aplicações Java.
+- [pockethost/pockethost](https://github.com/pockethost/pockethost) — 1443⭐ · TypeScript — Servidor PocketBase multi-tenant open-source p/ hospedar backend de vários jogos.
+- [google-github-actions/auth](https://github.com/google-github-actions/auth) — 1427⭐ · TypeScript — Autenticação segura de CI/CD no Google Cloud sem chave fixa.
+- [jawj/zapatos](https://github.com/jawj/zapatos) — 1403⭐ · TypeScript — Acesso Postgres em TypeScript sem ORM pesado p/ backend do jogo.
+- [fhmq/hmq](https://github.com/fhmq/hmq) — 1389⭐ · Go — Broker MQTT de alta performance em Go
+- [go-webauthn/webauthn](https://github.com/go-webauthn/webauthn) — 1380⭐ · Go — Biblioteca backend Go de WebAuthn/passkeys conforme FIDO2.
+- [supabase/storage](https://github.com/supabase/storage) — 1363⭐ · TypeScript — Storage de objetos do Supabase compatível com S3, com metadados no Postgres; assets e uploads.
+- [kvesteri/sqlalchemy-utils](https://github.com/kvesteri/sqlalchemy-utils) — 1346⭐ · Python — Utilitários e tipos extras para SQLAlchemy
+- [MomenSherif/react-oauth](https://github.com/MomenSherif/react-oauth) — 1341⭐ · TypeScript — Login Google em React com a biblioteca oficial de identidade.
+- [rabbitmq/rabbitmq-java-client](https://github.com/rabbitmq/rabbitmq-java-client) — 1315⭐ · Java — Cliente RabbitMQ para Java
+- [supabase/supabase-swift](https://github.com/supabase/supabase-swift) — 1314⭐ · Swift — SDK Swift oficial do Supabase: banco, realtime e storage em jogo iOS.
+- [django-json-api/django-rest-framework-json-api](https://github.com/django-json-api/django-rest-framework-json-api) — 1255⭐ · Python — Suporte ao padrão JSON:API no Django REST
+- [trpc-group/trpc-go](https://github.com/trpc-group/trpc-go) — 1232⭐ · Go — Framework RPC performático em Go estilo tRPC
+- [php-amqplib/RabbitMqBundle](https://github.com/php-amqplib/RabbitMqBundle) — 1228⭐ · PHP — Integração RabbitMQ para o framework Symfony.
+- [Oudwins/zog](https://github.com/Oudwins/zog) — 1224⭐ · Go — Validação de esquemas em Go inspirada no Zod
+- [alisaifee/flask-limiter](https://github.com/alisaifee/flask-limiter) — 1205⭐ · Python — Rate limiting para Flask; proteger API do jogo contra abuso e força bruta.
+- [smpallen99/ex_admin](https://github.com/smpallen99/ex_admin) — 1196⭐ · Elixir — Painel administrativo automático para Phoenix/Elixir
+- [microsoft/FeatureManagement-Dotnet](https://github.com/microsoft/FeatureManagement-Dotnet) — 1187⭐ · C# — Feature flags padronizadas para apps .NET
+- [tompave/fun_with_flags](https://github.com/tompave/fun_with_flags) — 1170⭐ · Elixir — Feature flags para Elixir.
+- [awslabs/aws-lambda-go-api-proxy](https://github.com/awslabs/aws-lambda-go-api-proxy) — 1153⭐ · Go — Porta APIs Go (Gin e outros) para AWS Lambda e API Gateway.
+- [autokitteh/autokitteh](https://github.com/autokitteh/autokitteh) — 1142⭐ · Go — Automação de workflows duráveis com poucas linhas
+- [Flyrell/axios-auth-refresh](https://github.com/Flyrell/axios-auth-refresh) — 1141⭐ · TypeScript — Renova token de autenticação automaticamente nas chamadas da API.
+- [openwisp/django-rest-framework-gis](https://github.com/openwisp/django-rest-framework-gis) — 1137⭐ · Python — Recursos geográficos para Django REST Framework
+- [fastify/fastify-vite](https://github.com/fastify/fastify-vite) — 1130⭐ · TypeScript — Integração Vite para Fastify
+- [fastify/fastify-swagger](https://github.com/fastify/fastify-swagger) — 1102⭐ · JavaScript — Documentação Swagger automática para APIs Fastify
+- [rmqtt/rmqtt](https://github.com/rmqtt/rmqtt) — 1095⭐ · Rust — Broker MQTT distribuído e escalável em Rust
+- [duo-labs/py_webauthn](https://github.com/duo-labs/py_webauthn) — 1086⭐ · Python — WebAuthn em Python para login com passkey/biometria no backend.
+- [benbalter/wordpress-static-site-exporter](https://github.com/benbalter/wordpress-static-site-exporter) — 1081⭐ · PHP — Exporta WordPress para Markdown/YAML para migrar a geradores estáticos.
+- [ruma/homeserver](https://github.com/ruma/homeserver) — 1070⭐ — Servidor Matrix em Rust para chat auto-hospedado
+- [graphql/swapi-graphql](https://github.com/graphql/swapi-graphql) — 1064⭐ · JavaScript — Exemplo completo de servidor GraphQL
+- [supabase/supabase-flutter](https://github.com/supabase/supabase-flutter) — 1058⭐ · Dart — Integração oficial Supabase para Flutter; conta, banco e realtime em jogo mobile.
+- [sidequestjs/sidequest](https://github.com/sidequestjs/sidequest) — 1025⭐ · TypeScript — Jobs em background para Node sem Redis, com dashboard
+- [darkweak/souin](https://github.com/darkweak/souin) — 1022⭐ · Go — Cache HTTP conforme RFC para vários frameworks e proxies
+- [togglz/togglz](https://github.com/togglz/togglz) — 1021⭐ · Java — Feature flags para Java.
+- [supabase/edge-runtime](https://github.com/supabase/edge-runtime) — 1011⭐ · Rust — Edge Functions do Supabase (Deno) p/ lógica segura no servidor.
+- [wagslane/go-rabbitmq](https://github.com/wagslane/go-rabbitmq) — 1009⭐ · Go — RabbitMQ em Go com reconexão automática.
+- [resend/resend-node](https://github.com/resend/resend-node) — 996⭐ · TypeScript — API de e-mail transacional (confirmação, recuperação).
+- [auth0/auth0-react](https://github.com/auth0/auth0-react) — 993⭐ · TypeScript — SDK oficial do Auth0 para login seguro em app React SPA.
+- [upstash/redis-js](https://github.com/upstash/redis-js) — 988⭐ · TypeScript — Redis serverless p/ ranking, sessão, fila e rate limit.
+- [Baroshem/nuxt-security](https://github.com/Baroshem/nuxt-security) — 983⭐ · TypeScript — Configura segurança OWASP (headers e proteções) em app Nuxt automaticamente.
+- [VolantMQ/volantmq](https://github.com/VolantMQ/volantmq) — 983⭐ · Go — Servidor MQTT de alta performance
+- [ConduitPlatform/Conduit](https://github.com/ConduitPlatform/Conduit) — 928⭐ · TypeScript — Backend batteries-included (auth, banco, storage, chat) que pluga em qualquer stack.
+- [ExHammer/hammer](https://github.com/ExHammer/hammer) — 926⭐ · Elixir — Rate limiter Elixir p/ proteger API, login e ranking contra abuso.
+- [nitrite/nitrite-java](https://github.com/nitrite/nitrite-java) — 921⭐ · Java — Banco de documentos NoSQL embutido p/ Java, save local e dados do jogo.
+- [reingart/pyfpdf](https://github.com/reingart/pyfpdf) — 912⭐ · Python — Geração simples de PDF em Python
+- [fabriziosalmi/caddy-waf](https://github.com/fabriziosalmi/caddy-waf) — 907⭐ · Go — WAF p/ Caddy com rate limiting, filtro de IP/GeoIP e detecção de anomalia.
+- [w3tecch/typeorm-seeding](https://github.com/w3tecch/typeorm-seeding) — 906⭐ · TypeScript — Seed de dados de teste para TypeORM
+- [supabase/auth-helpers](https://github.com/supabase/auth-helpers) — 894⭐ · TypeScript — Helpers de autenticação Supabase p/ Next.js e outros.
+- [nestjsx/nestjs-typeorm-paginate](https://github.com/nestjsx/nestjs-typeorm-paginate) — 878⭐ · TypeScript — Paginação para TypeORM + NestJS
+- [chrishoermann/zod-prisma-types](https://github.com/chrishoermann/zod-prisma-types) — 867⭐ · TypeScript — Gera tipos Zod a partir de modelos Prisma
+- [dotnet/dev-proxy](https://github.com/dotnet/dev-proxy) — 861⭐ · C# — Simula falhas, throttling e caos de API p/ testar como o jogo reage a servidor instável.
+- [icflorescu/trpc-sveltekit](https://github.com/icflorescu/trpc-sveltekit) — 834⭐ · TypeScript — APIs type-safe tRPC para SvelteKit
+- [njouanin/hbmqtt](https://github.com/njouanin/hbmqtt) — 819⭐ · Python — Cliente e broker MQTT assíncrono em Python
+- [featurevisor/featurevisor](https://github.com/featurevisor/featurevisor) — 818⭐ · TypeScript — Feature flags, experimentos e configuração remota com controle de versão.
+- [rkusa/pdfjs](https://github.com/rkusa/pdfjs) — 818⭐ · JavaScript — Geração de PDF em JavaScript no servidor e no navegador
+- [panva/oauth4webapi](https://github.com/panva/oauth4webapi) — 814⭐ · TypeScript — Cliente OAuth 2/OpenID Connect de baixo nível para login social seguro em JS.
+- [eicrud/eicrud](https://github.com/eicrud/eicrud) — 808⭐ · TypeScript — Framework backend opinativo sobre NestJS para subir CRUD com segurança rápido.
+- [jplhomer/superflare](https://github.com/jplhomer/superflare) — 808⭐ · TypeScript — Toolkit full-stack p/ Cloudflare Workers: banco, filas e deploy na edge.
+- [antoinevastel/fpscanner](https://github.com/antoinevastel/fpscanner) — 807⭐ · TypeScript — Detecção de bot/fingerprint auto-hospedável p/ proteger cadastro e ranking.
+- [cloudflare/workers-graphql-server](https://github.com/cloudflare/workers-graphql-server) — 797⭐ · TypeScript — Servidor GraphQL Apollo rodando na borda com Workers
+- [only-cliches/Nano-SQL](https://github.com/only-cliches/Nano-SQL) — 789⭐ · TypeScript — Camada de banco universal cliente/servidor/mobile p/ save e dados locais.
+- [celery/django-celery-results](https://github.com/celery/django-celery-results) — 786⭐ · Python — Resultados de tarefas Celery salvos no Django
+- [wobsoriano/trpc-nuxt](https://github.com/wobsoriano/trpc-nuxt) — 779⭐ · TypeScript — APIs tipadas de ponta a ponta em apps Nuxt
+- [bluerhinos/phpMQTT](https://github.com/bluerhinos/phpMQTT) — 775⭐ · PHP — Cliente MQTT simples para PHP
+- [phoenixframework/phoenix_pubsub](https://github.com/phoenixframework/phoenix_pubsub) — 774⭐ · Elixir — PubSub e presença distribuída para Phoenix
+- [convex/better-auth](https://github.com/convex/better-auth) — 769⭐ · TypeScript — Integração Convex + Better Auth; backend realtime com autenticação pronta.
+- [meilisearch/meilisearch-php](https://github.com/meilisearch/meilisearch-php) — 761⭐ · PHP — Cliente PHP para busca rápida com Meilisearch.
+- [caddyserver/forwardproxy](https://github.com/caddyserver/forwardproxy) — 745⭐ · Go — Proxy forward para o servidor Caddy.
+- [SchumacherFM/wordpress-to-hugo-exporter](https://github.com/SchumacherFM/wordpress-to-hugo-exporter) — 742⭐ · PHP — Exporta WordPress para Hugo, migrando blog para site estático.
+- [fastify/fastify-cli](https://github.com/fastify/fastify-cli) — 741⭐ · JavaScript — Roda aplicações Fastify com um comando
+- [kanidm/webauthn-rs](https://github.com/kanidm/webauthn-rs) — 733⭐ · Rust — Componentes WebAuthn p/ servidor em Rust.
+- [geoalchemy/geoalchemy2](https://github.com/geoalchemy/geoalchemy2) — 712⭐ · Python — Extensão geoespacial do SQLAlchemy para dados de mapas no banco.
+- [xerions/phoenix_swagger](https://github.com/xerions/phoenix_swagger) — 709⭐ · Elixir — Integração Swagger/OpenAPI para o framework Phoenix.
+- [peterhinch/micropython-mqtt](https://github.com/peterhinch/micropython-mqtt) — 691⭐ · Python — Cliente MQTT resiliente para MicroPython.
+- [meilisearch/meilisearch-go](https://github.com/meilisearch/meilisearch-go) — 683⭐ · Go — Cliente Go para a API do Meilisearch
+- [rhinobase/hono-rate-limiter](https://github.com/rhinobase/hono-rate-limiter) — 660⭐ · TypeScript — Rate limit p/ Hono, protegendo API do jogo contra abuso e flood.
+- [alisaifee/limits](https://github.com/alisaifee/limits) — 660⭐ · Python — Biblioteca de rate limiting com Redis/Memcached/MongoDB; proteger login e API.
+- [mennanov/limiters](https://github.com/mennanov/limiters) — 656⭐ · Go — Rate limiters distribuídos em Go p/ proteger API/login contra abuso e força bruta.
+- [backup-manager/laravel](https://github.com/backup-manager/laravel) — 656⭐ · PHP — Backup de aplicações Laravel
+- [ZhuoZhuoCrayon/throttled-py](https://github.com/ZhuoZhuoCrayon/throttled-py) — 655⭐ · Python — Rate limiting Python com vários algoritmos e backend Redis/memória.
+- [sqlalchemy-continuum/sqlalchemy-continuum](https://github.com/sqlalchemy-continuum/sqlalchemy-continuum) — 645⭐ · Python — Versionamento de registros para SQLAlchemy
+- [AndreRenaud/PDFGen](https://github.com/AndreRenaud/PDFGen) — 639⭐ · C — Biblioteca simples em C para gerar arquivos PDF.
+- [trenpixster/addict](https://github.com/trenpixster/addict) — 638⭐ · Elixir — Gerenciamento de usuários e autenticação para Phoenix
+- [edelvalle/reactor](https://github.com/edelvalle/reactor) — 637⭐ · Python — LiveView estilo Phoenix para Django
+- [google/webauthndemo](https://github.com/google/webauthndemo) — 635⭐ · TypeScript — Exemplo de servidor WebAuthn p/ login com passkey/biometria.
+- [ylsideas/feature-flags](https://github.com/ylsideas/feature-flags) — 626⭐ · PHP — Feature flags para Laravel.
+- [passwordless-id/webauthn](https://github.com/passwordless-id/webauthn) — 622⭐ · TypeScript — Helper de passkeys/WebAuthn cliente e servidor com demo, p/ login sem senha.
+- [umutbozkurt/django-rest-framework-mongoengine](https://github.com/umutbozkurt/django-rest-framework-mongoengine) — 615⭐ · Python — Suporte MongoEngine para Django REST Framework.
+- [eggjs/egg-sequelize](https://github.com/eggjs/egg-sequelize) — 609⭐ · JavaScript — Integração Sequelize para o framework Egg.js.
+- [meilisearch/meilisearch-python](https://github.com/meilisearch/meilisearch-python) — 608⭐ · Python — Cliente Python para o Meilisearch
+- [fastify/fastify-rate-limit](https://github.com/fastify/fastify-rate-limit) — 606⭐ · JavaScript — Rate limiter leve para Fastify; segurar abuso em API de jogo Node.
+- [webauthn4j/webauthn4j](https://github.com/webauthn4j/webauthn4j) — 603⭐ · Java — Verificação WebAuthn/passkeys no servidor Java.
+- [lbuchs/WebAuthn](https://github.com/lbuchs/WebAuthn) — 602⭐ · PHP — Biblioteca PHP de WebAuthn/FIDO2 p/ login sem senha.
+- [laravel/pennant](https://github.com/laravel/pennant) — 602⭐ · PHP — Feature flags leves para Laravel
+- [donseba/go-htmx](https://github.com/donseba/go-htmx) — 601⭐ · Go — Integração HTMX para aplicações Go
+- [graphql-dotnet/server](https://github.com/graphql-dotnet/server) — 600⭐ · C# — Servidor GraphQL para ASP.NET Core.
+- [rwbutler/FeatureFlags](https://github.com/rwbutler/FeatureFlags) — 597⭐ · Swift — Feature flags e testes A/B em Swift via arquivo JSON.
+- [achtungsoftware/alarik](https://github.com/achtungsoftware/alarik) — 594⭐ · Swift — Object storage distribuído compatível com S3, alternativa aberta ao MinIO p/ assets e saves.
+- [fastify/fastify-jwt](https://github.com/fastify/fastify-jwt) — 588⭐ · JavaScript — Utilitários JWT para autenticação em APIs Fastify.
+- [EpicGames/PixelStreamingInfrastructure](https://github.com/EpicGames/PixelStreamingInfrastructure) — 576⭐ · TypeScript — Infraestrutura oficial de pixel streaming p/ rodar jogo pesado no servidor e transmitir ao navegador.
+- [typesense/typesense-js](https://github.com/typesense/typesense-js) — 574⭐ · TypeScript — Cliente JavaScript/TypeScript do Typesense
+- [level09/enferno](https://github.com/level09/enferno) — 570⭐ · HTML — Framework Flask enxuto com auth de produção, 2FA, passkeys e OAuth.
+- [Yubico/python-fido2](https://github.com/Yubico/python-fido2) — 557⭐ · Python — Biblioteca FIDO2/WebAuthn em Python p/ passkey e chave de segurança.
+- [fastify/fastify-nextjs](https://github.com/fastify/fastify-nextjs) — 557⭐ · JavaScript — Renderização React no servidor com Fastify e Next
+- [ovh/celery-director](https://github.com/ovh/celery-director) — 553⭐ · Python — Workflows simples e rápidos com Celery
+- [excalidraw/excalidraw-room](https://github.com/excalidraw/excalidraw-room) — 544⭐ · TypeScript — Servidor de colaboração em tempo real do Excalidraw
+- [cschleiden/go-workflows](https://github.com/cschleiden/go-workflows) — 543⭐ · Go — Workflows duráveis embutidos em Go, estilo Temporal
+- [ClickHouse/clickhouse-connect](https://github.com/ClickHouse/clickhouse-connect) — 540⭐ · Python — Driver Python/SQLAlchemy para ClickHouse
+- [fastify/fastify-multipart](https://github.com/fastify/fastify-multipart) — 540⭐ · JavaScript — Upload de arquivos multipart para Fastify
+- [meilisearch/meilisearch-js-plugins](https://github.com/meilisearch/meilisearch-js-plugins) — 536⭐ · TypeScript — Integra Meilisearch ao InstantSearch
+- [mholt/caddy-ratelimit](https://github.com/mholt/caddy-ratelimit) — 523⭐ · Go — Rate limit HTTP no servidor Caddy p/ proteger site/API do jogo.
+- [opencoredev/email-sdk](https://github.com/opencoredev/email-sdk) — 522⭐ · MDX — SDK único de e-mail transacional com vários provedores: confirmação de conta e recuperação de senha.
+- [odavid/typeorm-transactional-cls-hooked](https://github.com/odavid/typeorm-transactional-cls-hooked) — 522⭐ · TypeScript — Transações declarativas para TypeORM
+- [aviabird/gringotts](https://github.com/aviabird/gringotts) — 503⭐ · Elixir — Biblioteca de pagamentos para Elixir e Phoenix.
+- [Shopify/limiter](https://github.com/Shopify/limiter) — 432⭐ · Ruby — Rate limiting simples em Ruby p/ proteger endpoints.
+- [MillionSend/millionsend](https://github.com/MillionSend/millionsend) — 315⭐ · TypeScript — Plataforma de e-mail open-source auto-hospedável compatível com Resend p/ contas e avisos.
+- [0xdps/emailflare](https://github.com/0xdps/emailflare) — 296⭐ · TypeScript — Plataforma self-hosted de envio de e-mail sobre Cloudflare, com API REST e templates.
+- [nestjs/sequelize](https://github.com/nestjs/sequelize) — 266⭐ · TypeScript — Módulo Sequelize p/ NestJS; ORM SQL no backend Node do jogo.
+- [reloop-labs/reloop](https://github.com/reloop-labs/reloop) — 226⭐ · TypeScript — API de e-mail transacional open-source e self-hostable, alternativa ao Resend.
+- [emailjs-com/emailjs-sdk](https://github.com/emailjs-com/emailjs-sdk) — 143⭐ · TypeScript — Enviar e-mail pelo cliente sem servidor próprio; contato e avisos do jogo.

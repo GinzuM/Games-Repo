@@ -1,0 +1,91 @@
+# Engines multiplataforma (exporta web) (89)
+
+- [godotengine/godot](https://github.com/godotengine/godot) — 122542⭐ · C++ — Engine 2D/3D completa e gratuita; exporta p/ navegador, PC e mobile.
+- [bevyengine/bevy](https://github.com/bevyengine/bevy) — 50642⭐ · Rust — Engine Rust data-driven (ECS) que roda em WASM no navegador.
+- [raysan5/raylib](https://github.com/raysan5/raylib) — 36045⭐ · C — Biblioteca de jogo C simples e didática; compila p/ web.
+- [libgdx/libgdx](https://github.com/libgdx/libgdx) — 25636⭐ · Java — Framework Java de jogos para desktop, Android, iOS e HTML5; base clássica para 2D/3D multiplataforma.
+- [cocos2d/cocos2d-x](https://github.com/cocos2d/cocos2d-x) — 19288⭐ · C++ — Suite clássica de ferramentas 2D multiplataforma (C++), base do Cocos Creator; serve para jogo mobile/PC e estudar engine 2D madura.
+- [kitao/pyxel](https://github.com/kitao/pyxel) — 18741⭐ · Rust — Engine retrô Python (paleta e resolução limitadas) estilo console antigo.
+- [libsdl-org/SDL](https://github.com/libsdl-org/SDL) — 17241⭐ · C — Camada multiplataforma padrão da indústria: janela, input, áudio, GPU.
+- [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) — 14739⭐ · C# — Framework C# multiplataforma estilo XNA para jogos 2D/3D em PC, console e mobile.
+- [luanti-org/luanti](https://github.com/luanti-org/luanti) — 14009⭐ · C++ — Plataforma voxel estilo Minecraft modável (ex-Minetest).
+- [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) — 13726⭐ · Go — Engine 2D simples em Go, multiplataforma e com exportação para navegador via WASM.
+- [SFML/SFML](https://github.com/SFML/SFML) — 12152⭐ · C++ — Biblioteca multimídia C++ simples: janela, 2D, áudio, rede.
+- [o3de/o3de](https://github.com/o3de/o3de) — 10021⭐ · C++ — Engine 3D AAA open-source (Amazon) p/ projeto grande.
+- [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox) — 9794⭐ · Rust — Engine 3D/2D Rust com editor de cena.
+- [love2d/love](https://github.com/love2d/love) — 9090⭐ · C++ — Framework 2D Lua amado por indie; ports p/ web via WASM.
+- [amethyst/amethyst](https://github.com/amethyst/amethyst) — 8040⭐ · Rust — Engine Rust data-oriented arquivada; referência histórica de arquitetura ECS para estudar, não para projeto novo.
+- [stride3d/stride](https://github.com/stride3d/stride) — 8017⭐ · C# — Engine 3D C# multiplataforma gratuita (ex-Xenko), alternativa open-source ao Unity.
+- [turanszkij/WickedEngine](https://github.com/turanszkij/WickedEngine) — 7490⭐ · C++ — Engine 3D moderna com render avançado; referência gráfica.
+- [BoomingTech/Piccolo](https://github.com/BoomingTech/Piccolo) — 6772⭐ · C++ — Mini engine C++ didática (curso GAMES104); boa para estudar como uma engine 3D é montada por dentro.
+- [defold/defold](https://github.com/defold/defold) — 6533⭐ · C++ — Engine 2D/3D leve da King, ótima p/ mobile/web.
+- [Redot-Engine/redot-engine](https://github.com/Redot-Engine/redot-engine) — 6219⭐ · C++ — Engine 2D/3D multiplataforma (fork do Godot) para PC, mobile e web.
+- [armory3d/armory](https://github.com/armory3d/armory) — 5597⭐ · C — Engine 3D integrada ao Blender, exporta p/ web.
+- [dotnet/Silk.NET](https://github.com/dotnet/Silk.NET) — 5284⭐ · C# — Bindings C# de OpenGL, Vulkan, SDL, OpenAL e OpenXR; montar engine/jogo desktop em .NET do zero.
+- [google-ar/arcore-android-sdk](https://github.com/google-ar/arcore-android-sdk) — 5260⭐ · C++ — AR nativo Android (ARCore).
+- [urho3d/urho3d](https://github.com/urho3d/urho3d) — 4785⭐ · C++ — Engine 3D/2D C++ clássica e completa (arquivada, mas referência histórica de arquitetura de engine).
+- [not-fl3/macroquad](https://github.com/not-fl3/macroquad) — 4783⭐ · Rust — Engine Rust minimalista estilo raylib, WASM fácil.
+- [KaijuEngine/kaiju](https://github.com/KaijuEngine/kaiju) — 4775⭐ · Go — Engine 2D/3D em Go com Vulkan, ferramentas visuais e automação em Lua.
+- [ggez/ggez](https://github.com/ggez/ggez) — 4733⭐ · Rust — Biblioteca Rust para fazer jogo 2D sem montar engine inteira, estilo LÖVE.
+- [faiface/pixel](https://github.com/faiface/pixel) — 4536⭐ · Go — Biblioteca 2D artesanal em Go: janela, sprite, texto e desenho para jogo 2D desktop.
+- [spring/spring](https://github.com/spring/spring) — 4056⭐ · C++ — Engine gratuita multiplataforma especializada em RTS; estudar/criar jogo de estratégia em tempo real.
+- [nem0/LumixEngine](https://github.com/nem0/LumixEngine) — 3934⭐ · C++ — Engine 3D open-source em C++ para jogo de PC.
+- [OpenXRay/xray-16](https://github.com/OpenXRay/xray-16) — 3640⭐ · C++ — Engine X-Ray do S.T.A.L.K.E.R. melhorada; referência de FPS mundo aberto, IA e atmosfera.
+- [opentk/opentk](https://github.com/opentk/opentk) — 3544⭐ · C# — Wrapper C# de baixo nível para OpenGL/OpenAL/OpenCL com janela e input: escrever o próprio render/engine.
+- [isadorasophia/murder](https://github.com/isadorasophia/murder) — 3372⭐ · C# — Engine C# pixel art baseada em ECS; referência de arquitetura ECS para jogo 2D.
+- [PanosK92/SpartanEngine](https://github.com/PanosK92/SpartanEngine) — 3320⭐ · C++ — Engine C++ com render GPU-driven, iluminação global com path tracing em tempo real e física a 200Hz; referência gráfica avançada.
+- [g3n/engine](https://github.com/g3n/engine) — 3140⭐ · Go — Engine 3D em Go com cena, luz, material e áudio para jogo desktop.
+- [bberak/react-native-game-engine](https://github.com/bberak/react-native-game-engine) — 3102⭐ · JavaScript — Engine leve para React Native; jogo 2D para Android e iOS com JavaScript.
+- [korlibs/korge](https://github.com/korlibs/korge) — 3087⭐ · Kotlin — Engine Kotlin multiplataforma para JVM, web, Android e iOS; um código para vários alvos.
+- [FNA-XNA/FNA](https://github.com/FNA-XNA/FNA) — 3080⭐ · C# — Reimplementação fiel do XNA4 em C#, foco PC/desktop.
+- [coronalabs/corona](https://github.com/coronalabs/corona) — 2908⭐ · C++ — Solar2D: engine 2D Lua p/ mobile e desktop.
+- [zig-gamedev/zig-gamedev](https://github.com/zig-gamedev/zig-gamedev) — 2885⭐ · Zig — Bibliotecas e exemplos de gamedev em Zig para jogo nativo.
+- [ahwootech/BRUTAL](https://github.com/ahwootech/BRUTAL) — 2743⭐ · C# — Framework C# de baixo nível com acesso a APIs nativas e Vulkan para montar jogo ou engine própria.
+- [cogentcore/core](https://github.com/cogentcore/core) — 2357⭐ · Go — Framework Go 2D/3D que roda em Windows, Linux, macOS, Android, iOS e web com um código só.
+- [ppy/osu-framework](https://github.com/ppy/osu-framework) — 2058⭐ · C# — Framework C# do osu!: referência de jogo de ritmo, input preciso, áudio e UI animada.
+- [EngoEngine/engo](https://github.com/EngoEngine/engo) — 1821⭐ · Go — Engine 2D em Go, multiplataforma.
+- [oakmound/oak](https://github.com/oakmound/oak) — 1669⭐ · Go — Engine de jogos escrita em Go puro.
+- [JoelOtter/termloop](https://github.com/JoelOtter/termloop) — 1478⭐ · Go — Engine de jogo em terminal p/ Go; roguelike/texto sem janela gráfica.
+- [Thraka/SadConsole](https://github.com/Thraka/SadConsole) — 1389⭐ · C# — Engine C# de console ASCII/ANSI para roguelike de texto sobre MonoGame/SFML.
+- [ProwlEngine/Prowl](https://github.com/ProwlEngine/Prowl) — 1364⭐ · C# — Engine 3D C# open-source inspirada no Unity, com editor completo.
+- [castle-engine/castle-engine](https://github.com/castle-engine/castle-engine) — 1277⭐ · Pascal — Engine 2D/3D multiplataforma (desktop, mobile, console, web) com editor visual e suporte a glTF, em Pascal.
+- [StereoKit/StereoKit](https://github.com/StereoKit/StereoKit) — 1097⭐ · C++ — Engine XR fácil de usar para apps AR/VR em C# com OpenXR.
+- [meshy-dev/ThreeRT](https://github.com/meshy-dev/ThreeRT) — 944⭐ · TypeScript — Runtime nativo para three.js, muito menor que Electron; levar jogo three.js para desktop como app leve.
+- [FosterFramework/Foster](https://github.com/FosterFramework/Foster) — 903⭐ · C# — Framework C# pequeno para jogos 2D, do ecossistema MonoGame/FNA.
+- [brettchalupa/usagi](https://github.com/brettchalupa/usagi) — 885⭐ · Rust — Engine 2D simples em Lua com live reload e exportação multiplataforma.
+- [gurkenlabs/litiengine](https://github.com/gurkenlabs/litiengine) — 844⭐ · Java — Engine 2D Java completa, com editor e sistema de entidades.
+- [cmilr/Unity2D-Components](https://github.com/cmilr/Unity2D-Components) — 824⭐ · C# — Componentes Unity 2D prontos: câmera pixel art, eventos, save e mais.
+- [Hexworks/zircon](https://github.com/Hexworks/zircon) — 798⭐ · Kotlin — Engine de tiles multiplataforma em Kotlin, boa para roguelike e jogo baseado em grade.
+- [space-wizards/RobustToolbox](https://github.com/space-wizards/RobustToolbox) — 721⭐ · C# — Engine multiplayer robusta em C# usada pelo Space Station 14.
+- [fynnfluegge/oreon-engine](https://github.com/fynnfluegge/oreon-engine) — 684⭐ · Java — Engine 3D Java com OpenGL/Vulkan.
+- [cping/LGame](https://github.com/cping/LGame) — 664⭐ · Java — Engine Java multiplataforma: Android, iOS, HTML5, Linux, Mac e Windows.
+- [hotstreams/limitless-engine](https://github.com/hotstreams/limitless-engine) — 655⭐ · C++ — Engine gráfica C++ em OpenGL; base para jogo 3D nativo.
+- [NoelFB/blah](https://github.com/NoelFB/blah) — 604⭐ · C++ — Framework 2D pequeno em C++ para jogos multiplataforma.
+- [kool-engine/kool](https://github.com/kool-engine/kool) — 603⭐ · Kotlin — Engine Kotlin com Vulkan/WebGPU/OpenGL para desktop, Android e JavaScript; 3D multiplataforma fora do eixo Unity/Godot.
+- [vchelaru/FlatRedBall](https://github.com/vchelaru/FlatRedBall) — 583⭐ · C# — Engine 2D C#/.NET multiplataforma focada em produtividade.
+- [calico-games/react-native-godot](https://github.com/calico-games/react-native-godot) — 582⭐ · TypeScript — Godot dentro do React Native; jogo 3D do Godot em app Android/iOS.
+- [ButterscotchRunner/Butterscotch](https://github.com/ButterscotchRunner/Butterscotch) — 451⭐ · C — Reimplementação open-source do runner do GameMaker: Studio.
+- [Martenfur/Monofoxe](https://github.com/Martenfur/Monofoxe) — 449⭐ · C# — Framework sobre MonoGame que simplifica criar jogo 2D em C#.
+- [paladin-t/bitty](https://github.com/paladin-t/bitty) — 352⭐ · C++ — Engine 2D pequena em Lua com editores embutidos.
+- [Mormert/jle](https://github.com/Mormert/jle) — 319⭐ · C++ — Engine C++/Lua para Windows, Linux, Mac e navegador.
+- [AscensionGameDev/Intersect-Engine](https://github.com/AscensionGameDev/Intersect-Engine) — 296⭐ · C# — Suíte completa p/ criar MMORPG 2D sem programar: editor, cliente e servidor.
+- [bliporg/blip](https://github.com/bliporg/blip) — 292⭐ · Go — Engine de jogo multiplataforma totalmente scriptável em Go, com plataforma de distribuição própria.
+- [OpenDreamProject/OpenDream](https://github.com/OpenDreamProject/OpenDream) — 285⭐ · C# — Runtime open-source p/ jogos na linguagem DM (BYOND), estilo Space Station 13.
+- [NeoAxis/NeoAxisEngine](https://github.com/NeoAxis/NeoAxisEngine) — 270⭐ · C# — Engine C# versátil para jogo e aplicativo 3D em tempo real, com editor próprio.
+- [ForgeAX/forgeax-engine](https://github.com/ForgeAX/forgeax-engine) — 251⭐ · TypeScript — Engine TypeScript com render WebGPU, ECS e assets procedurais mirando as principais plataformas.
+- [a1076559139/XForge](https://github.com/a1076559139/XForge) — 251⭐ · TypeScript — Framework para cliente de jogo em Cocos Creator, progressivo e performático; estrutura pronta para projeto Cocos.
+- [cmilr/DeadSimple-Pixel-Perfect-Camera](https://github.com/cmilr/DeadSimple-Pixel-Perfect-Camera) — 240⭐ · C# — Câmera ortográfica pixel-perfect p/ cena 2D no Unity sem tremida de pixel.
+- [KiwanoEngine/Kiwano](https://github.com/KiwanoEngine/Kiwano) — 210⭐ · C++ — Framework C++ simples para jogos 2D no Windows.
+- [StudioSyndiCatCaius/OmegaGameFramework](https://github.com/StudioSyndiCatCaius/OmegaGameFramework) — 162⭐ · C++ — Framework de gameplay p/ Unreal: habilidades, atributos e sistemas modulares.
+- [b3dgs/lionengine](https://github.com/b3dgs/lionengine) — 146⭐ · Java — Engine 2D Java multiplataforma, usada em jogos completos.
+- [fallahn/crogine](https://github.com/fallahn/crogine) — 108⭐ · C++ — Framework de jogo em C++ sobre SDL2, ativo: base enxuta para jogo 2D desktop.
+- [libcna/cna](https://github.com/libcna/cna) — 107⭐ · C++ — Ecossistema multiplataforma da API XNA 4.0 com núcleo C++ de alta performance.
+- [fastjengine/FastJ](https://github.com/fastjengine/FastJ) — 84⭐ · Java — Engine 2D Java open-source para desktop.
+- [mirkosertic/GameComposer](https://github.com/mirkosertic/GameComposer) — 75⭐ · Java — Ferramenta de autoria e runtime de jogo em Java para desktop e mobile.
+- [elgopher/pi](https://github.com/elgopher/pi) — 73⭐ · Go — Engine Go estilo PICO-8 para jogos retrô em computadores modernos, sobre Ebitengine.
+- [TheDudeFromCI/WraithEngine](https://github.com/TheDudeFromCI/WraithEngine) — 60⭐ · Java — Engine Java sobre LWJGL no estilo use só o que precisar.
+- [KelvinShadewing/brux-gdk](https://github.com/KelvinShadewing/brux-gdk) — 48⭐ · C++ — Runtime e kit de desenvolvimento gratuito com SDL e Squirrel: engine 2D scriptável estilo retrô.
+- [allegroflare/allegro_flare](https://github.com/allegroflare/allegro_flare) — 39⭐ · C++ — Toolkit de aplicação para Allegro 5, base C++ para jogo 2D.
+- [orsinium-labs/wasm4go](https://github.com/orsinium-labs/wasm4go) — 29⭐ · Go — Framework p/ jogos WASM-4 (console de fantasia) em Go/TinyGo.
+- [srcimon/screwbox](https://github.com/srcimon/screwbox) — 23⭐ · Java — Engine 2D Java minimalista para começar jogo sem sair da IDE.
+- [Levye-Studio/LevyeKit](https://github.com/Levye-Studio/LevyeKit) — 2⭐ · C++ — Framework C++20 sobre raylib com hot reload e fluxo unificado de build/exportação.

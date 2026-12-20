@@ -1,0 +1,45 @@
+# Engines web 2D/3D (43)
+
+- [pixijs/pixijs](https://github.com/pixijs/pixijs) — 49193⭐ · TypeScript — Render 2D WebGL/WebGPU rapidíssimo; base p/ jogo 2D customizado com performance.
+- [phaserjs/phaser](https://github.com/phaserjs/phaser) — 41107⭐ · JavaScript — Framework 2D completo p/ navegador: cenas, sprites, física arcade, input, áudio e tilemaps.
+- [4ian/GDevelop](https://github.com/4ian/GDevelop) — 30308⭐ · JavaScript — Engine visual sem código (eventos), 2D/3D e multiplayer; prototipar rápido.
+- [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) — 26725⭐ · TypeScript — Engine 3D completa no navegador: PBR, física, animação, XR, editor e inspector.
+- [aframevr/aframe](https://github.com/aframevr/aframe) — 17752⭐ · JavaScript — Framework VR/3D declarativo em HTML sobre Three.js.
+- [playcanvas/engine](https://github.com/playcanvas/engine) — 17547⭐ · JavaScript — Engine 3D WebGL2/WebGPU leve, ótima p/ jogo 3D web e editor visual na nuvem.
+- [boardgameio/boardgame.io](https://github.com/boardgameio/boardgame.io) — 12512⭐ · TypeScript — Estado e multiplayer p/ jogos de turno (cartas, tabuleiro) sem montar servidor na mão.
+- [cocos/cocos-engine](https://github.com/cocos/cocos-engine) — 9995⭐ · C++ — Cocos Creator: engine 2D/3D multiplataforma com editor, exporta p/ web.
+- [melonjs/melonJS](https://github.com/melonjs/melonJS) — 6567⭐ · JavaScript — Engine HTML5 2D/3D com Tiled, física e WebGL.
+- [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) — 6556⭐ · TypeScript — Estúdio open-source para fazer jogo com IA em um app só, com canvas de jogo.
+- [galacean/engine](https://github.com/galacean/engine) — 5934⭐ · TypeScript — Engine TypeScript 2D/3D com animação e física sobre WebGL e glTF, direto no navegador.
+- [hiloteam/Hilo](https://github.com/hiloteam/Hilo) — 5934⭐ · JavaScript — Solução HTML5 multiplataforma para desenvolvimento de jogo; alternativa 2D para navegador e mobile.
+- [KilledByAPixel/LittleJS](https://github.com/KilledByAPixel/LittleJS) — 4451⭐ · JavaScript — Engine 2D/3D minúscula sem dependências, física e partículas embutidas.
+- [egret-labs/egret-core](https://github.com/egret-labs/egret-core) — 4027⭐ · JavaScript — Engine HTML5 mobile 2D/3D muito usada em jogos web asiáticos.
+- [HeapsIO/heaps](https://github.com/HeapsIO/heaps) — 3517⭐ · Haxe — Engine Haxe 2D/3D de alta performance (Dead Cells), compila p/ web.
+- [danielwh2/ply2d](https://github.com/danielwh2/ply2d) — 2950⭐ · TypeScript — Engine pixel-art 2.5D minúscula sem WebGL, com importadores de modelo e componentes React; jogo retrô leve no navegador.
+- [pixijs/pixi-react](https://github.com/pixijs/pixi-react) — 2895⭐ · TypeScript — PixiJS declarativo em React p/ jogo 2D no navegador.
+- [excaliburjs/Excalibur](https://github.com/excaliburjs/Excalibur) — 2400⭐ · TypeScript — Engine 2D em TypeScript, API limpa estilo Unity (actors, scenes).
+- [layabox/LayaAir](https://github.com/layabox/LayaAir) — 2278⭐ · TypeScript — Engine de renderização 2D/3D multiplataforma com ambiente de desenvolvimento integrado, forte em jogo web/mobile.
+- [tentone/nunuStudio](https://github.com/tentone/nunuStudio) — 2246⭐ · JavaScript — Engine 3D/WebXR no navegador com editor próprio.
+- [HaxeFlixel/flixel](https://github.com/HaxeFlixel/flixel) — 2244⭐ · Haxe — Engine 2D Haxe estilo Flixel, ótima p/ platformer pixel art.
+- [openfl/openfl](https://github.com/openfl/openfl) — 2185⭐ · Haxe — API estilo Flash/AS3 multiplataforma, compila p/ HTML5.
+- [kaplayjs/kaplay](https://github.com/kaplayjs/kaplay) — 1860⭐ · TypeScript — Engine 2D divertida e simples (sucessora do Kaboom), ótima p/ jam/protótipo.
+- [eva-engine/eva.js](https://github.com/eva-engine/eva.js) — 1788⭐ · JavaScript — Engine front-end para projetos de jogo interativos no navegador.
+- [playcanvas/editor](https://github.com/playcanvas/editor) — 1398⭐ · TypeScript — Editor visual no navegador para montar jogo WebGL, WebGPU e WebXR com PlayCanvas.
+- [esengine/estella](https://github.com/esengine/estella) — 1360⭐ · TypeScript — Engine TS com núcleo C++/WASM e editor visual, 2D e 3D.
+- [codepawl/crucible](https://github.com/codepawl/crucible) — 1227⭐ · JavaScript — Engine 3D WebGL2/WebGPU aberta com servidor MCP para agentes de IA.
+- [pmgl/microstudio](https://github.com/pmgl/microstudio) — 1202⭐ · JavaScript — Engine de jogo online gratuita e open-source, direto no navegador.
+- [hackclub/sprig](https://github.com/hackclub/sprig) — 1127⭐ · JavaScript — Editor web de jogos em JavaScript para aprender programando jogo.
+- [increpare/PuzzleScript](https://github.com/increpare/PuzzleScript) — 1124⭐ · JavaScript — Engine HTML5 de puzzle por regras em grade; prototipar jogo de quebra-cabeça sem programar engine.
+- [factory797/quadplay](https://github.com/factory797/quadplay) — 974⭐ · JavaScript — Console de fantasia com limitações retrô; fazer jogo pixel art com estética e regras de console antigo.
+- [KalambaGames/react-pixi-fiber](https://github.com/KalambaGames/react-pixi-fiber) — 880⭐ · TypeScript — PixiJS declarativo em React, estilo react-three-fiber p/ 2D.
+- [cloud9c/taro](https://github.com/cloud9c/taro) — 823⭐ · JavaScript — Engine 3D leve para web; alternativa enxuta para jogo 3D no navegador.
+- [jamesroutley/24a2](https://github.com/jamesroutley/24a2) — 709⭐ · TypeScript — Engine de jogo ultraminimalista; prototipar ideia em grade com quase zero de estrutura.
+- [voxelize/voxelize](https://github.com/voxelize/voxelize) — 705⭐ · TypeScript — Engine voxel full-stack em TypeScript: mundo de blocos no navegador com servidor.
+- [suchipi/hex-engine](https://github.com/suchipi/hex-engine) — 673⭐ · TypeScript — Engine 2D moderna para navegador em TypeScript; alternativa enxuta para jogo 2D web.
+- [hiloteam/Hilo3d](https://github.com/hiloteam/Hilo3d) — 666⭐ · TypeScript — Engine gráfica web moderna para experiências 2D e 3D de produção.
+- [8thwall/web](https://github.com/8thwall/web) — 609⭐ · JavaScript — AR no navegador (8th Wall open-source).
+- [hiloteam/Sein.js](https://github.com/hiloteam/Sein.js) — 586⭐ · TypeScript — Engine progressiva de jogo 3D para web.
+- [luckyyyyy/miu2d](https://github.com/luckyyyyy/miu2d) — 513⭐ · TypeScript — Engine de RPG 2D web em Rust + TypeScript + React + Canvas.
+- [hairyf/vue3-pixi](https://github.com/hairyf/vue3-pixi) — 303⭐ · TypeScript — Biblioteca Vue 3 p/ criar aplicação/jogo com PixiJS.
+- [verekia/manapotion](https://github.com/verekia/manapotion) — 256⭐ · TypeScript — Toolkit JavaScript para desenvolvimento de jogo e experiência interativa (React, Vue, Svelte ou vanilla).
+- [kitao/playload](https://github.com/kitao/playload) — 128⭐ · JavaScript — Engine de jogo minúscula que compartilha o jogo como URL.

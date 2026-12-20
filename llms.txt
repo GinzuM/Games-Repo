@@ -1,0 +1,42 @@
+# Repertório de Jogos e Desenvolvimento do Ginzu
+
+> Catálogo verificado de repositórios, stacks e referências pra criar qualquer jogo, site ou app, do texto ao mundo aberto.
+
+## Comece aqui
+- [README](README.md): visão geral, preferências do Ginzu e tabela de categorias
+- [AGENTS.md](AGENTS.md): regras pra IA usar o repertório
+- [Repertório completo](catalogo/repertorio-completo.md): 22 stacks, checklist visual e catálogo inteiro
+- [Dados estruturados](catalogo/repositorios.json): nome, link, estrelas, linguagem, categoria e uso em pt-BR
+- [Jogos de referência](referencias/jogos-de-referencia.md): como foram feitos P.I.T.T., Messenger, Hop.Earth, Witch Hat, MUGEN, Krunker, GeoFS, Eaglercraft
+- [itch.io](referencias/itch-io.md): jogos mais votados, ferramentas por tipo, mecânicas recomendadas, publicação
+
+## Categorias
+- [Backend, hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md): 398 repositórios
+- [Gêneros, templates e exemplos](catalogo/categorias/generos-templates-e-exemplos.md): 307 repositórios
+- [Frontend e frameworks web](catalogo/categorias/frontend-e-frameworks-web.md): 296 repositórios
+- [Qualidade, testes e DevOps](catalogo/categorias/qualidade-testes-e-devops.md): 191 repositórios
+- [UX/UI e design systems](catalogo/categorias/ux-ui-e-design-systems.md): 185 repositórios
+- [Interfaces gráficas](catalogo/categorias/interfaces-graficas.md): 166 repositórios
+- [Listas, aprendizado e build](catalogo/categorias/listas-aprendizado-e-build.md): 128 repositórios
+- [Consoles antigos e homebrew](catalogo/categorias/consoles-antigos-e-homebrew.md): 113 repositórios
+- [Plataformas e apps prontos](catalogo/categorias/plataformas-e-apps-prontos.md): 110 repositórios
+- [Mapas e geolocalização](catalogo/categorias/mapas-e-geolocalizacao.md): 100 repositórios
+- [Assets, modelos e otimização](catalogo/categorias/assets-modelos-e-otimizacao.md): 91 repositórios
+- [Engines multiplataforma (exporta web)](catalogo/categorias/engines-multiplataforma-exporta-web.md): 89 repositórios
+- [Áudio, música e SFX](catalogo/categorias/audio-musica-e-sfx.md): 71 repositórios
+- [Render 3D e ecossistema](catalogo/categorias/render-3d-e-ecossistema.md): 70 repositórios
+- [Procedural, IA e pathfinding](catalogo/categorias/procedural-ia-e-pathfinding.md): 68 repositórios
+- [Editores de arte, pixel e mapa](catalogo/categorias/editores-de-arte-pixel-e-mapa.md): 61 repositórios
+- [ECS, input e UI](catalogo/categorias/ecs-input-e-ui.md): 46 repositórios
+- [Engines web 2D/3D](catalogo/categorias/engines-web-2d-3d.md): 43 repositórios
+- [Shaders e pós-processamento](catalogo/categorias/shaders-e-pos-processamento.md): 43 repositórios
+- [Multiplayer, rede e backend](catalogo/categorias/multiplayer-rede-e-backend.md): 41 repositórios
+- [Terreno, mundo e ambiente](catalogo/categorias/terreno-mundo-e-ambiente.md): 37 repositórios
+- [Narrativa e diálogo](catalogo/categorias/narrativa-e-dialogo.md): 33 repositórios
+- [Python e RPG](catalogo/categorias/python-e-rpg.md): 25 repositórios
+- [Personagens e animação 3D](catalogo/categorias/personagens-e-animacao-3d.md): 24 repositórios
+- [2D, canvas e vetor](catalogo/categorias/2d-canvas-e-vetor.md): 21 repositórios
+- [Animação, tween e partículas](catalogo/categorias/animacao-tween-e-particulas.md): 20 repositórios
+- [Física e colisão](catalogo/categorias/fisica-e-colisao.md): 18 repositórios
+- [Publicação, venda e distribuição](catalogo/categorias/publicacao-venda-e-distribuicao.md): 16 repositórios
+- [Pagamentos e Pix](catalogo/categorias/pagamentos-e-pix.md): 16 repositórios

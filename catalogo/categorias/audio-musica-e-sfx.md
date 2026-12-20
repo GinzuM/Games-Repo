@@ -1,0 +1,73 @@
+# Áudio, música e SFX (71)
+
+- [goldfire/howler.js](https://github.com/goldfire/howler.js) — 25495⭐ · JavaScript — Áudio web confiável: sprite de som, espacial, fade, codecs.
+- [audacity/audacity](https://github.com/audacity/audacity) — 19394⭐ · C++ — Editor de áudio gratuito: gravar, limpar e cortar SFX/voz.
+- [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js) — 15101⭐ · TypeScript — Framework Web Audio p/ música interativa, synth, sequencer e efeitos.
+- [LMMS/lmms](https://github.com/LMMS/lmms) — 10863⭐ · C++ — DAW gratuita p/ compor trilha e chiptune.
+- [katspaugh/wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) — 10511⭐ · TypeScript — Player com forma de onda; editor/seleção de áudio.
+- [ggerganov/ggwave](https://github.com/ggerganov/ggwave) — 7988⭐ · C++ — Transmite dados por som entre dispositivos; mecânica local criativa sem rede.
+- [tildearrow/furnace](https://github.com/tildearrow/furnace) — 4001⭐ · C++ — Tracker chiptune multi-sistema compatível com módulos DefleMask; música retrô p/ dezenas de chips.
+- [freeman-jiang/beatsync](https://github.com/freeman-jiang/beatsync) — 3244⭐ · TypeScript — Player web de alta precisão com reprodução sincronizada em vários dispositivos e áudio espacial; útil para jogo rítmico/party.
+- [tidalcycles/strudel](https://github.com/tidalcycles/strudel) — 3052⭐ — Live coding musical no navegador; trilha algorítmica.
+- [chaosprint/glicol](https://github.com/chaosprint/glicol) — 3033⭐ · Rust — Linguagem de live coding musical e biblioteca DSP em Rust; trilha e som gerados por grafo/código.
+- [riffusion/riffusion-app-hobby](https://github.com/riffusion/riffusion-app-hobby) — 2671⭐ · TypeScript — Geração de música em tempo real com diffusion no navegador; experimentar trilha gerada para o jogo.
+- [milkytracker/MilkyTracker](https://github.com/milkytracker/MilkyTracker) — 2159⭐ · C++ — Tracker de música estilo FastTracker II; compor chiptune/módulos para trilha retrô.
+- [magenta/magenta-js](https://github.com/magenta/magenta-js) — 2137⭐ · TypeScript — Modelos de música com ML no navegador (melodia, bateria).
+- [gridsound/daw](https://github.com/gridsound/daw) — 1908⭐ · JavaScript — DAW gratuita no navegador com Web Audio; compor e editar a trilha do jogo sem instalar programa.
+- [Theodeus/tuna](https://github.com/Theodeus/tuna) — 1835⭐ · JavaScript — Biblioteca de efeitos de áudio p/ Web Audio API.
+- [FL33TW00D/whisper-turbo](https://github.com/FL33TW00D/whisper-turbo) — 1794⭐ · TypeScript — Reconhecimento de fala Whisper acelerado por GPU e multiplataforma; comando de voz e diálogo falado no jogo.
+- [alemangui/pizzicato](https://github.com/alemangui/pizzicato) — 1708⭐ · JavaScript — Efeitos Web Audio simples (reverb, delay, distorção).
+- [steffest/BassoonTracker](https://github.com/steffest/BassoonTracker) — 1176⭐ · JavaScript — Tracker estilo Amiga no navegador: toca e edita módulos MOD/XM.
+- [kmatheussen/radium](https://github.com/kmatheussen/radium) — 1106⭐ · C++ — Editor musical gráfico estilo tracker de nova geração: compor trilha com padrão de tracker e recursos modernos.
+- [Renakoni/VoiceBag](https://github.com/Renakoni/VoiceBag) — 1031⭐ · Kotlin — TTS e clonagem de voz offline no Android; gerar fala de NPC e narração.
+- [Tonejs/Midi](https://github.com/Tonejs/Midi) — 1018⭐ · TypeScript — Ler/parsear arquivo MIDI em JS (trilha gerada, ritmo).
+- [surikov/webaudiofont](https://github.com/surikov/webaudiofont) — 991⭐ · HTML — Instrumentos/soundfonts tocados via Web Audio (MIDI no navegador).
+- [hvianna/audioMotion-analyzer](https://github.com/hvianna/audioMotion-analyzer) — 987⭐ · JavaScript — Analisador de espectro em tempo real; visualizador de música.
+- [DominikScholz/walzer](https://github.com/DominikScholz/walzer) — 975⭐ · TypeScript — Escrever música em poucas linhas de JavaScript e tocar no app com engine Rust/WASM.
+- [audiojs/web-audio-api](https://github.com/audiojs/web-audio-api) — 956⭐ · JavaScript — Web Audio API fora do navegador; processar/gerar áudio de jogo em Node.
+- [nexus-js/ui](https://github.com/nexus-js/ui) — 872⭐ · JavaScript — Interfaces Web Audio (botões, sliders, dials) para instrumento e controle de som no jogo.
+- [KilledByAPixel/ZzFX](https://github.com/KilledByAPixel/ZzFX) — 849⭐ · JavaScript — SFX retro gerado por código em ~1KB (tiro, pulo, moeda) sem arquivo.
+- [OpenMPT/openmpt](https://github.com/OpenMPT/openmpt) — 816⭐ · C++ — Tracker clássico de música modular (MOD/XM/IT).
+- [chrisguttandin/standardized-audio-context](https://github.com/chrisguttandin/standardized-audio-context) — 782⭐ · JavaScript — Wrapper da Web Audio API fiel ao padrão entre navegadores; áudio do jogo consistente em Chrome, Firefox e Safari.
+- [vovanphuc/HarmoChrono](https://github.com/vovanphuc/HarmoChrono) — 770⭐ · JavaScript — Separar vocal e reduzir ruído de música localmente; extrair trilha e voz para o jogo.
+- [vincentriemer/io-808](https://github.com/vincentriemer/io-808) — 753⭐ · JavaScript — Recriação da bateria eletrônica TR-808 na web; criar beat e percussão para a trilha.
+- [stechyo/godot-steam-audio](https://github.com/stechyo/godot-steam-audio) — 685⭐ · C++ — Áudio espacial Steam Audio no Godot p/ som 3D imersivo.
+- [BambooTracker/BambooTracker](https://github.com/BambooTracker/BambooTracker) — 601⭐ · C++ — Tracker de música do chip YM2608 (PC-98): chiptune FM autêntico para trilha retrô.
+- [jazz-soft/JZZ](https://github.com/jazz-soft/JZZ) — 598⭐ · JavaScript — Biblioteca MIDI para Node e navegador; tocar e ler música MIDI no jogo.
+- [squiggythings/WaveTracker](https://github.com/squiggythings/WaveTracker) — 559⭐ · C# — Software de música por wavetable e sampling; compor trilha chiptune no Windows.
+- [nbrosowsky/tonejs-instruments](https://github.com/nbrosowsky/tonejs-instruments) — 558⭐ · JavaScript — Biblioteca de amostras de instrumentos para Tone.js com carregamento rápido; trilha procedural com timbre real.
+- [kometbomb/klystrack](https://github.com/kometbomb/klystrack) — 556⭐ · C — Tracker chiptune leve p/ compor música retrô.
+- [Dn-Programming-Core-Management/Dn-FamiTracker](https://github.com/Dn-Programming-Core-Management/Dn-FamiTracker) — 550⭐ · C — Tracker estilo NES/Famicom melhorado; música 8-bit autêntica para o jogo.
+- [mjhydri/BeatNet](https://github.com/mjhydri/BeatNet) — 546⭐ · Python — Detecção de batida, tempo e compasso em música (tempo real e offline): base para jogo de ritmo sincronizado com a trilha.
+- [jthlim/impulse-tracker](https://github.com/jthlim/impulse-tracker) — 459⭐ · Assembly — Código-fonte original do Impulse Tracker; referência histórica de tracker musical.
+- [mywave82/opencubicplayer](https://github.com/mywave82/opencubicplayer) — 458⭐ · C — Player e visualizador de música tracker/chiptune (MOD, S3M, IT) para estudar formatos clássicos.
+- [b1rdmania/motif](https://github.com/b1rdmania/motif) — 452⭐ · TypeScript — Engine de síntese MIDI estilo Game Boy: transformar música em versão 8-bit de Game Boy.
+- [mason369/music-to-midi](https://github.com/mason369/music-to-midi) — 451⭐ · Python — Converte áudio em MIDI multitrack, útil para reaproveitar melodia como dado editável.
+- [mbitsnbites/soundbox](https://github.com/mbitsnbites/soundbox) — 449⭐ · JavaScript — Tracker/synth HTML5 p/ música de demo JS pequena (4K/8K) gerada por código.
+- [tommitytom/RetroPlug](https://github.com/tommitytom/RetroPlug) — 402⭐ · TypeScript — Frontend de emuladores Game Boy/NES focado em criar música chiptune, também como plugin.
+- [fabox-os/Pro-Wave](https://github.com/fabox-os/Pro-Wave) — 396⭐ · Rust — DAW de produção musical em Rust (pistas, MIDI, piano roll, mixer, synth) para Windows/Mac/Linux: compor e mixar trilha.
+- [HertzDevil/0CC-FamiTracker](https://github.com/HertzDevil/0CC-FamiTracker) — 333⭐ · C++ — FamiTracker estendido: compor música de NES/Famicom com mais canais e efeitos.
+- [bbbradsmith/nsfplay](https://github.com/bbbradsmith/nsfplay) — 327⭐ · C++ — Player de arquivos de som NSF do NES: tocar e estudar chiptune de NES no PC.
+- [grumdrig/jsfxr](https://github.com/grumdrig/jsfxr) — 284⭐ · JavaScript — Gerador de SFX 8-bit estilo sfxr no navegador.
+- [nukeykt/Nuked-OPN2](https://github.com/nukeykt/Nuked-OPN2) — 274⭐ · C — Emulação precisa do chip YM2612, o som FM do Mega Drive.
+- [astriiddev/Ami-Sampler-VST](https://github.com/astriiddev/Ami-Sampler-VST) — 239⭐ · C++ — Sampler VST 8-bit inspirado no Commodore Amiga para timbre chiptune.
+- [dgrfactory/spcplay](https://github.com/dgrfactory/spcplay) — 202⭐ · Pascal — Player de música SPC700 do SNES com biblioteca de áudio.
+- [danfrz/PLEBTracker](https://github.com/danfrz/PLEBTracker) — 198⭐ · C++ — Tracker de áudio em terminal (ncurses), inspirado em GoatTracker e MilkyTracker.
+- [jturcotte/chiptrack](https://github.com/jturcotte/chiptrack) — 191⭐ · Rust — Sequenciador programável multiplataforma para o chip de som do Game Boy Advance.
+- [tmhglnd/total-serialism](https://github.com/tmhglnd/total-serialism) — 190⭐ · JavaScript — Caixa de métodos de composição algorítmica; gerar melodia e padrão musical por código.
+- [hakihakii/bibibobo](https://github.com/hakihakii/bibibobo) — 175⭐ · HTML — Gera voz blip estilo Animal Crossing/Undertale para diálogo de jogo indie.
+- [SthephanShinkufag/bytebeat-composer](https://github.com/SthephanShinkufag/bytebeat-composer) — 161⭐ · JavaScript — Player/compositor bytebeat: música gerada por fórmulas curtas de código.
+- [Megus/chipnomad-tracker](https://github.com/Megus/chipnomad-tracker) — 148⭐ · C++ — Tracker chiptune p/ portáteis tipo Anbernic RG35xx.
+- [kometbomb/prototracker](https://github.com/kometbomb/prototracker) — 132⭐ · C++ — Tracker musical minimalista p/ chiptune.
+- [jpage8580/GTUltra](https://github.com/jpage8580/GTUltra) — 118⭐ · C — GoatTracker estendido p/ compor música de Commodore 64 (SID) em estéreo.
+- [libsidplayfp/libsidplayfp](https://github.com/libsidplayfp/libsidplayfp) — 113⭐ · C++ — Biblioteca p/ tocar música do chip SID do Commodore 64.
+- [igorski/VSTSID](https://github.com/igorski/VSTSID) — 109⭐ · C++ — Plugin VST do sintetizador SID do Commodore 64; som chiptune autêntico na DAW.
+- [dannye/crystal-tracker](https://github.com/dannye/crystal-tracker) — 72⭐ · C++ — Editor de música e som para engines de som estilo pokecrystal (Game Boy): chiptune de GBC.
+- [Arhythmetic-Units/PotatoChips](https://github.com/Arhythmetic-Units/PotatoChips) — 59⭐ · C++ — Chips de som clássicos no VCV Rack: osciladores chiptune, FM e wavetables.
+- [cagpie/PicoAudio.js](https://github.com/cagpie/PicoAudio.js) — 57⭐ · JavaScript — Biblioteca JavaScript para tocar arquivo MIDI na web: trilha MIDI leve no navegador.
+- [MightyPrinny/godot-FLMusicLib](https://github.com/MightyPrinny/godot-FLMusicLib) — 54⭐ · C — Biblioteca Godot para tocar MP3, chiptune e música tracker (Game Music Emu, OpenMPT).
+- [kometbomb/prototracker-modular](https://github.com/kometbomb/prototracker-modular) — 52⭐ · C++ — Tracker com síntese modular para compor música de jogo.
+- [akustikrausch/protracker4](https://github.com/akustikrausch/protracker4) — 49⭐ · Assembly — ProTracker 4.1 do Amiga (8 canais): o tracker clássico de MOD para trilha retrô autêntica.
+- [uilianks/chirp](https://github.com/uilianks/chirp) — 44⭐ · TypeScript — SFX e música como código: DSL de síntese que exporta WAV/OGG, loops chiptune e bancos de áudio.
+- [detomon/BlipKit](https://github.com/detomon/BlipKit) — 44⭐ · C — Biblioteca C que emula o som de chips antigos: SFX e música chiptune gerados no código.
+- [patausx/descry](https://github.com/patausx/descry) — 44⭐ · C++ — Tracker e instrumento ao vivo para Nintendo 3DS, com síntese e samples.

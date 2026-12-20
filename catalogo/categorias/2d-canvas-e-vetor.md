@@ -1,0 +1,23 @@
+# 2D, canvas e vetor (21)
+
+- [airbnb/lottie-web](https://github.com/airbnb/lottie-web) — 33231⭐ · JavaScript — Animação vetorial do After Effects rodando na web.
+- [fabricjs/fabric.js](https://github.com/fabricjs/fabric.js) — 31597⭐ · TypeScript — Canvas interativo com objetos editáveis (editor de imagem/sprite).
+- [processing/p5.js](https://github.com/processing/p5.js) — 24561⭐ · JavaScript — Creative coding acessível; prototipar mecânica/visual 2D rápido.
+- [konvajs/konva](https://github.com/konvajs/konva) — 15420⭐ · TypeScript — Canvas 2D com objetos, arrastar, camadas e eventos; editor/diagrama/jogo 2D.
+- [paperjs/paper.js](https://github.com/paperjs/paper.js) — 15262⭐ · TypeScript — Gráficos vetoriais e geometria 2D no canvas.
+- [dicebear/dicebear](https://github.com/dicebear/dicebear) — 10319⭐ · TypeScript — Avatares procedurais em SVG; NPC/perfil gerado por seed.
+- [jonobr1/two.js](https://github.com/jonobr1/two.js) — 9113⭐ · JavaScript — API de desenho 2D independente de renderizador (canvas/SVG/WebGL) para gráficos vetoriais e animação 2D.
+- [CreateJS/EaselJS](https://github.com/CreateJS/EaselJS) — 8173⭐ · JavaScript — Display list estilo Flash p/ canvas (sprites, tween, som).
+- [EsotericSoftware/spine-runtimes](https://github.com/EsotericSoftware/spine-runtimes) — 5409⭐ · C++ — Runtime do Spine: animação esquelética 2D profissional (personagem articulado).
+- [spritejs/spritejs](https://github.com/spritejs/spritejs) — 5385⭐ · JavaScript — Sistema gráfico 2D multiplataforma de alta performance para sprite e cena em canvas.
+- [bradley/Blotter](https://github.com/bradley/Blotter) — 3086⭐ · JavaScript — Efeitos de texto não convencionais na web; títulos e telas de menu chamativas.
+- [nosir/obelisk.js](https://github.com/nosir/obelisk.js) — 2326⭐ · JavaScript — Gráficos isométricos em pixel no canvas HTML5; montar cenário iso estilo tático/RPG 2D.
+- [vsmode/pixel8](https://github.com/vsmode/pixel8) — 2132⭐ · JavaScript — Primitivas de baixa resolução para arte e jogo pixel em React.
+- [thorvg/thorvg](https://github.com/thorvg/thorvg) — 1967⭐ · C++ — Engine de gráficos vetoriais C++ com SVG e Lottie e backend WebGPU; UI e animação vetorial em jogo nativo.
+- [pixijs-userland/pixi-viewport](https://github.com/pixijs-userland/pixi-viewport) — 1230⭐ · TypeScript — Câmera/viewport 2D configurável para PixiJS: pan, zoom, seguir personagem e limites do mundo.
+- [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) — 1170⭐ · TypeScript — Componente que dá profundidade e parallax a foto comum no dispositivo; fundo/cenário 2D vivo.
+- [rive-app/rive-wasm](https://github.com/rive-app/rive-wasm) — 1079⭐ · TypeScript — Animações interativas Rive (personagem/UI animada com state machine).
+- [pixijs-userland/particle-emitter](https://github.com/pixijs-userland/particle-emitter) — 857⭐ · TypeScript — Emissor de partículas oficial do PixiJS.
+- [bfanger/pixi-inspector](https://github.com/bfanger/pixi-inspector) — 421⭐ · TypeScript — Devtools para inspecionar cena e objetos PixiJS durante o desenvolvimento.
+- [ShukantPal/pixi-essentials](https://github.com/ShukantPal/pixi-essentials) — 306⭐ · TypeScript — Utilitários de performance e boas práticas para aplicações PixiJS.
+- [pdevine/go-asciisprite](https://github.com/pdevine/go-asciisprite) — 75⭐ · Go — Biblioteca Go de sprites ASCII/Unicode para jogo de terminal.

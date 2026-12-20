@@ -1,0 +1,27 @@
+# Python e RPG (25)
+
+- [pygame/pygame](https://github.com/pygame/pygame) — 9036⭐ · C — Biblioteca Python sobre SDL para jogos 2D no PC; o caminho clássico para RPG e protótipo em Python.
+- [CharlesPikachu/Games](https://github.com/CharlesPikachu/Games) — 5430⭐ · Python — Coleção de jogos completos em Python puro p/ estudar mecânica e estrutura.
+- [panda3d/panda3d](https://github.com/panda3d/panda3d) — 5297⭐ · C++ — Engine 3D madura para Python e C++; fazer jogo 3D programando em Python.
+- [pokepetter/ursina](https://github.com/pokepetter/ursina) — 2627⭐ · Python — Engine 3D/2D Python simples de aprender, boa p/ protótipo rápido.
+- [pythonarcade/arcade](https://github.com/pythonarcade/arcade) — 2112⭐ · Python — Framework 2D Python moderno sobre OpenGL, com física e tilemap.
+- [pygame-community/pygame-ce](https://github.com/pygame-community/pygame-ce) — 1730⭐ · C — Edição comunitária do pygame sobre SDL: biblioteca Python para jogo 2D, som e input.
+- [EasyRPG/Player](https://github.com/EasyRPG/Player) — 1286⭐ · C++ — Interpretador open-source de RPG Maker 2000/2003; estudar engine de JRPG.
+- [viblo/pymunk](https://github.com/viblo/pymunk) — 1089⭐ · Python — Física 2D de corpos rígidos em Python (Chipmunk), p/ usar com pygame.
+- [AnyRPG/AnyRPGCore](https://github.com/AnyRPG/AnyRPGCore) — 1046⭐ · C# — Engine de RPG open-source para Unity 3D em C#: sistemas de RPG (personagem, quest, combate) sobre a Unity.
+- [milos-agathon/forge3d](https://github.com/milos-agathon/forge3d) — 910⭐ · Rust — Renderizador 3D wgpu/WebGPU exposto para Python; cena 3D em jogo e ferramenta feita em Python.
+- [RPG-Paper-Maker/RPG-Paper-Maker](https://github.com/RPG-Paper-Maker/RPG-Paper-Maker) — 783⭐ · TypeScript — Engine de RPG com universo 3D e sprites 2D por interface simples, para Windows/Linux/Mac: RPG estilo papel/diroma sem programar tudo.
+- [solarus-games/solarus](https://github.com/solarus-games/solarus) — 732⭐ · C++ — Engine de action-RPG 2D estilo Zelda, com editor de quest.
+- [pygfx/wgpu-py](https://github.com/pygfx/wgpu-py) — 710⭐ · Python — WebGPU para Python; gráficos modernos em jogo/protótipo Python.
+- [lordmauve/pgzero](https://github.com/lordmauve/pgzero) — 612⭐ · Python — Pygame Zero: framework Python sem boilerplate para começar jogo 2D rápido.
+- [ppizarror/pygame-menu](https://github.com/ppizarror/pygame-menu) — 610⭐ · Python — Menu pronto e configurável p/ pygame/pygame-ce.
+- [pygame-web/pygbag](https://github.com/pygame-web/pygbag) — 529⭐ · Python — Empacota pygame p/ rodar no navegador via WASM, com servidor de teste.
+- [Grimmys/rpg_tactical_fantasy_game](https://github.com/Grimmys/rpg_tactical_fantasy_game) — 524⭐ · Python — RPG tático por turnos em pygame; exemplo de combate em grade e projeto Python aberto.
+- [rpgboss/rpgboss](https://github.com/rpgboss/rpgboss) — 325⭐ · Scala — Editor e engine de RPG point-and-click sem programar.
+- [gdquest-demos/godot-2d-jrpg-combat](https://github.com/gdquest-demos/godot-2d-jrpg-combat) — 320⭐ · GDScript — Demo de combate JRPG 2D com Active Time Battle em Godot: turno, fila de ação e party.
+- [overdev/raylib-py](https://github.com/overdev/raylib-py) — 254⭐ · Python — Binding Python da raylib: jogo 2D/3D simples com a API da raylib.
+- [Rabbid76/PyGameExamplesAndAnswers](https://github.com/Rabbid76/PyGameExamplesAndAnswers) — 241⭐ · Python — Coleção de exemplos e respostas práticas de pygame para aprender mecânicas 2D.
+- [SirFroweey/PyDark](https://github.com/SirFroweey/PyDark) — 220⭐ · Python — Framework Python/pygame 2D com multiplayer online.
+- [Nearoo/pygame-text-input](https://github.com/Nearoo/pygame-text-input) — 149⭐ · Python — Entrada de texto pelo teclado dentro do pygame (nome do jogador, chat, console).
+- [coppolaemilio/Stellar](https://github.com/coppolaemilio/Stellar) — 137⭐ · Python — IDE open-source voltada a desenvolvimento de jogos.
+- [Dungeons-of-Kathallion/Bane-Of-Wargs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs) — 17⭐ · Python — Engine modular de RPG ASCII em Python p/ terminal, focada em criar conteúdo.

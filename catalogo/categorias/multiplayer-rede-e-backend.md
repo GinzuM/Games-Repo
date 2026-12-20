@@ -1,0 +1,43 @@
+# Multiplayer, rede e backend (41)
+
+- [supabase/supabase](https://github.com/supabase/supabase) — 116235⭐ · TypeScript — Postgres + auth + realtime + storage; backend do BuddyPoke.
+- [socketio/socket.io](https://github.com/socketio/socket.io) — 63281⭐ · TypeScript — WebSocket com fallback, salas e reconexão; o padrão p/ tempo real web.
+- [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) — 61564⭐ · Go — Backend em um binário só (SQLite, auth, realtime); prototipar rápido.
+- [appwrite/appwrite](https://github.com/appwrite/appwrite) — 59107⭐ · TypeScript — Backend open-source: auth, banco, storage, funções e realtime.
+- [yjs/yjs](https://github.com/yjs/yjs) — 23206⭐ · JavaScript — CRDT p/ estado compartilhado sem conflito (editor/mundo colaborativo).
+- [websockets/ws](https://github.com/websockets/ws) — 22859⭐ · JavaScript — Servidor WebSocket Node enxuto e rápido.
+- [heroiclabs/nakama](https://github.com/heroiclabs/nakama) — 13912⭐ · Go — Servidor de jogo open-source: contas, matchmaking, chat, ranking, storage.
+- [peers/peerjs](https://github.com/peers/peerjs) — 13531⭐ · TypeScript — WebRTC P2P simplificado com sinalização pública.
+- [egametang/ET](https://github.com/egametang/ET) — 9979⭐ · C# — Framework Unity3D no cliente com servidor C# para jogo online.
+- [uNetworking/uWebSockets.js](https://github.com/uNetworking/uWebSockets.js) — 9205⭐ · C++ — WebSocket/HTTP de altíssima performance p/ servidor de jogo Node.
+- [mqttjs/MQTT.js](https://github.com/mqttjs/MQTT.js) — 9138⭐ · TypeScript — Cliente MQTT JS; mensagens via broker (transporte atual do Panteão).
+- [feross/simple-peer](https://github.com/feross/simple-peer) — 7791⭐ · JavaScript — WebRTC P2P minimalista (dados, vídeo, arquivo).
+- [colyseus/colyseus](https://github.com/colyseus/colyseus) — 7686⭐ · TypeScript — Framework multiplayer autoritativo p/ Node: salas, estado sincronizado, matchmaking.
+- [versatica/mediasoup](https://github.com/versatica/mediasoup) — 7440⭐ · C++ — SFU WebRTC p/ voz/vídeo em escala (chat de voz no jogo).
+- [partykit/partykit](https://github.com/partykit/partykit) — 5761⭐ · TypeScript — Salas em tempo real na edge (Cloudflare) p/ jogo/colaboração.
+- [ketoo/NoahGameFrame](https://github.com/ketoo/NoahGameFrame) — 4175⭐ · C++ — Framework de servidor de jogo C++ distribuído para MMO RPG/MOBA em tempo real.
+- [AmbientRun/Ambient](https://github.com/AmbientRun/Ambient) — 3909⭐ · Rust — Engine Rust focada em jogo multiplayer; referência de arquitetura de rede e ECS em tempo real.
+- [pond3r/ggpo](https://github.com/pond3r/ggpo) — 3635⭐ · C++ — Rollback netcode original (referência p/ jogo de luta online).
+- [dmotz/trystero](https://github.com/dmotz/trystero) — 2912⭐ · TypeScript — P2P WebRTC sem servidor próprio (sinalização via torrent/MQTT/Nostr).
+- [ferrumc-rs/ferrumc](https://github.com/ferrumc-rs/ferrumc) — 2480⭐ · Rust — Servidor Minecraft reimplementado em Rust; referência de servidor de mundo voxel multiplayer.
+- [lance-gg/lance](https://github.com/lance-gg/lance) — 1731⭐ · TypeScript — Servidor multiplayer Node com sincronização de estado e lag compensation.
+- [jwpttcg66/NettyGameServer](https://github.com/jwpttcg66/NettyGameServer) — 1670⭐ · Java — Servidor de jogo distribuído em Java/Netty: TCP, UDP, WebSocket, RPC e protobuf.
+- [ylmbtm/GameProject3](https://github.com/ylmbtm/GameProject3) — 1591⭐ · C++ — Framework de servidor de jogo em C++ (Socket/Asio/libuv, filas lock-free, pools) com cliente Unity 3D de MMORPG: estudar arquitetura de servidor.
+- [geckosio/geckos.io](https://github.com/geckosio/geckos.io) — 1492⭐ · TypeScript — UDP via WebRTC p/ jogo rápido (tiro/movimento) com servidor Node.
+- [jzyong/game-server](https://github.com/jzyong/game-server) — 1225⭐ · Java — Servidor de jogo distribuído em Java: gateway, lobby, lógica, behavior tree, A* e navmesh.
+- [networked-aframe/networked-aframe](https://github.com/networked-aframe/networked-aframe) — 1204⭐ · JavaScript — Framework web para experiências de realidade virtual multiusuário; mundo social 3D no navegador.
+- [eclipse-paho/paho.mqtt.javascript](https://github.com/eclipse-paho/paho.mqtt.javascript) — 1180⭐ · JavaScript — Cliente MQTT p/ navegador via WebSocket seguro.
+- [wqaetly/NKGMobaBasedOnET](https://github.com/wqaetly/NKGMobaBasedOnET) — 1013⭐ · C# — MOBA completo com frame sync, predição/rollback e skills por behavior tree p/ estudar netcode.
+- [dobyte/due](https://github.com/dobyte/due) — 1009⭐ · Go — Framework Go de servidor de jogo distribuído de alta performance.
+- [Golangltd/LollipopGo](https://github.com/Golangltd/LollipopGo) — 909⭐ · Go — Framework de servidor MMO em Go com sincronização de estado e de frame via WebSocket.
+- [geektcp/UeCore](https://github.com/geektcp/UeCore) — 857⭐ · C++ — Framework de servidor MMO RPG open-source para estudar arquitetura de mundo online.
+- [cherry-game/cherry](https://github.com/cherry-game/cherry) — 840⭐ · Go — Framework de servidor de jogo em Go com modelo de atores e conectores TCP/WebSocket/HTTP.
+- [PrismarineJS/flying-squid](https://github.com/PrismarineJS/flying-squid) — 611⭐ · JavaScript — Servidor Minecraft em JavaScript com API de alto nível: referência de servidor de mundo voxel multiplayer.
+- [damian-pastorini/reldens](https://github.com/damian-pastorini/reldens) — 595⭐ · JavaScript — Plataforma open-source de MMORPG; base pronta de servidor, mapa, batalha e personagem online.
+- [rameshvarun/netplayjs](https://github.com/rameshvarun/netplayjs) — 576⭐ · TypeScript — Rollback netcode p/ jogo P2P estilo luta/arcade no navegador.
+- [vircadia/vircadia-native-core](https://github.com/vircadia/vircadia-native-core) — 543⭐ · C++ — Ecossistema open-source de metaverso com agentes; mundo virtual multiusuário.
+- [mantou132/nesbox](https://github.com/mantou132/nesbox) — 465⭐ · TypeScript — Plataforma de jogos multiplayer online; referência de lobby/partida online na web.
+- [rune/rune](https://github.com/rune/rune) — 437⭐ · TypeScript — Plataforma que cuida de backend e rede de jogo multiplayer web (JS/TS com qualquer framework); publicar jogo online sem montar servidor.
+- [Cysharp/LogicLooper](https://github.com/Cysharp/LogicLooper) — 286⭐ · C# — Biblioteca .NET de servidor com modelo de loop de ações: tick de servidor de jogo organizado e performático.
+- [pojol/gobot](https://github.com/pojol/gobot) — 152⭐ · Go — Bot universal de teste de servidor de jogo; simular jogadores e carga.
+- [TalesMUD/talesmud](https://github.com/TalesMUD/talesmud) — 68⭐ · Go — Framework/plataforma de MUD em Go para mundo de texto multiplayer.

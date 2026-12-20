@@ -1,0 +1,168 @@
+# Interfaces gráficas (166)
+
+- [flutter/flutter](https://github.com/flutter/flutter) — 181738⭐ · Dart — Framework multiplataforma para apps mobile, desktop e web com uma base de código
+- [react/react-native](https://github.com/react/react-native) — 127169⭐ · C++ — Apps nativos iOS/Android com React
+- [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) — 52827⭐ · TypeScript — Toolkit multiplataforma para apps iOS, Android e PWA com HTML/CSS/JS
+- [streamlit/streamlit](https://github.com/streamlit/streamlit) — 46852⭐ · Python — Framework Python para criar dashboards e apps de dados rapidamente.
+- [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) — 46144⭐ · Go — Framework Go para interfaces bonitas no terminal
+- [gradio-app/gradio](https://github.com/gradio-app/gradio) — 44351⭐ · Python — Criar interfaces web e apps de ML só com Python
+- [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) — 44097⭐ · Rust — Monitor de tráfego de rede com interface gráfica em Rust
+- [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus) — 40215⭐ · Rust — Apps web, desktop e mobile em Rust.
+- [Textualize/textual](https://github.com/Textualize/textual) — 37941⭐ · Python — Interfaces ricas em Python no terminal e no navegador
+- [emilk/egui](https://github.com/emilk/egui) — 32945⭐ · Rust — GUI imediata em Rust para web e desktop.
+- [iced-rs/iced](https://github.com/iced-rs/iced) — 32338⭐ · Rust — Biblioteca GUI multiplataforma para Rust inspirada no Elm.
+- [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia) — 31966⭐ · C# — Apps desktop, mobile e WebAssembly em C#.
+- [fyne-io/fyne](https://github.com/fyne-io/fyne) — 28925⭐ · Go — Toolkit GUI multiplataforma em Go, estilo Material Design
+- [slint-ui/slint](https://github.com/slint-ui/slint) — 25066⭐ · Rust — Toolkit GUI declarativo multiplataforma.
+- [react-navigation/react-navigation](https://github.com/react-navigation/react-navigation) — 24547⭐ · TypeScript — Roteamento e navegação para apps React Native e web.
+- [dotnet/maui](https://github.com/dotnet/maui) — 23329⭐ · C# — Framework .NET para apps nativos multiplataforma mobile, tablet e desktop.
+- [redis/RedisDesktopManager](https://github.com/redis/RedisDesktopManager) — 23203⭐ · C++ — Interface gráfica para inspecionar e gerenciar bancos Redis
+- [react/react-native-web](https://github.com/react/react-native-web) — 22199⭐ · TypeScript — Componentes e APIs do React Native rodando na web.
+- [JetBrains/compose-multiplatform](https://github.com/JetBrains/compose-multiplatform) — 19543⭐ · Kotlin — Framework UI moderno em Kotlin para interfaces desktop, mobile e web.
+- [kivy/kivy](https://github.com/kivy/kivy) — 19030⭐ · Python — Framework Python de interface para desktop e celular
+- [nicbarker/clay](https://github.com/nicbarker/clay) — 18570⭐ · C — Biblioteca de layout de UI rápida em C.
+- [flet-dev/flet](https://github.com/flet-dev/flet) — 17637⭐ · Python — Apps web, mobile e desktop em tempo real só com Python
+- [microsoft/react-native-windows](https://github.com/microsoft/react-native-windows) — 17400⭐ · C++ — Apps Windows nativos com React Native
+- [zauberzeug/nicegui](https://github.com/zauberzeug/nicegui) — 16415⭐ · Python — Interfaces web em Python puro
+- [react-native-maps/react-native-maps](https://github.com/react-native-maps/react-native-maps) — 16021⭐ · TypeScript — Componente de mapa nativo para React Native
+- [hoffstadt/DearPyGui](https://github.com/hoffstadt/DearPyGui) — 15685⭐ · C++ — Toolkit GUI rápido em Python baseado em Dear ImGui, ótimo para ferramentas.
+- [FaridSafi/react-native-gifted-chat](https://github.com/FaridSafi/react-native-gifted-chat) — 14455⭐ · TypeScript — UI de chat completa para React Native.
+- [vurtun/nuklear](https://github.com/vurtun/nuklear) — 13965⭐ · C — Biblioteca GUI em C de um único header, ideal para jogos e ferramentas
+- [PySimpleGUI/PySimpleGUI](https://github.com/PySimpleGUI/PySimpleGUI) — 13834⭐ · Python — Criar janelas em Python de forma simples e intuitiva
+- [TomSchimansky/CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) — 13655⭐ · Python — Tkinter moderno e personalizável em Python.
+- [wix/react-native-navigation](https://github.com/wix/react-native-navigation) — 13171⭐ · MDX — Navegação nativa completa para React Native
+- [Juanpe/SkeletonView](https://github.com/Juanpe/SkeletonView) — 12904⭐ · Swift — Telas skeleton elegantes em Swift/iOS enquanto o conteúdo carrega.
+- [coil-kt/coil](https://github.com/coil-kt/coil) — 11980⭐ · Kotlin — Carregamento de imagens para Android e Compose Multiplatform
+- [Immediate-Mode-UI/Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) — 11576⭐ · C — GUI immediate-mode em C de um único header, ideal p/ jogos
+- [tui-cs/Terminal.Gui](https://github.com/tui-cs/Terminal.Gui) — 11348⭐ · C# — Toolkit de interface de terminal multiplataforma em .NET
+- [kivy/python-for-android](https://github.com/kivy/python-for-android) — 8958⭐ · Python — Transforma app Python em APK Android
+- [wcandillon/react-native-skia](https://github.com/wcandillon/react-native-skia) — 8814⭐ · TypeScript — Gráficos 2D de alta performance em React Native com Skia/WebGPU
+- [reactiveui/ReactiveUI](https://github.com/reactiveui/ReactiveUI) — 8560⭐ · C# — Framework MVVM reativo multiplataforma para .NET
+- [Squirrel/Squirrel.Windows](https://github.com/Squirrel/Squirrel.Windows) — 8002⭐ · C++ — Instalação e atualização de apps Windows.
+- [electron/fiddle](https://github.com/electron/fiddle) — 7803⭐ · TypeScript — Playground para experimentar com Electron
+- [TheWidlarzGroup/react-native-video](https://github.com/TheWidlarzGroup/react-native-video) — 7775⭐ · TypeScript — Componente de vídeo para React Native
+- [wxWidgets/wxWidgets](https://github.com/wxWidgets/wxWidgets) — 7349⭐ · C++ — GUI C++ multiplataforma com visual nativo.
+- [react-native-webview/react-native-webview](https://github.com/react-native-webview/react-native-webview) — 7204⭐ · TypeScript — WebView multiplataforma para React Native
+- [electron/forge](https://github.com/electron/forge) — 7183⭐ · TypeScript — Build e publicação de apps Electron.
+- [lxn/walk](https://github.com/lxn/walk) — 7098⭐ · Go — Toolkit GUI Windows para Go
+- [ChenYilong/CYLTabBarController](https://github.com/ChenYilong/CYLTabBarController) — 7085⭐ · Swift — Barra de abas animada multiplataforma.
+- [wasabeef/richeditor-android](https://github.com/wasabeef/richeditor-android) — 6343⭐ · Java — Editor de texto rico WYSIWYG para Android
+- [sshahine/JFoenix](https://github.com/sshahine/JFoenix) — 6310⭐ · Java — Componentes Material Design para JavaFX
+- [yarolegovich/DiscreteScrollView](https://github.com/yarolegovich/DiscreteScrollView) — 5759⭐ · Java — Lista rolável animada para Android.
+- [dotnet/SkiaSharp](https://github.com/dotnet/SkiaSharp) — 5668⭐ · C# — API gráfica 2D multiplataforma .NET sobre o Skia
+- [alex8088/electron-vite](https://github.com/alex8088/electron-vite) — 5655⭐ · TypeScript — Build rápido de apps Electron com Vite
+- [beeware/toga](https://github.com/beeware/toga) — 5433⭐ · Python — Toolkit Python com janelas nativas de cada sistema
+- [raysan5/raygui](https://github.com/raysan5/raygui) — 5337⭐ · C — GUI imediata simples do ecossistema raylib, ótima para jogos
+- [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) — 5225⭐ · Kotlin — Efeito liquid glass para Compose Multiplatform
+- [tauri-apps/wry](https://github.com/tauri-apps/wry) — 5108⭐ · Rust — WebView multiplataforma em Rust, base do Tauri
+- [react-native-webrtc/react-native-webrtc](https://github.com/react-native-webrtc/react-native-webrtc) — 4997⭐ · Java — Vídeo e voz WebRTC no React Native.
+- [squidowl/halloy](https://github.com/squidowl/halloy) — 4692⭐ · Rust — Cliente IRC desktop em Rust, bom exemplo de app GUI moderno
+- [thedmd/imgui-node-editor](https://github.com/thedmd/imgui-node-editor) — 4574⭐ · C++ — Editor de nós visual para Dear ImGui, ideal para ferramentas de jogo e shaders.
+- [flutter-webrtc/flutter-webrtc](https://github.com/flutter-webrtc/flutter-webrtc) — 4501⭐ · C++ — WebRTC para Flutter mobile, desktop e web.
+- [owu/wsl-dashboard](https://github.com/owu/wsl-dashboard) — 4287⭐ · Rust — Gerenciador gráfico leve de distribuições WSL no Windows
+- [wang-bin/QtAV](https://github.com/wang-bin/QtAV) — 4266⭐ · C++ — Reprodução multimídia Qt com FFmpeg.
+- [CedricGuillemet/ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo) — 4089⭐ · C++ — Gizmo 3D immediate-mode para editores com Dear ImGui
+- [NativePHP/laravel](https://github.com/NativePHP/laravel) — 3868⭐ · PHP — Empacota apps Laravel como aplicativos nativos desktop e mobile.
+- [scalessec/Toast-Swift](https://github.com/scalessec/Toast-Swift) — 3797⭐ · Swift — Notificações toast simples para apps iOS em Swift.
+- [CommunityToolkit/dotnet](https://github.com/CommunityToolkit/dotnet) — 3787⭐ · C# — Helpers e APIs .NET agnósticos de plataforma de UI
+- [redox-os/orbtk](https://github.com/redox-os/orbtk) — 3779⭐ · Rust — Toolkit de interface em Rust
+- [paceholder/nodeeditor](https://github.com/paceholder/nodeeditor) — 3735⭐ · C++ — Editor de nós Qt para programação dataflow
+- [edvin/tornadofx](https://github.com/edvin/tornadofx) — 3622⭐ · Kotlin — Framework JavaFX leve para Kotlin, interfaces desktop na JVM.
+- [setchi/FancyScrollView](https://github.com/setchi/FancyScrollView) — 3534⭐ · C# — Scroll view animada e flexível para Unity
+- [zlgopen/awtk](https://github.com/zlgopen/awtk) — 3336⭐ · C — Toolkit GUI multiplataforma, inclusive embarcado.
+- [Textualize/frogmouth](https://github.com/Textualize/frogmouth) — 3331⭐ · Python — Navegador de Markdown no terminal
+- [openjdk/jfx](https://github.com/openjdk/jfx) — 3317⭐ · C++ — Desenvolvimento principal do JavaFX
+- [pedroCabrera/PyFlow](https://github.com/pedroCabrera/PyFlow) — 3200⭐ · Python — Scripting visual por nós para Python, estilo Blueprint
+- [adrielcafe/voyager](https://github.com/adrielcafe/voyager) — 3090⭐ · Kotlin — Navegação para Compose Multiplatform.
+- [imgui-rs/imgui-rs](https://github.com/imgui-rs/imgui-rs) — 3085⭐ · Rust — Bindings Rust do Dear ImGui para ferramentas e debug de jogos
+- [singerdmx/flutter-quill](https://github.com/singerdmx/flutter-quill) — 2916⭐ · Dart — Editor de texto rico para Flutter
+- [chrisbanes/haze](https://github.com/chrisbanes/haze) — 2761⭐ · Kotlin — Blur de fundo para Compose Multiplatform
+- [CommunityToolkit/Maui](https://github.com/CommunityToolkit/Maui) — 2714⭐ · C# — Toolkit comunitário com controles e comportamentos extras para .NET MAUI.
+- [JetBrains/skija](https://github.com/JetBrains/skija) — 2656⭐ · Java — Bindings Java da biblioteca gráfica Skia.
+- [Nelarius/imnodes](https://github.com/Nelarius/imnodes) — 2506⭐ · C++ — Editor de nós pequeno e sem dependências para Dear ImGui.
+- [kivymd/KivyMD](https://github.com/kivymd/KivyMD) — 2463⭐ · Python — Widgets Material Design para apps Kivy multiplataforma
+- [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) — 2461⭐ · Rust — Apps desktop nativos em Rust renderizados na CPU
+- [vizia/vizia](https://github.com/vizia/vizia) — 2398⭐ · Rust — GUI declarativa e reativa em Rust.
+- [wxFormBuilder/wxFormBuilder](https://github.com/wxFormBuilder/wxFormBuilder) — 2371⭐ · C++ — Construtor visual de GUI wxWidgets
+- [idursun/jjui](https://github.com/idursun/jjui) — 2265⭐ · Go — Interface de terminal para o controle de versão Jujutsu
+- [alejandroautalan/pygubu](https://github.com/alejandroautalan/pygubu) — 2171⭐ · Python — Construtor visual de interfaces Tkinter para Python
+- [microcharts-dotnet/Microcharts](https://github.com/microcharts-dotnet/Microcharts) — 2076⭐ · C# — Gráficos simples multiplataforma em .NET
+- [gabdube/native-windows-gui](https://github.com/gabdube/native-windows-gui) — 2067⭐ · Rust — Toolkit GUI Windows leve em Rust
+- [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix) — 2053⭐ · Kotlin — Biblioteca de UI para Compose Multiplatform com visual refinado.
+- [irihitech/Semi.Avalonia](https://github.com/irihitech/Semi.Avalonia) — 1996⭐ · C# — Tema Semi Design para Avalonia UI
+- [codenameone/CodenameOne](https://github.com/codenameone/CodenameOne) — 1966⭐ · Java — Apps nativos iOS, Android e desktop a partir de Java
+- [cjwirth/RichEditorView](https://github.com/cjwirth/RichEditorView) — 1888⭐ · Swift — Editor de texto rico embutível em apps iOS
+- [jchanvfx/NodeGraphQt](https://github.com/jchanvfx/NodeGraphQt) — 1851⭐ · Python — Framework de interface de grafos de nós em Python com Qt
+- [rust-skia/rust-skia](https://github.com/rust-skia/rust-skia) — 1847⭐ · Rust — Bindings Rust da biblioteca gráfica Skia.
+- [tauri-apps/create-tauri-app](https://github.com/tauri-apps/create-tauri-app) — 1667⭐ · Rust — Criar projeto Tauri novo com um comando
+- [golang-ui/nuklear](https://github.com/golang-ui/nuklear) — 1604⭐ · C — Bindings Go para a biblioteca GUI nuklear em C, leve para ferramentas e jogos.
+- [irihitech/Ursa.Avalonia](https://github.com/irihitech/Ursa.Avalonia) — 1603⭐ · C# — Biblioteca de UI empresarial para apps Avalonia multiplataforma
+- [pyimgui/pyimgui](https://github.com/pyimgui/pyimgui) — 1549⭐ · Cython — Bindings Python para Dear ImGui
+- [rive-app/rive-flutter](https://github.com/rive-app/rive-flutter) — 1547⭐ · Dart — Runtime Flutter para animações interativas Rive em UI e jogos.
+- [aiekick/ImGuiFileDialog](https://github.com/aiekick/ImGuiFileDialog) — 1529⭐ · C++ — Diálogo de arquivos completo para Dear ImGui
+- [juliettef/IconFontCppHeaders](https://github.com/juliettef/IconFontCppHeaders) — 1519⭐ · C — Headers de fontes de ícones para C/C++, C#, Python, Rust e Go
+- [Textualize/textual-web](https://github.com/Textualize/textual-web) — 1482⭐ · Python — Roda TUIs e terminais no navegador
+- [visualfc/goqt](https://github.com/visualfc/goqt) — 1469⭐ · Go — Bindings Go para o framework multiplataforma Qt.
+- [Samsung/rlottie](https://github.com/Samsung/rlottie) — 1460⭐ · C++ — Biblioteca C++ leve para tocar animações Lottie
+- [pthom/imgui_bundle](https://github.com/pthom/imgui_bundle) — 1415⭐ · Python — Apps interativos Python/C++ desktop, mobile e web com Dear ImGui
+- [ArthurHub/HTML-Renderer](https://github.com/ArthurHub/HTML-Renderer) — 1409⭐ · C# — Renderiza HTML em controles .NET e PDF.
+- [yatli/fvim](https://github.com/yatli/fvim) — 1403⭐ · F# — Interface gráfica multiplataforma para Neovim em Avalonia
+- [SFML/imgui-sfml](https://github.com/SFML/imgui-sfml) — 1374⭐ · C++ — Dear ImGui integrado ao SFML para ferramentas de jogo
+- [enkisoftware/imgui_markdown](https://github.com/enkisoftware/imgui_markdown) — 1353⭐ · C++ — Markdown dentro do Dear ImGui.
+- [FXMisc/RichTextFX](https://github.com/FXMisc/RichTextFX) — 1342⭐ · Java — Área de texto rico avançada para JavaFX
+- [fabulous-dev/Fabulous](https://github.com/fabulous-dev/Fabulous) — 1313⭐ · F# — Interface declarativa F# para celular e desktop
+- [xvrh/lottie-flutter](https://github.com/xvrh/lottie-flutter) — 1304⭐ · Dart — Player Lottie nativo em Dart/Flutter
+- [fsprojects/Avalonia.FuncUI](https://github.com/fsprojects/Avalonia.FuncUI) — 1274⭐ · F# — Interfaces Avalonia em F# no estilo funcional
+- [stdware/qwindowkit](https://github.com/stdware/qwindowkit) — 1220⭐ · C++ — Janelas sem moldura multiplataforma para Qt
+- [mikepenz/multiplatform-markdown-renderer](https://github.com/mikepenz/multiplatform-markdown-renderer) — 1166⭐ · Kotlin — Renderizador Markdown para Kotlin Multiplatform com Compose.
+- [ocornut/imgui_club](https://github.com/ocornut/imgui_club) — 1152⭐ · C — Extensões extras para a interface Dear ImGui
+- [1j01/textual-paint](https://github.com/1j01/textual-paint) — 1134⭐ · Python — MS Paint completo rodando no terminal com Textual
+- [jfilter/react-native-onboarding-swiper](https://github.com/jfilter/react-native-onboarding-swiper) — 1082⭐ · JavaScript — Onboarding deslizável para apps React Native
+- [alejandroautalan/pygubu-designer](https://github.com/alejandroautalan/pygubu-designer) — 1069⭐ · Python — Designer visual de GUI Tkinter
+- [flyover/imgui-js](https://github.com/flyover/imgui-js) — 1061⭐ · TypeScript — Bindings JavaScript/TypeScript do Dear ImGui via Emscripten, GUI de jogo na web.
+- [kordamp/bootstrapfx](https://github.com/kordamp/bootstrapfx) — 1047⭐ · Java — Estilo Bootstrap para JavaFX.
+- [kas-gui/kas](https://github.com/kas-gui/kas) — 1038⭐ · Rust — Toolkit GUI em Rust com layout declarativo
+- [p-e-w/plotinus](https://github.com/p-e-w/plotinus) — 1029⭐ · Vala — Paleta de comandos pesquisável para apps GTK
+- [margelo/react-native-skottie](https://github.com/margelo/react-native-skottie) — 1025⭐ · C++ — Animações Lottie eficientes no React Native via Skia
+- [KevinnZou/compose-webview-multiplatform](https://github.com/KevinnZou/compose-webview-multiplatform) — 1022⭐ · Kotlin — WebView para Compose Multiplatform em Android, iOS e desktop.
+- [aarzilli/nucular](https://github.com/aarzilli/nucular) — 995⭐ · Go — Toolkit GUI imediato para Go, estilo Nuklear
+- [pop-os/libcosmic](https://github.com/pop-os/libcosmic) — 989⭐ · Rust — Toolkit de GUI para apps do ambiente COSMIC em Rust
+- [jithurjacob/Windows-10-Toast-Notifications](https://github.com/jithurjacob/Windows-10-Toast-Notifications) — 988⭐ · Python — Notificações toast do Windows a partir de Python.
+- [arnaudmiribel/streamlit-extras](https://github.com/arnaudmiribel/streamlit-extras) — 971⭐ · Python — Componentes reutilizáveis extras para Streamlit
+- [CSolanaM/SkeletonUI](https://github.com/CSolanaM/SkeletonUI) — 968⭐ · Swift — Animações skeleton de carregamento em SwiftUI
+- [dotnet-bluetooth-le/dotnet-bluetooth-le](https://github.com/dotnet-bluetooth-le/dotnet-bluetooth-le) — 958⭐ · C# — Plugin Bluetooth LE para .NET/MAUI multiplataforma
+- [KDAB/KDDockWidgets](https://github.com/KDAB/KDDockWidgets) — 953⭐ · C++ — Janelas encaixáveis avançadas para apps Qt
+- [wxik/react-native-rich-editor](https://github.com/wxik/react-native-rich-editor) — 942⭐ · JavaScript — Editor de texto rico leve para React Native
+- [Tlaster/PreCompose](https://github.com/Tlaster/PreCompose) — 932⭐ · Kotlin — Navegação e estado para Compose Multiplatform
+- [lrstanley/bubblezone](https://github.com/lrstanley/bubblezone) — 927⭐ · Go — Rastreamento de mouse para TUIs BubbleTea
+- [ghaerr/microwindows](https://github.com/ghaerr/microwindows) — 882⭐ · C — Sistema de janelas Nano-X para dispositivos embarcados
+- [kivy/kivy-ios](https://github.com/kivy/kivy-ios) — 858⭐ · Python — Compila Python e Kivy para apps iOS
+- [SpaiR/imgui-java](https://github.com/SpaiR/imgui-java) — 830⭐ · Java — Bindings Java do Dear ImGui
+- [NimbleMarkets/ntcharts](https://github.com/NimbleMarkets/ntcharts) — 825⭐ · Go — Gráficos de terminal para BubbleTea
+- [specta-rs/tauri-specta](https://github.com/specta-rs/tauri-specta) — 824⭐ · Rust — Comandos Tauri totalmente tipados entre Rust e frontend
+- [ranesr/SwiftIcons](https://github.com/ranesr/SwiftIcons) — 803⭐ · Swift — Biblioteca Swift para usar fontes de ícones em apps iOS.
+- [skia4delphi/skia4delphi](https://github.com/skia4delphi/skia4delphi) — 796⭐ · Pascal — API gráfica 2D multiplataforma Skia para Delphi
+- [simonkrauter/NiGui](https://github.com/simonkrauter/NiGui) — 791⭐ · Nim — Toolkit GUI desktop multiplataforma em Nim
+- [kotcrab/vis-ui](https://github.com/kotcrab/vis-ui) — 773⭐ · Java — Toolkit de UI para jogos libGDX, menus e HUDs
+- [rafallopatka/ToastNotifications](https://github.com/rafallopatka/ToastNotifications) — 764⭐ · C# — Notificações toast ricas e configuráveis para WPF
+- [wieslawsoltes/Svg.Skia](https://github.com/wieslawsoltes/Svg.Skia) — 758⭐ · C# — Renderização SVG com Skia em .NET.
+- [guark/guark](https://github.com/guark/guark) — 754⭐ · Go — Apps desktop em Go com interface web Vue/React.
+- [Chaintech-Network/ComposeMultiplatformMediaPlayer](https://github.com/Chaintech-Network/ComposeMultiplatformMediaPlayer) — 742⭐ · Kotlin — Player de mídia para Compose Multiplatform
+- [blitzarx1/egui_graphs](https://github.com/blitzarx1/egui_graphs) — 720⭐ · Rust — Widget de grafos interativos para egui em Rust
+- [Federerer/Notifications.Wpf](https://github.com/Federerer/Notifications.Wpf) — 717⭐ · C# — Notificações toast para aplicativos WPF em C#.
+- [terrakok/Compose-Multiplatform-Wizard](https://github.com/terrakok/Compose-Multiplatform-Wizard) — 714⭐ · Kotlin — Gerador de projeto Compose Multiplatform
+- [gonzalonunez/Skeleton](https://github.com/gonzalonunez/Skeleton) — 687⭐ · Swift — Skeleton screens animadas para apps iOS em Swift
+- [lucasmerlin/hello_egui](https://github.com/lucasmerlin/hello_egui) — 683⭐ · Rust — Coleção de crates úteis para a GUI egui em Rust
+- [utelle/wxsqlite3](https://github.com/utelle/wxsqlite3) — 655⭐ · C — SQLite integrado a apps wxWidgets.
+- [anhosh/egui_dock](https://github.com/anhosh/egui_dock) — 654⭐ · Rust — Janelas encaixáveis para a GUI egui em Rust
+- [orhun/flawz](https://github.com/orhun/flawz) — 624⭐ · Rust — Interface de terminal para navegar vulnerabilidades CVE
+- [jarvisteach/appJar](https://github.com/jarvisteach/appJar) — 610⭐ · Python — GUIs Tkinter simples em Python.
+- [gusgard/react-native-swiper-flatlist](https://github.com/gusgard/react-native-swiper-flatlist) — 602⭐ · TypeScript — Carrossel swiper para React Native com FlatList
+- [Akascape/py-window-styles](https://github.com/Akascape/py-window-styles) — 600⭐ · Python — Temas Windows 11 para janelas Python
+- [AvaloniaUI/Citrus.Avalonia](https://github.com/AvaloniaUI/Citrus.Avalonia) — 596⭐ · C# — Temas e estilos modernos para controles Avalonia
+- [accntech/shad-ui](https://github.com/accntech/shad-ui) — 593⭐ · C# — Biblioteca UI Avalonia inspirada em shadcn para apps desktop .NET.
+- [raysan5/rfxgen](https://github.com/raysan5/rfxgen) — 531⭐ · C — Gerador de efeitos sonoros simples do autor do raylib, ferramenta GUI para jogos.
+- [pyloid/pyloid](https://github.com/pyloid/pyloid) — 516⭐ · Python — Apps desktop web em Python, estilo Electron.
+- [AvaloniaCommunity/Avalonia.Markup.Declarative](https://github.com/AvaloniaCommunity/Avalonia.Markup.Declarative) — 513⭐ · C# — UI declarativa em C# para Avalonia
+- [emilk/egui_plot](https://github.com/emilk/egui_plot) — 502⭐ · Rust — Biblioteca de gráficos 2D em Rust para interfaces egui.
+- [ggerganov/imgui-ws](https://github.com/ggerganov/imgui-ws) — 500⭐ · C++ — Dear ImGui servido via WebSockets

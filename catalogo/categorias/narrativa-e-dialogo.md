@@ -1,0 +1,35 @@
+# Narrativa e diálogo (33)
+
+- [renpy/renpy](https://github.com/renpy/renpy) — 7167⭐ · Ren'Py — Engine de visual novel mais usada; exporta p/ web.
+- [dialogic-godot/dialogic](https://github.com/dialogic-godot/dialogic) — 6253⭐ · GDScript — Plugin do Godot para diálogos, visual novels e RPGs, com gerenciamento de personagens.
+- [inkle/ink](https://github.com/inkle/ink) — 5163⭐ · C# — Linguagem de narrativa interativa (80 Days); diálogo ramificado profissional.
+- [OpenWebGAL/WebGAL](https://github.com/OpenWebGAL/WebGAL) — 4075⭐ · TypeScript — Engine de visual novel para navegador; história ramificada rodando direto na web.
+- [klembot/twinejs](https://github.com/klembot/twinejs) — 2995⭐ · TypeScript — Criar ficção interativa/história ramificada no navegador.
+- [YarnSpinnerTool/YarnSpinner](https://github.com/YarnSpinnerTool/YarnSpinner) — 2899⭐ · C# — Diálogo estilo roteiro p/ jogo (Night in the Woods).
+- [mhgolkar/Arrow](https://github.com/mhgolkar/Arrow) — 1395⭐ · GDScript — Ferramenta de design narrativo para estruturar história e diálogo de jogo.
+- [Monogatari/Monogatari](https://github.com/Monogatari/Monogatari) — 903⭐ · TypeScript — Engine de visual novel web.
+- [YarnSpinnerTool/YarnSpinner-Unity](https://github.com/YarnSpinnerTool/YarnSpinner-Unity) — 863⭐ · C# — Yarn Spinner no Unity p/ diálogo de NPC.
+- [RimoChan/Librian](https://github.com/RimoChan/Librian) — 789⭐ · Python — Engine Python de visual novel/galgame com script simples.
+- [inkle/ink-unity-integration](https://github.com/inkle/ink-unity-integration) — 733⭐ · C# — Ink integrado ao Unity p/ diálogo profissional.
+- [Lunatic-Works/Nova](https://github.com/Lunatic-Works/Nova) — 725⭐ · C# — Framework de visual novel e aventura de texto para Unity, pensado para programador.
+- [Kirilllive/tuesday-js](https://github.com/Kirilllive/tuesday-js) — 713⭐ · HTML — Editor e engine de visual novel no navegador, sem dependências.
+- [OpenWebGAL/WebGAL_Terre](https://github.com/OpenWebGAL/WebGAL_Terre) — 671⭐ · TypeScript — Editor de visual novel/galgame; montar história ramificada com cena, personagem e diálogo.
+- [dfabulich/choicescript](https://github.com/dfabulich/choicescript) — 464⭐ · JavaScript — Engine de história ramificada estilo Choice of Games.
+- [okaybenji/text-engine](https://github.com/okaybenji/text-engine) — 377⭐ · JavaScript — Engine de aventura de texto no navegador, com jogo de exemplo.
+- [YunYouJun/advjs](https://github.com/YunYouJun/advjs) — 333⭐ · TypeScript — Engine web de aventura de texto/visual novel em TypeScript para rodar no navegador.
+- [Sisyphe42/ReignsAgent](https://github.com/Sisyphe42/ReignsAgent) — 289⭐ · JavaScript — Ferramentas para criar e jogar narrativa de cartas com escolha binária estilo Reigns.
+- [rakugoteam/Rakugo-Dialogue-System](https://github.com/rakugoteam/Rakugo-Dialogue-System) — 282⭐ · GDScript — Sistema de diálogo e narrativa para Godot inspirado no Ren'Py, para visual novel e point-and-click.
+- [Uni-Gal/Ayaka](https://github.com/Uni-Gal/Ayaka) — 244⭐ · Rust — Engine de visual novel escrita em Rust: VN nativa leve fora do navegador.
+- [novelrt/NovelRT](https://github.com/novelrt/NovelRT) — 219⭐ · C++ — Engine 2D multiplataforma em C++ com toolset forte para visual novel.
+- [johanberntsson/PunyInform](https://github.com/johanberntsson/PunyInform) — 205⭐ · C — Biblioteca compacta para aventura de texto na Z-machine, do retrô ao moderno.
+- [emptygamer/flower](https://github.com/emptygamer/flower) — 179⭐ · C# — Sistema de diálogo para Unity com formato de palavras-chave estilo KrKr.
+- [DRincs-Productions/pixi-vn](https://github.com/DRincs-Productions/pixi-vn) — 165⭐ · TypeScript — Criar visual novel multiplataforma com PixiJS e o framework JS que quiser.
+- [jcubic/gaiman](https://github.com/jcubic/gaiman) — 144⭐ · JavaScript — Engine e linguagem de jogo baseado em texto em JavaScript: aventura textual no navegador.
+- [johanberntsson/ozmoo](https://github.com/johanberntsson/ozmoo) — 143⭐ · Assembly — Interpretador Z-machine para computadores retrô; rodar aventura de texto clássica.
+- [bbuck/dragon-mud](https://github.com/bbuck/dragon-mud) — 124⭐ · Go — Engine de jogo de texto/MUD em Go com scripting Lua.
+- [benpollarduk/NetAF](https://github.com/benpollarduk/NetAF) — 91⭐ · C# — Biblioteca .NET leve para construir aventuras de texto.
+- [McFunkypants/CYOAwesome](https://github.com/McFunkypants/CYOAwesome) — 45⭐ · JavaScript — Engine HTML5 simples de adventure de texto / escolha sua aventura.
+- [invicticide/fractive](https://github.com/invicticide/fractive) — 39⭐ · TypeScript — Ferramenta de ficção interativa em Markdown para escrever história ramificada.
+- [btimofeev/instead-launcher-android](https://github.com/btimofeev/instead-launcher-android) — 35⭐ · Kotlin — Engine de ficção interativa INSTEAD portada para Android: aventura de texto no celular.
+- [MattFiler/TextAdventureToolkit](https://github.com/MattFiler/TextAdventureToolkit) — 28⭐ · C# — Toolkit p/ adventure de texto narrativo sem programar, focado no designer.
+- [PPKFS/yaifl](https://github.com/PPKFS/yaifl) — 22⭐ · Haskell — Biblioteca de ficção interativa/aventura de texto em Haskell inspirada no Inform 7.

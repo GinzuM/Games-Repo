@@ -1,0 +1,26 @@
+# Personagens e animação 3D (24)
+
+- [vrm-c/UniVRM](https://github.com/vrm-c/UniVRM) — 3453⭐ · C# — Implementação do formato VRM (avatar 3D) para Unity; importar personagem estilo VTuber/anime.
+- [jeeliz/jeelizFaceFilter](https://github.com/jeeliz/jeelizFaceFilter) — 2961⭐ · JavaScript — Detecção e tracking de rosto em tempo real no navegador; jogo controlado por expressão facial e filtro AR.
+- [shinshin86/mesh-avatar-studio](https://github.com/shinshin86/mesh-avatar-studio) — 2731⭐ · TypeScript — Transforma uma ilustração em avatar 2D animado por malha, com editor local; personagem 2D articulado a partir de desenho.
+- [pixiv/three-vrm](https://github.com/pixiv/three-vrm) — 2380⭐ · TypeScript — Avatar VRM (VTuber) rodando no Three.js com expressões e ossos.
+- [ButzYung/SystemAnimatorOnline](https://github.com/ButzYung/SystemAnimatorOnline) — 2063⭐ · JavaScript — Motion capture por webcam e XR no navegador.
+- [livliv-dev/player](https://github.com/livliv-dev/player) — 1797⭐ · TypeScript — Player de personagem 2.5D web com lip sync e rastreio facial por webcam.
+- [saturday06/VRM-Addon-for-Blender](https://github.com/saturday06/VRM-Addon-for-Blender) — 1783⭐ · Python — Importar/exportar VRM no Blender.
+- [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead) — 1756⭐ · JavaScript — Cabeça 3D falante com lip-sync p/ NPC/avatar web.
+- [hecomi/uLipSync](https://github.com/hecomi/uLipSync) — 1740⭐ · C# — Lip-sync para Unity baseado em MFCC; boca do personagem acompanha a voz do diálogo.
+- [jofizcd/Soul-of-Waifu](https://github.com/jofizcd/Soul-of-Waifu) — 1536⭐ · TypeScript — Companion 3D com IA; referência de personagem interativo.
+- [guansss/pixi-live2d-display](https://github.com/guansss/pixi-live2d-display) — 1521⭐ · TypeScript — Plugin PixiJS para exibir modelo Live2D; personagem 2D animado em visual novel/jogo web.
+- [uezo/ChatdollKit](https://github.com/uezo/ChatdollKit) — 1292⭐ · C# — Transforma modelo 3D em chatbot conversável; NPC 3D que fala com o jogador.
+- [TimoBolkart/voca](https://github.com/TimoBolkart/voca) — 1264⭐ · Python — Sintetizar animação facial 3D a partir de fala; lip sync de personagem.
+- [EvelynFan/FaceFormer](https://github.com/EvelynFan/FaceFormer) — 916⭐ · Python — Animação facial 3D dirigida por fala (CVPR 2022); lip-sync e expressão de personagem a partir de áudio.
+- [sh-akira/VirtualMotionCapture](https://github.com/sh-akira/VirtualMotionCapture) — 831⭐ · C# — Controle de modelo/avatar durante jogo VR; motion capture para personagem virtual.
+- [TimoBolkart/FLAME-Universe](https://github.com/TimoBolkart/FLAME-Universe) — 728⭐ — Recursos do modelo de cabeça 3D FLAME; gerar e animar rosto de personagem a partir de parâmetro.
+- [pengx17/live2d-forge](https://github.com/pengx17/live2d-forge) — 611⭐ · JavaScript — Pipeline de uma imagem para personagem Live2D animável com palco WebGPU; avatar 2D vivo para jogo/visual novel.
+- [sketchpunklabs/ossos](https://github.com/sketchpunklabs/ossos) — 511⭐ · TypeScript — Sistema web de animação de personagem; rig/animação no navegador.
+- [V-Sekai/godot-vrm](https://github.com/V-Sekai/godot-vrm) — 493⭐ · GDScript — Importador/exportador de avatar VRM com shader MToon para Godot; personagem anime dentro do Godot.
+- [gpsnmeajp/EasyVirtualMotionCaptureForUnity](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity) — 452⭐ · C# — Receber motion capture virtual (VMC) e aplicar no personagem dentro da Unity.
+- [M3-org/CharacterStudio](https://github.com/M3-org/CharacterStudio) — 409⭐ · JavaScript — Plataforma web open-source de criação de avatar VRM customizado.
+- [Kirakun0328/text-to-vrma](https://github.com/Kirakun0328/text-to-vrma) — 235⭐ · JavaScript — Gera animação de avatar VRM a partir de texto (text-to-motion); movimento de personagem sem captura.
+- [Kariaro/VRigUnity](https://github.com/Kariaro/VRigUnity) — 227⭐ · C# — Rastreamento de mãos para avatar VRM no Unity usando MediaPipe.
+- [tattn/VRMKit](https://github.com/tattn/VRMKit) — 207⭐ · Swift — Loader e renderizador VRM em Swift; avatar 3D em app Apple.

@@ -1,0 +1,298 @@
+# Frontend e frameworks web (296)
+
+- [react/react](https://github.com/react/react) — 251533⭐ · JavaScript — Biblioteca base para interfaces web e nativas.
+- [twbs/bootstrap](https://github.com/twbs/bootstrap) — 175220⭐ · JavaScript — Framework CSS/JS responsivo clássico para sites e painéis.
+- [d3/d3](https://github.com/d3/d3) — 114169⭐ · Shell — Visualização de dados com SVG, Canvas e HTML
+- [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) — 99224⭐ · TypeScript — CSS utilitário para montar interfaces rápido.
+- [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) — 91597⭐ · TypeScript — Gera fluxogramas e diagramas a partir de texto, como Markdown
+- [apache/echarts](https://github.com/apache/echarts) — 67996⭐ · TypeScript — Biblioteca poderosa de gráficos interativos e visualização de dados no navegador.
+- [webpack/webpack](https://github.com/webpack/webpack) — 66014⭐ · JavaScript — Empacotador clássico de módulos JavaScript.
+- [withastro/astro](https://github.com/withastro/astro) — 64756⭐ · TypeScript — Framework web focado em sites de conteúdo, rápido e com ilhas de interatividade
+- [reduxjs/redux](https://github.com/reduxjs/redux) — 61395⭐ · TypeScript — Gerenciamento de estado global previsível.
+- [nuxt/nuxt](https://github.com/nuxt/nuxt) — 61140⭐ · TypeScript — Framework full-stack Vue com SSR e rotas automáticas
+- [pmndrs/zustand](https://github.com/pmndrs/zustand) — 59136⭐ · TypeScript — Gerenciamento de estado leve e simples para React.
+- [remix-run/react-router](https://github.com/remix-run/react-router) — 56672⭐ · TypeScript — Roteamento declarativo padrão para aplicações React
+- [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) — 55904⭐ · JavaScript — Framework React para sites rápidos gerados estaticamente
+- [tldraw/tldraw](https://github.com/tldraw/tldraw) — 51908⭐ · TypeScript — SDK React para apps de canvas infinito, quadros e editores visuais.
+- [jekyll/jekyll](https://github.com/jekyll/jekyll) — 51843⭐ · Ruby — Gerador de site estático em Ruby, clássico do GitHub Pages
+- [jgthms/bulma](https://github.com/jgthms/bulma) — 50015⭐ · CSS — Framework CSS moderno baseado em Flexbox, sem JavaScript.
+- [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx) — 49702⭐ · JavaScript — Interatividade no HTML sem framework JavaScript pesado
+- [microsoft/monaco-editor](https://github.com/microsoft/monaco-editor) — 47078⭐ · JavaScript — Editor de código do VS Code embutível no navegador
+- [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form) — 44955⭐ · TypeScript — Formulários React com validação leve.
+- [meteor/meteor](https://github.com/meteor/meteor) — 44778⭐ · JavaScript — Plataforma JavaScript full-stack em tempo real
+- [nolimits4web/swiper](https://github.com/nolimits4web/swiper) — 41923⭐ · TypeScript — Slider/carrossel touch moderno com transições aceleradas por hardware.
+- [dcloudio/uni-app](https://github.com/dcloudio/uni-app) — 41702⭐ · JavaScript — Framework Vue para publicar em web, Android, iOS e mini-apps
+- [styled-components/styled-components](https://github.com/styled-components/styled-components) — 40988⭐ · TypeScript — Estilização CSS-in-JS expressiva para React e React Native
+- [videojs/video.js](https://github.com/videojs/video.js) — 40326⭐ · TypeScript — Player de vídeo open-source para HTML e React
+- [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) — 39348⭐ · TypeScript — Framework headless de editor de texto rico para a web
+- [preactjs/preact](https://github.com/preactjs/preact) — 39054⭐ · JavaScript — Alternativa leve ao React, com a mesma API moderna em poucos KB.
+- [refinedev/refine](https://github.com/refinedev/refine) — 36157⭐ · TypeScript — Framework React para painéis e ferramentas internas.
+- [airbnb/lottie-android](https://github.com/airbnb/lottie-android) — 35809⭐ · Java — Animações do After Effects leves em apps e web
+- [swc-project/swc](https://github.com/swc-project/swc) — 34227⭐ · Rust — Compilador/transpilador web rápido em Rust
+- [remix-run/remix](https://github.com/remix-run/remix) — 33500⭐ · TypeScript — Framework web full-stack React com foco em padrões da web
+- [ianstormtaylor/slate](https://github.com/ianstormtaylor/slate) — 31761⭐ · TypeScript — Framework customizável para editores de texto rico
+- [parallax/jsPDF](https://github.com/parallax/jsPDF) — 31318⭐ · JavaScript — Geração de PDF no cliente com JavaScript, útil para relatórios e recibos.
+- [statelyai/xstate](https://github.com/statelyai/xstate) — 30675⭐ · TypeScript — Máquinas de estado para lógica complexa de interface e jogo
+- [postcss/postcss](https://github.com/postcss/postcss) — 28985⭐ · TypeScript — Transformação de CSS com plugins em JS
+- [TanStack/table](https://github.com/TanStack/table) — 28738⭐ · TypeScript — Tabelas e grades de dados headless para React, Vue e Solid
+- [mobxjs/mobx](https://github.com/mobxjs/mobx) — 28205⭐ · TypeScript — Gerenciamento de estado reativo simples e escalável
+- [recharts/recharts](https://github.com/recharts/recharts) — 27946⭐ · TypeScript — Gráficos React sobre D3.
+- [quasarframework/quasar](https://github.com/quasarframework/quasar) — 27200⭐ · JavaScript — Framework Vue para web, mobile e desktop.
+- [bvaughn/react-virtualized](https://github.com/bvaughn/react-virtualized) — 27075⭐ · TypeScript — Renderização eficiente de listas e tabelas grandes em React
+- [marmelab/react-admin](https://github.com/marmelab/react-admin) — 27028⭐ · TypeScript — Framework frontend para painéis admin sobre APIs REST/GraphQL com React e Material Design.
+- [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios) — 26983⭐ · Swift — Renderiza animações vetoriais do After Effects no iOS
+- [rollup/rollup](https://github.com/rollup/rollup) — 26311⭐ · JavaScript — Bundler de módulos ES para bibliotecas e apps
+- [reduxjs/react-redux](https://github.com/reduxjs/react-redux) — 23415⭐ · TypeScript — Bindings oficiais do Redux para React
+- [jlmakes/scrollreveal](https://github.com/jlmakes/scrollreveal) — 22470⭐ · JavaScript — Anima elementos ao rolar a página
+- [redux-saga/redux-saga](https://github.com/redux-saga/redux-saga) — 22396⭐ · JavaScript — Efeitos colaterais assíncronos no Redux.
+- [bevacqua/dragula](https://github.com/bevacqua/dragula) — 22099⭐ · JavaScript — Arrastar e soltar simples em JavaScript
+- [handsontable/handsontable](https://github.com/handsontable/handsontable) — 22091⭐ · TypeScript — Grade de dados tipo planilha para web.
+- [QwikDev/qwik](https://github.com/QwikDev/qwik) — 22086⭐ · TypeScript — Apps web que carregam instantaneamente, sem hidratação pesada
+- [lit/lit](https://github.com/lit/lit) — 21938⭐ · TypeScript — Biblioteca leve para web components rápidos
+- [airbnb/visx](https://github.com/airbnb/visx) — 21141⭐ · TypeScript — Componentes de visualização de dados para React baseados em D3.
+- [basecamp/trix](https://github.com/basecamp/trix) — 20025⭐ · JavaScript — Editor de texto rico simples para escrita do dia a dia
+- [reduxjs/reselect](https://github.com/reduxjs/reselect) — 18994⭐ · TypeScript — Seletores memoizados para Redux
+- [unocss/unocss](https://github.com/unocss/unocss) — 18991⭐ · TypeScript — Engine CSS atômica sob demanda, alternativa instantânea ao Tailwind.
+- [vuejs/vitepress](https://github.com/vuejs/vitepress) — 18600⭐ · TypeScript — Gerador de site estático rápido com Vite e Vue
+- [plotly/plotly.js](https://github.com/plotly/plotly.js) — 18409⭐ · JavaScript — Biblioteca de gráficos interativos para a web
+- [enyo/dropzone](https://github.com/enyo/dropzone) — 18405⭐ · JavaScript — Upload de arquivos com drag-and-drop, prévia de imagens e barra de progresso.
+- [wangeditor-team/wangEditor](https://github.com/wangeditor-team/wangEditor) — 18344⭐ · TypeScript — Editor de texto rico para web
+- [ffmpegwasm/ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) — 18044⭐ · C — FFmpeg rodando no navegador via WebAssembly
+- [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) — 17919⭐ · TypeScript — Rolagem suave de alta qualidade para sites com animações de scroll.
+- [reduxjs/redux-thunk](https://github.com/reduxjs/redux-thunk) — 17644⭐ · TypeScript — Middleware assíncrono oficial do Redux.
+- [udecode/plate](https://github.com/udecode/plate) — 16747⭐ · TypeScript — Editor de texto rico com shadcn/ui
+- [yabwe/medium-editor](https://github.com/yabwe/medium-editor) — 16087⭐ · JavaScript — Editor de texto rico WYSIWYG estilo Medium usando contenteditable.
+- [umijs/umi](https://github.com/umijs/umi) — 16056⭐ · TypeScript — Framework React com roteamento e build integrados
+- [pyecharts/pyecharts](https://github.com/pyecharts/pyecharts) — 15788⭐ · Python — Gráficos ECharts a partir de Python.
+- [TanStack/router](https://github.com/TanStack/router) — 15476⭐ · TypeScript — Roteador type-safe e framework full-stack para React
+- [vuejs/pinia](https://github.com/vuejs/pinia) — 14786⭐ · TypeScript — Store oficial e tipada do Vue.
+- [BuilderIO/mitosis](https://github.com/BuilderIO/mitosis) — 14497⭐ · TypeScript — Escreve componente uma vez e compila para vários frameworks
+- [reduxjs/redux-devtools](https://github.com/reduxjs/redux-devtools) — 14381⭐ · TypeScript — Depurar estado Redux com viagem no tempo e replay de ações
+- [fuma-nama/fumadocs](https://github.com/fuma-nama/fumadocs) — 13867⭐ · TypeScript — Framework de documentação em React.
+- [fkhadra/react-toastify](https://github.com/fkhadra/react-toastify) — 13433⭐ · TypeScript — Notificações toast fáceis em React
+- [PlasmoHQ/plasmo](https://github.com/PlasmoHQ/plasmo) — 13366⭐ · TypeScript — Framework para criar extensões de navegador com React
+- [taye/interact.js](https://github.com/taye/interact.js) — 12951⭐ · TypeScript — Arrastar, redimensionar e gestos multi-touch no navegador
+- [VerbalExpressions/JSVerbalExpressions](https://github.com/VerbalExpressions/JSVerbalExpressions) — 12102⭐ · JavaScript — Constrói expressões regulares legíveis em JavaScript
+- [vega/vega](https://github.com/vega/vega) — 12082⭐ · JavaScript — Gramática de visualização para gráficos e dashboards
+- [CodeSeven/toastr](https://github.com/CodeSeven/toastr) — 12072⭐ · JavaScript — Notificações toast simples em JavaScript
+- [wenzhixin/bootstrap-table](https://github.com/wenzhixin/bootstrap-table) — 11808⭐ · JavaScript — Tabela avançada integrável a vários frameworks CSS
+- [FormidableLabs/victory](https://github.com/FormidableLabs/victory) — 11286⭐ · HTML — Componentes React de visualização de dados.
+- [reduxjs/redux-toolkit](https://github.com/reduxjs/redux-toolkit) — 11245⭐ · TypeScript — Toolkit oficial e opinativo para desenvolvimento com Redux
+- [timolins/react-hot-toast](https://github.com/timolins/react-hot-toast) — 11001⭐ · TypeScript — Notificações toast bonitas e leves para React.
+- [ecomfe/vue-echarts](https://github.com/ecomfe/vue-echarts) — 10753⭐ · TypeScript — Componente Vue para os gráficos do Apache ECharts.
+- [jantimon/html-webpack-plugin](https://github.com/jantimon/html-webpack-plugin) — 10713⭐ · JavaScript — Gera HTML a partir dos bundles webpack.
+- [alexfoxy/lax.js](https://github.com/alexfoxy/lax.js) — 10445⭐ · JavaScript — Animações leves ligadas ao scroll
+- [i18next/react-i18next](https://github.com/i18next/react-i18next) — 10075⭐ · JavaScript — Tradução e internacionalização em React
+- [dellacmatt/WOW](https://github.com/dellacmatt/WOW) — 9882⭐ · JavaScript — Revelar elementos com animações CSS ao rolar a página
+- [Hopding/pdf-lib](https://github.com/Hopding/pdf-lib) — 8729⭐ · TypeScript — Cria e modifica PDFs em JavaScript
+- [i18next/i18next](https://github.com/i18next/i18next) — 8674⭐ · JavaScript — Internacionalização de sites e apps com arquivos de tradução
+- [davidjerleke/embla-carousel](https://github.com/davidjerleke/embla-carousel) — 8561⭐ · TypeScript — Carrossel leve com movimento fluido e ótima precisão de swipe.
+- [NorthwoodsSoftware/GoJS](https://github.com/NorthwoodsSoftware/GoJS) — 8516⭐ · JavaScript — Diagramas interativos e fluxogramas na web.
+- [gridsome/gridsome](https://github.com/gridsome/gridsome) — 8453⭐ · JavaScript — Framework Jamstack para Vue.js, sites estáticos rápidos com GraphQL.
+- [rematch/rematch](https://github.com/rematch/rematch) — 8378⭐ · TypeScript — Framework que simplifica o uso do Redux
+- [molefrog/wouter](https://github.com/molefrog/wouter) — 7925⭐ · TypeScript — Roteador minúsculo para React e Preact.
+- [codemirror/dev](https://github.com/codemirror/dev) — 7789⭐ · JavaScript — Editor de código embutível no navegador.
+- [visionmedia/page.js](https://github.com/visionmedia/page.js) — 7660⭐ · JavaScript — Roteador client-side micro estilo Express
+- [go-echarts/go-echarts](https://github.com/go-echarts/go-echarts) — 7654⭐ · Go — Gráficos ECharts gerados em Go.
+- [0xGF/boneyard](https://github.com/0xGF/boneyard) — 7633⭐ · TypeScript — Geração automática de telas skeleton de carregamento
+- [dc-js/dc.js](https://github.com/dc-js/dc.js) — 7421⭐ · JavaScript — Gráficos multidimensionais interligados com crossfilter e D3.
+- [jspreadsheet/ce](https://github.com/jspreadsheet/ce) — 7259⭐ · JavaScript — Grade de dados interativa estilo planilha para a web
+- [TanStack/virtual](https://github.com/TanStack/virtual) — 7258⭐ · TypeScript — Virtualização headless de listas enormes para React, Vue, Svelte e Solid.
+- [jwilber/roughViz](https://github.com/jwilber/roughViz) — 7178⭐ · JavaScript — Gráficos com visual desenhado à mão no navegador
+- [mobxjs/mobx-state-tree](https://github.com/mobxjs/mobx-state-tree) — 7049⭐ · TypeScript — Gerenciamento de estado reativo tipado sobre MobX
+- [reactchartjs/react-chartjs-2](https://github.com/reactchartjs/react-chartjs-2) — 6941⭐ · TypeScript — Chart.js como componentes React.
+- [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus) — 6810⭐ · TypeScript — Toolchain unificada de desenvolvimento web.
+- [tailwindlabs/tailwindcss-typography](https://github.com/tailwindlabs/tailwindcss-typography) — 6497⭐ · JavaScript — Tipografia bonita automática para HTML com Tailwind
+- [petyosi/react-virtuoso](https://github.com/petyosi/react-virtuoso) — 6492⭐ · TypeScript — Lista virtual poderosa para React
+- [windicss/windicss](https://github.com/windicss/windicss) — 6484⭐ · TypeScript — CSS utilitário rápido sob demanda.
+- [zensical/zensical](https://github.com/zensical/zensical) — 6467⭐ · Rust — Gerador de site estático moderno da equipe do Material for MkDocs
+- [ecomfe/zrender](https://github.com/ecomfe/zrender) — 6319⭐ · TypeScript — Motor gráfico 2D leve do ECharts.
+- [i18next/next-i18next](https://github.com/i18next/next-i18next) — 6170⭐ · TypeScript — Internacionalização i18next para Next.js
+- [jonschlinkert/remarkable](https://github.com/jonschlinkert/remarkable) — 5845⭐ · JavaScript — Parser Markdown rápido e compatível com CommonMark
+- [apertureless/vue-chartjs](https://github.com/apertureless/vue-chartjs) — 5709⭐ · TypeScript — Gráficos Chart.js dentro do Vue
+- [nadbm/react-datasheet](https://github.com/nadbm/react-datasheet) — 5435⭐ · JavaScript — Grade editável tipo Excel em React.
+- [kartik-v/bootstrap-fileinput](https://github.com/kartik-v/bootstrap-fileinput) — 5328⭐ · JavaScript — Input de arquivo aprimorado com preview para Bootstrap
+- [Hufe921/canvas-editor](https://github.com/Hufe921/canvas-editor) — 5290⭐ · TypeScript — Editor de texto rico baseado em Canvas/SVG
+- [mermaid-js/mermaid-cli](https://github.com/mermaid-js/mermaid-cli) — 5234⭐ · JavaScript — Gera imagens de diagramas Mermaid pela linha de comando
+- [pdfme/pdfme](https://github.com/pdfme/pdfme) — 5208⭐ · TypeScript — Gerar PDFs com designer visual no navegador e no Node
+- [hustcc/echarts-for-react](https://github.com/hustcc/echarts-for-react) — 5010⭐ · TypeScript — Wrapper React para os gráficos Apache ECharts
+- [fastmail/Squire](https://github.com/fastmail/Squire) — 4935⭐ · TypeScript — Editor de texto rico leve para HTML arbitrário
+- [babel/babel-loader](https://github.com/babel/babel-loader) — 4831⭐ · JavaScript — Integra Babel ao webpack.
+- [mobxjs/mobx-react](https://github.com/mobxjs/mobx-react) — 4807⭐ · TypeScript — Bindings oficiais do MobX para React, estado reativo simples.
+- [suren-atoyan/monaco-react](https://github.com/suren-atoyan/monaco-react) — 4768⭐ · TypeScript — Editor Monaco (VS Code) como componente React
+- [tangbc/vue-virtual-scroll-list](https://github.com/tangbc/vue-virtual-scroll-list) — 4492⭐ · JavaScript — Lista virtualizada Vue para milhares de itens sem travar
+- [muicss/mui](https://github.com/muicss/mui) — 4467⭐ · JavaScript — Framework CSS leve estilo Material Design para sites rápidos.
+- [swimlane/ngx-charts](https://github.com/swimlane/ngx-charts) — 4353⭐ · TypeScript — Framework declarativo de gráficos para Angular
+- [vite-pwa/vite-plugin-pwa](https://github.com/vite-pwa/vite-plugin-pwa) — 4328⭐ · TypeScript — PWA sem configuração para projetos Vite.
+- [react-monaco-editor/react-monaco-editor](https://github.com/react-monaco-editor/react-monaco-editor) — 4217⭐ · TypeScript — Editor de código Monaco integrado ao React
+- [dvtng/react-loading-skeleton](https://github.com/dvtng/react-loading-skeleton) — 4215⭐ · TypeScript — Telas skeleton que se adaptam automaticamente ao layout do app React.
+- [shadowwalker/next-pwa](https://github.com/shadowwalker/next-pwa) — 4074⭐ · JavaScript — Plugin PWA sem configuração para Next.js usando Workbox.
+- [terwanerik/ScrollTrigger](https://github.com/terwanerik/ScrollTrigger) — 3964⭐ · JavaScript — Reagir a eventos de scroll na página
+- [webpack/sass-loader](https://github.com/webpack/sass-loader) — 3885⭐ · JavaScript — Compila Sass dentro do webpack.
+- [rollup/plugins](https://github.com/rollup/plugins) — 3758⭐ · JavaScript — Plugins oficiais do Rollup em um só lugar
+- [mdx-editor/editor](https://github.com/mdx-editor/editor) — 3740⭐ · TypeScript — Editor Markdown rico como componente React
+- [mciastek/sal](https://github.com/mciastek/sal) — 3688⭐ · HTML — Biblioteca leve de animação ao rolar a página
+- [JohannesKlauss/react-hotkeys-hook](https://github.com/JohannesKlauss/react-hotkeys-hook) — 3502⭐ · TypeScript — Hook React para atalhos de teclado em componentes.
+- [mbrn/material-table](https://github.com/mbrn/material-table) — 3475⭐ · JavaScript — Tabela de dados React baseada no Material-UI
+- [surmon-china/vue-codemirror](https://github.com/surmon-china/vue-codemirror) — 3470⭐ · TypeScript — Editor de código CodeMirror para Vue
+- [Maronato/vue-toastification](https://github.com/Maronato/vue-toastification) — 3354⭐ · TypeScript — Notificações toast fáceis para Vue
+- [evrone/postcss-px-to-viewport](https://github.com/evrone/postcss-px-to-viewport) — 3146⭐ · JavaScript — Plugin PostCSS que converte px em unidades de viewport para layout escalável.
+- [palantir/plottable](https://github.com/palantir/plottable) — 3140⭐ · TypeScript — Componentes modulares de gráficos sobre D3.
+- [wa0x6e/cal-heatmap](https://github.com/wa0x6e/cal-heatmap) — 3128⭐ · TypeScript — Gráfico de heatmap de calendário estilo GitHub em JavaScript.
+- [originjs/vite-plugin-federation](https://github.com/originjs/vite-plugin-federation) — 3038⭐ · TypeScript — Module Federation para Vite e Rollup.
+- [honojs/honox](https://github.com/honojs/honox) — 2966⭐ · TypeScript — Meta-framework baseado no Hono
+- [mar10/fancytree](https://github.com/mar10/fancytree) — 2957⭐ · JavaScript — Árvore/grid JavaScript com drag-and-drop e edição
+- [f5/unovis](https://github.com/f5/unovis) — 2877⭐ · TypeScript — Framework modular de visualização de dados para vários frameworks
+- [dai-shi/react-tracked](https://github.com/dai-shi/react-tracked) — 2818⭐ · TypeScript — Otimiza re-renders rastreando uso de estado com Proxies em React.
+- [ecomfe/echarts-gl](https://github.com/ecomfe/echarts-gl) — 2714⭐ · JavaScript — Extensão ECharts para visualização 3D e globo
+- [gregnb/mui-datatables](https://github.com/gregnb/mui-datatables) — 2698⭐ · JavaScript — Tabelas de dados React com Material UI
+- [leandrowd/react-responsive-carousel](https://github.com/leandrowd/react-responsive-carousel) — 2670⭐ · TypeScript — Carrossel responsivo com swipe para React.
+- [marcelodolza/iziToast](https://github.com/marcelodolza/iziToast) — 2653⭐ · JavaScript — Plugin leve de notificações toast sem dependências
+- [d3/d3-shape](https://github.com/d3/d3-shape) — 2546⭐ · JavaScript — Primitivas gráficas para visualizações D3.
+- [apvarun/toastify-js](https://github.com/apvarun/toastify-js) — 2543⭐ · JavaScript — Biblioteca leve de notificações toast em JS puro
+- [prazdevs/pinia-plugin-persistedstate](https://github.com/prazdevs/pinia-plugin-persistedstate) — 2507⭐ · TypeScript — Persistência configurável de stores Pinia
+- [clauderic/react-tiny-virtual-list](https://github.com/clauderic/react-tiny-virtual-list) — 2480⭐ · TypeScript — Virtualização de listas minúscula (3kb) para React com alturas variáveis.
+- [mobxjs/mobx.dart](https://github.com/mobxjs/mobx.dart) — 2464⭐ · Dart — Estado reativo MobX para Dart e Flutter.
+- [quantizor/markdown-to-jsx](https://github.com/quantizor/markdown-to-jsx) — 2398⭐ · TypeScript — Compila Markdown para React, Vue, Solid e HTML
+- [posva/pinia-colada](https://github.com/posva/pinia-colada) — 2269⭐ · TypeScript — Busca e cache de dados para Vue e Pinia.
+- [react-hook-form/resolvers](https://github.com/react-hook-form/resolvers) — 2268⭐ · TypeScript — Validação de formulários com Zod, Yup e outros esquemas
+- [uiwjs/react-codemirror](https://github.com/uiwjs/react-codemirror) — 2266⭐ · TypeScript — Componente React do editor de código CodeMirror 6.
+- [rcdexta/react-trello](https://github.com/rcdexta/react-trello) — 2265⭐ · JavaScript — Componentes de quadro kanban para React
+- [ant-design/ant-design-charts](https://github.com/ant-design/ant-design-charts) — 2249⭐ · TypeScript — Biblioteca de gráficos React do ecossistema Ant Design
+- [jbetancur/react-data-table-component](https://github.com/jbetancur/react-data-table-component) — 2237⭐ · TypeScript — Tabela React responsiva com ordenação, paginação e seleção
+- [Shopify/hydrogen](https://github.com/Shopify/hydrogen) — 2195⭐ · TypeScript — Primitivas de comércio Shopify para construir lojas headless com Remix.
+- [louisnw01/lightweight-charts-python](https://github.com/louisnw01/lightweight-charts-python) — 2186⭐ · TypeScript — Gráficos financeiros TradingView utilizáveis a partir do Python
+- [jossmac/react-toast-notifications](https://github.com/jossmac/react-toast-notifications) — 2154⭐ · JavaScript — Sistema de notificações toast para React
+- [cuth/postcss-pxtorem](https://github.com/cuth/postcss-pxtorem) — 2149⭐ · JavaScript — Converte px para rem via PostCSS.
+- [Elderjs/elderjs](https://github.com/Elderjs/elderjs) — 2125⭐ · TypeScript — Gerador estático Svelte focado em SEO.
+- [mobxjs/mobx-react-lite](https://github.com/mobxjs/mobx-react-lite) — 2115⭐ · TypeScript — Bindings leves de MobX para React com hooks
+- [ascorbic/unpic-img](https://github.com/ascorbic/unpic-img) — 2100⭐ · TypeScript — Componente de imagem responsiva para vários frameworks
+- [nuxt-modules/i18n](https://github.com/nuxt-modules/i18n) — 2095⭐ · TypeScript — Módulo de internacionalização oficial para Nuxt.
+- [nick-keller/react-datasheet-grid](https://github.com/nick-keller/react-datasheet-grid) — 2036⭐ · TypeScript — Grade editável estilo planilha/Airtable para React
+- [adamchainz/django-htmx](https://github.com/adamchainz/django-htmx) — 2020⭐ · JavaScript — Extensões para usar htmx com Django
+- [ecyrbe/zodios](https://github.com/ecyrbe/zodios) — 1919⭐ · TypeScript — Cliente e servidor HTTP type-safe com validação Zod
+- [kentcdodds/mdx-bundler](https://github.com/kentcdodds/mdx-bundler) — 1897⭐ · JavaScript — Compila MDX e TSX em componentes React.
+- [nuxt-modules/tailwindcss](https://github.com/nuxt-modules/tailwindcss) — 1871⭐ · TypeScript — Módulo Tailwind oficial para Nuxt.
+- [weapp-tailwindcss/weapp-tailwindcss](https://github.com/weapp-tailwindcss/weapp-tailwindcss) — 1866⭐ · TypeScript — Tailwind CSS em mini-programas e várias plataformas
+- [ratiw/vue-table](https://github.com/ratiw/vue-table) — 1821⭐ · Vue — Tabela de dados paginada para Vue.
+- [ecomfe/echarts-wordcloud](https://github.com/ecomfe/echarts-wordcloud) — 1818⭐ · JavaScript — Extensão de nuvem de palavras para ECharts
+- [angulardart/angular](https://github.com/angulardart/angular) — 1816⭐ · Dart — Framework web produtivo em Dart
+- [chenqingspring/react-lottie](https://github.com/chenqingspring/react-lottie) — 1744⭐ · JavaScript — Renderiza animações Lottie no React
+- [whitphx/streamlit-webrtc](https://github.com/whitphx/streamlit-webrtc) — 1713⭐ · Python — Vídeo e áudio em tempo real dentro do Streamlit
+- [basementstudio/scrollytelling](https://github.com/basementstudio/scrollytelling) — 1708⭐ · TypeScript — Animações de storytelling guiadas pela rolagem com GSAP
+- [scniro/react-codemirror2](https://github.com/scniro/react-codemirror2) — 1698⭐ · TypeScript — Editor de código CodeMirror como componente React
+- [lukemorales/query-key-factory](https://github.com/lukemorales/query-key-factory) — 1681⭐ · TypeScript — Chaves de cache padronizadas e tipadas para TanStack Query
+- [react-bootstrap/react-router-bootstrap](https://github.com/react-bootstrap/react-router-bootstrap) — 1671⭐ · JavaScript — Integra React Router com React Bootstrap.
+- [woutdp/live_svelte](https://github.com/woutdp/live_svelte) — 1659⭐ · Elixir — Svelte dentro do Phoenix LiveView com reatividade ponta a ponta
+- [lukasoppermann/html5sortable](https://github.com/lukasoppermann/html5sortable) — 1642⭐ · TypeScript — Listas e grades ordenáveis com drag-and-drop nativo HTML5, sem dependências.
+- [madyankin/postcss-modules](https://github.com/madyankin/postcss-modules) — 1621⭐ · JavaScript — Plugin PostCSS para usar CSS Modules em qualquer lugar.
+- [esm-dev/modern-monaco](https://github.com/esm-dev/modern-monaco) — 1618⭐ · TypeScript — Editor Monaco moderno e leve no navegador.
+- [akveo/ng2-smart-table](https://github.com/akveo/ng2-smart-table) — 1616⭐ · TypeScript — Tabela de dados inteligente para Angular
+- [hanford/next-offline](https://github.com/hanford/next-offline) — 1594⭐ · JavaScript — App Next.js offline com service worker do Workbox
+- [rails/tailwindcss-rails](https://github.com/rails/tailwindcss-rails) — 1581⭐ · Ruby — Integração oficial do Tailwind CSS com Ruby on Rails
+- [JedWatson/react-codemirror](https://github.com/JedWatson/react-codemirror) — 1548⭐ · JavaScript — CodeMirror como componente React.
+- [ecomfe/echarts-liquidfill](https://github.com/ecomfe/echarts-liquidfill) — 1528⭐ · JavaScript — Gráfico de líquido animado para ECharts.
+- [excid3/tailwindcss-stimulus-components](https://github.com/excid3/tailwindcss-stimulus-components) — 1512⭐ · JavaScript — Componentes interativos Tailwind com Stimulus, estilo Bootstrap JS
+- [eisman/neo4jd3](https://github.com/eisman/neo4jd3) — 1488⭐ · JavaScript — Visualização de grafos Neo4j com D3.js.
+- [python-babel/babel](https://github.com/python-babel/babel) — 1474⭐ · Python — Biblioteca de internacionalização para Python
+- [sadmann7/file-uploader](https://github.com/sadmann7/file-uploader) — 1423⭐ · TypeScript — Uploader de arquivos com shadcn/ui e Radix
+- [postcss/postcss-import](https://github.com/postcss/postcss-import) — 1411⭐ · JavaScript — Plugin PostCSS para importar e juntar arquivos CSS
+- [justinribeiro/lite-youtube](https://github.com/justinribeiro/lite-youtube) — 1380⭐ · TypeScript — Embed leve e rápido de vídeo do YouTube
+- [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) — 1377⭐ · TypeScript — Usar language servers em editores Monaco na web
+- [styled-components/vue-styled-components](https://github.com/styled-components/vue-styled-components) — 1375⭐ · JavaScript — CSS-in-JS styled-components adaptado para Vue
+- [schrodinger/fixed-data-table-2](https://github.com/schrodinger/fixed-data-table-2) — 1305⭐ · JavaScript — Tabela React para milhões de linhas com virtualização
+- [PablocFonseca/streamlit-aggrid](https://github.com/PablocFonseca/streamlit-aggrid) — 1298⭐ · Python — Componente Ag-Grid para Streamlit
+- [d3/d3-hierarchy](https://github.com/d3/d3-hierarchy) — 1286⭐ · JavaScript — Algoritmos de layout 2D para dados hierárquicos
+- [justpy-org/justpy](https://github.com/justpy-org/justpy) — 1280⭐ · JavaScript — Framework web Python sem programar frontend
+- [joe223/tiny-swiper](https://github.com/joe223/tiny-swiper) — 1274⭐ · TypeScript — Carrossel JavaScript leve e extensível.
+- [nuxt-community/pwa-module](https://github.com/nuxt-community/pwa-module) — 1256⭐ · TypeScript — PWA sem configuração para Nuxt.
+- [marmelab/EventDrops](https://github.com/marmelab/EventDrops) — 1249⭐ · JavaScript — Visualização de eventos no tempo com D3.js
+- [albingroen/react-cmdk](https://github.com/albingroen/react-cmdk) — 1234⭐ · TypeScript — Command palette rápido e acessível para React
+- [mobxjs/mobx-utils](https://github.com/mobxjs/mobx-utils) — 1218⭐ · TypeScript — Utilitários e padrões para MobX.
+- [fabian-hiller/modular-forms](https://github.com/fabian-hiller/modular-forms) — 1208⭐ · TypeScript — Formulários tipados para Solid, Qwik e Preact.
+- [rive-app/rive-react](https://github.com/rive-app/rive-react) — 1201⭐ · TypeScript — Runtime React para animações interativas Rive
+- [postcss/postcss-nested](https://github.com/postcss/postcss-nested) — 1201⭐ · JavaScript — Plugin PostCSS para regras CSS aninhadas estilo Sass.
+- [couds/react-bulma-components](https://github.com/couds/react-bulma-components) — 1194⭐ · JavaScript — Componentes React para Bulma
+- [realrashid/sweet-alert](https://github.com/realrashid/sweet-alert) — 1153⭐ · PHP — Popups acessíveis e customizáveis para Laravel
+- [glimmerjs/glimmer-vm](https://github.com/glimmerjs/glimmer-vm) — 1149⭐ · TypeScript — Motor de renderização do Ember.
+- [PaloAltoNetworks/docusaurus-openapi-docs](https://github.com/PaloAltoNetworks/docusaurus-openapi-docs) — 1113⭐ · TypeScript — Gera referência de API OpenAPI dentro do Docusaurus
+- [KevinVandy/mantine-react-table](https://github.com/KevinVandy/mantine-react-table) — 1102⭐ · TypeScript — Tabela de dados completa Mantine baseada em TanStack Table.
+- [foxhound87/mobx-formkit](https://github.com/foxhound87/mobx-formkit) — 1095⭐ · TypeScript — Estado reativo de formulários com MobX.
+- [pdfslick/pdfslick](https://github.com/pdfslick/pdfslick) — 1092⭐ · TypeScript — Visualizador de PDF interativo para React, Solid, Svelte e JS puro.
+- [react-native-skia/react-native-skia](https://github.com/react-native-skia/react-native-skia) — 1091⭐ · Python — Gráficos 2D de alta performance via Skia no React Native
+- [styled-components/babel-plugin-styled-components](https://github.com/styled-components/babel-plugin-styled-components) — 1076⭐ · JavaScript — Melhora debug e SSR do styled-components.
+- [csstools/postcss-plugins](https://github.com/csstools/postcss-plugins) — 1066⭐ · CSS — Coleção oficial de plugins PostCSS.
+- [preactjs/preact-router](https://github.com/preactjs/preact-router) — 1053⭐ · JavaScript — Roteador de URL para Preact
+- [causaly/zod-validation-error](https://github.com/causaly/zod-validation-error) — 1030⭐ · TypeScript — Transforma erros de validação Zod em mensagens amigáveis ao usuário.
+- [react-component/field-form](https://github.com/react-component/field-form) — 1026⭐ · TypeScript — Gerenciador de formulários React performático.
+- [tldraw/signia](https://github.com/tldraw/signia) — 989⭐ · TypeScript — Sinais reativos escaláveis do tldraw para estado no frontend
+- [HoudiniGraphql/houdini](https://github.com/HoudiniGraphql/houdini) — 984⭐ · Go — Framework GraphQL para SvelteKit
+- [rintoj/ngx-virtual-scroller](https://github.com/rintoj/ngx-virtual-scroller) — 982⭐ · TypeScript — Rolagem virtual/infinita de listas grandes em Angular.
+- [i18next/i18next-browser-languageDetector](https://github.com/i18next/i18next-browser-languageDetector) — 973⭐ · JavaScript — Detector de idioma do navegador para i18next
+- [mjackson/remix-the-web](https://github.com/mjackson/remix-the-web) — 969⭐ · TypeScript — Ferramentas open source para Remix e outros frameworks
+- [wsmd/react-use-form-state](https://github.com/wsmd/react-use-form-state) — 924⭐ · JavaScript — Hook React para estado de formulários e campos
+- [TanStack/store](https://github.com/TanStack/store) — 921⭐ · TypeScript — Store reativo tipado e agnóstico de framework
+- [easyops-cn/docusaurus-search-local](https://github.com/easyops-cn/docusaurus-search-local) — 916⭐ · TypeScript — Busca local/offline para sites Docusaurus
+- [ardeora/solid-toast](https://github.com/ardeora/solid-toast) — 906⭐ · TypeScript — Notificações toast customizáveis para SolidJS
+- [charkour/zundo](https://github.com/charkour/zundo) — 904⭐ · TypeScript — Middleware de desfazer/refazer para Zustand
+- [BrockReece/vue-kanban](https://github.com/BrockReece/vue-kanban) — 823⭐ · JavaScript — Quadro Kanban drag-and-drop como componente Vue.
+- [Aejkatappaja/phantom-ui](https://github.com/Aejkatappaja/phantom-ui) — 820⭐ · TypeScript — Skeleton loader inteligente como Web Component para qualquer framework
+- [chartjs/chartjs-chart-financial](https://github.com/chartjs/chartjs-chart-financial) — 813⭐ · JavaScript — Gráficos financeiros para Chart.js
+- [react-component/virtual-list](https://github.com/react-component/virtual-list) — 813⭐ · TypeScript — Lista virtualizada para React.
+- [777genius/tiptap-vuetify](https://github.com/777genius/tiptap-vuetify) — 811⭐ · TypeScript — Editor Tiptap integrado ao Vuetify
+- [donatso/family-chart](https://github.com/donatso/family-chart) — 811⭐ · TypeScript — Visualização de árvore genealógica/familiar construída com D3.
+- [angelofallars/htmx-go](https://github.com/angelofallars/htmx-go) — 806⭐ · Go — Projetos HTMX com Go de forma rápida
+- [sveltejs/svelte-virtual-list](https://github.com/sveltejs/svelte-virtual-list) — 772⭐ · JavaScript — Lista virtualizada para Svelte.
+- [ThibaultJanBeyer/DragSelect](https://github.com/ThibaultJanBeyer/DragSelect) — 767⭐ · HTML — Seleção e arrastar elementos com mouse, sem dependências.
+- [floodfx/liveviewjs](https://github.com/floodfx/liveviewjs) — 761⭐ · TypeScript — Apps reativos estilo LiveView em Node e Deno
+- [LucasLeandro1204/vue-content-loading](https://github.com/LucasLeandro1204/vue-content-loading) — 745⭐ · Vue — Skeleton loading em SVG para Vue
+- [preactjs/preact-render-to-string](https://github.com/preactjs/preact-render-to-string) — 734⭐ · JavaScript — Renderização universal/SSR para Preact
+- [folke/esbuild-runner](https://github.com/folke/esbuild-runner) — 732⭐ · TypeScript — Transpilação rápida de JS/TS/JSX com esbuild
+- [snehilvj/dash-mantine-components](https://github.com/snehilvj/dash-mantine-components) — 727⭐ · TypeScript — Componentes Mantine para Plotly Dash
+- [mariusmuntean/ChartJs.Blazor](https://github.com/mariusmuntean/ChartJs.Blazor) — 710⭐ · C# — Gráficos Chart.js dentro do Blazor
+- [4lejandrito/next-plausible](https://github.com/4lejandrito/next-plausible) — 710⭐ · TypeScript — Integração do Plausible Analytics com Next.js
+- [egoist/vue-monaco](https://github.com/egoist/vue-monaco) — 702⭐ · JavaScript — Componente Monaco Editor para Vue
+- [wimdeblauwe/htmx-spring-boot](https://github.com/wimdeblauwe/htmx-spring-boot) — 690⭐ · Java — Helpers HTMX para Spring Boot e Thymeleaf
+- [egoist/rollup-plugin-postcss](https://github.com/egoist/rollup-plugin-postcss) — 688⭐ · JavaScript — Integração Rollup + PostCSS
+- [hCaptcha/react-hcaptcha](https://github.com/hCaptcha/react-hcaptcha) — 687⭐ · TypeScript — Componente hCaptcha para React e Preact, proteção contra bots.
+- [eduardoborges/use-mask-input](https://github.com/eduardoborges/use-mask-input) — 686⭐ · TypeScript — Máscaras de input p/ React/Vue c/ React Hook Form
+- [team-innovation/vue-sfc-rollup](https://github.com/team-innovation/vue-sfc-rollup) — 680⭐ · JavaScript — Gerar componentes Vue redistribuíveis com Rollup
+- [sadmann7/sortable](https://github.com/sadmann7/sortable) — 671⭐ · TypeScript — Lista ordenável drag-and-drop com shadcn/ui, Radix e dnd-kit.
+- [AlgusDark/bloomer](https://github.com/AlgusDark/bloomer) — 669⭐ · TypeScript — Componentes React para Bulma
+- [i18next/i18next-scanner](https://github.com/i18next/i18next-scanner) — 669⭐ · JavaScript — Extrai chaves de tradução do código.
+- [postcss/postcss-load-config](https://github.com/postcss/postcss-load-config) — 661⭐ · JavaScript — Carregamento automático de configuração do PostCSS
+- [blaze-slider/blaze-slider](https://github.com/blaze-slider/blaze-slider) — 652⭐ · TypeScript — Slider rápido e leve para sites de alta performance.
+- [kutlugsahin/smooth-dnd](https://github.com/kutlugsahin/smooth-dnd) — 650⭐ · TypeScript — Biblioteca de arrastar e soltar suave para JavaScript
+- [asseinfo/react-kanban](https://github.com/asseinfo/react-kanban) — 646⭐ · JavaScript — Quadro kanban embutível em React.
+- [dohomi/react-hook-form-mui](https://github.com/dohomi/react-hook-form-mui) — 644⭐ · JavaScript — Componentes Material-UI prontos para react-hook-form.
+- [jonasgeiler/svelte-tiny-virtual-list](https://github.com/jonasgeiler/svelte-tiny-virtual-list) — 642⭐ · Svelte — Lista virtualizada leve para Svelte
+- [stacksjs/stacks](https://github.com/stacksjs/stacks) — 640⭐ · TypeScript — Framework moderno para apps, nuvens e bibliotecas
+- [ecomfe/echarts-stat](https://github.com/ecomfe/echarts-stat) — 635⭐ · HTML — Ferramentas estatísticas para os gráficos do Apache ECharts.
+- [maxatwork/form2js](https://github.com/maxatwork/form2js) — 633⭐ · TypeScript — Converte formulários do navegador em objetos estruturados
+- [Mamboleoo/DecorativeBackgrounds](https://github.com/Mamboleoo/DecorativeBackgrounds) — 632⭐ · HTML — Fundos decorativos animados com WebGL e GSAP para landing pages.
+- [chartjs/chartjs-plugin-annotation](https://github.com/chartjs/chartjs-plugin-annotation) — 625⭐ · JavaScript — Anotações e linhas de referência em gráficos Chart.js
+- [willmendesneto/ngx-skeleton-loader](https://github.com/willmendesneto/ngx-skeleton-loader) — 623⭐ · TypeScript — Skeleton loading animado para Angular
+- [chartjs/chartjs-plugin-zoom](https://github.com/chartjs/chartjs-plugin-zoom) — 622⭐ · JavaScript — Zoom e pan em gráficos Chart.js.
+- [developerdizzle/react-virtual-list](https://github.com/developerdizzle/react-virtual-list) — 620⭐ · JavaScript — Componente simples de lista virtualizada em React
+- [galaxuslabs/yak](https://github.com/galaxuslabs/yak) — 619⭐ · TypeScript — CSS-in-JS com sintaxe CSS pura em TypeScript e zero runtime.
+- [onesine/react-tailwindcss-datepicker](https://github.com/onesine/react-tailwindcss-datepicker) — 609⭐ · TypeScript — Seletor de datas React com Tailwind
+- [postcss/postcss-custom-properties](https://github.com/postcss/postcss-custom-properties) — 595⭐ · JavaScript — Variáveis CSS compiladas via PostCSS.
+- [serdarciplak/BlazorMonaco](https://github.com/serdarciplak/BlazorMonaco) — 593⭐ · C# — Componente Monaco Editor para Blazor
+- [Valian/live_vue](https://github.com/Valian/live_vue) — 590⭐ · Elixir — Reatividade de ponta a ponta entre Phoenix LiveView e Vue
+- [randyzwitch/streamlit-folium](https://github.com/randyzwitch/streamlit-folium) — 589⭐ · Python — Componente de mapas Folium dentro do Streamlit
+- [zwhGithub/vue-swiper](https://github.com/zwhGithub/vue-swiper) — 582⭐ · JavaScript — Carrossel touch para Vue.
+- [vite-pwa/nuxt](https://github.com/vite-pwa/nuxt) — 580⭐ · TypeScript — Plugin PWA zero-config para Nuxt
+- [nagix/chartjs-plugin-streaming](https://github.com/nagix/chartjs-plugin-streaming) — 579⭐ · JavaScript — Plugin Chart.js p/ dados em tempo real
+- [khalidabuhakmeh/Htmx.Net](https://github.com/khalidabuhakmeh/Htmx.Net) — 577⭐ · C# — Helpers HTMX para ASP.NET
+- [HC200ok/vue3-easy-data-table](https://github.com/HC200ok/vue3-easy-data-table) — 552⭐ · Vue — Tabela de dados customizável e fácil para Vue 3.
+- [pinqy520/mobx-persist](https://github.com/pinqy520/mobx-persist) — 551⭐ · TypeScript — Persiste stores MobX no armazenamento local
+- [i18next/i18next-parser](https://github.com/i18next/i18next-parser) — 551⭐ · JavaScript — Extrair chaves de tradução do código e gerenciar catálogos
+- [trainline/react-skeletor](https://github.com/trainline/react-skeletor) — 545⭐ · TypeScript — Skeleton loading para React
+- [ui-router/react](https://github.com/ui-router/react) — 542⭐ · TypeScript — Roteamento por estados para React.
+- [cloud-annotations/docusaurus-openapi](https://github.com/cloud-annotations/docusaurus-openapi) — 536⭐ · TypeScript — Referência de API OpenAPI no Docusaurus.
+- [typesense/typesense-instantsearch-adapter](https://github.com/typesense/typesense-instantsearch-adapter) — 531⭐ · JavaScript — Interface de busca instantânea ligada ao Typesense
+- [IvanJosipovic/BlazorTable](https://github.com/IvanJosipovic/BlazorTable) — 530⭐ · C# — Tabela Blazor com ordenação, paginação e filtros
+- [CodeDredd/pinia-orm](https://github.com/CodeDredd/pinia-orm) — 527⭐ · TypeScript — Acesso estilo ORM ao estado Pinia no Vue
+- [i18next/i18next-http-backend](https://github.com/i18next/i18next-http-backend) — 524⭐ · JavaScript — Carrega traduções i18next via HTTP no navegador e Node.
+- [CodinGame/monaco-vscode-api](https://github.com/CodinGame/monaco-vscode-api) — 521⭐ · TypeScript — API pública do VS Code plugada no editor Monaco na web.
+- [zouhir/preact-habitat](https://github.com/zouhir/preact-habitat) — 518⭐ · JavaScript — Widgets Preact em qualquer página hospedeira.

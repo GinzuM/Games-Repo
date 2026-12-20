@@ -1,0 +1,112 @@
+# Plataformas e apps prontos (110)
+
+- [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — 80705⭐ · Dart — Workspace colaborativo open source estilo Notion, com dados sob seu controle.
+- [strapi/strapi](https://github.com/strapi/strapi) — 73627⭐ · TypeScript — CMS headless open-source em JavaScript/TypeScript, totalmente customizável
+- [meta/docusaurus](https://github.com/meta/docusaurus) — 66963⭐ · TypeScript — Sites de documentação fáceis de manter, feitos pela Meta
+- [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) — 64533⭐ · JavaScript — Editor de diagramas draw.io em aplicativo desktop via Electron.
+- [odoo/odoo](https://github.com/odoo/odoo) — 56599⭐ · Python — Suíte ERP open source com apps de negócio
+- [TryGhost/Ghost](https://github.com/TryGhost/Ghost) — 56064⭐ · TypeScript — Publicação, assinaturas e newsletter prontos.
+- [AlistGo/alist](https://github.com/AlistGo/alist) — 50547⭐ · Go — Lista de arquivos e WebDAV unificando vários armazenamentos
+- [discourse/discourse](https://github.com/discourse/discourse) — 48213⭐ · Ruby — Plataforma completa de fórum e comunidade
+- [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) — 46686⭐ · TypeScript — Chat corporativo open-source auto-hospedável, tipo Slack próprio
+- [payloadcms/payload](https://github.com/payloadcms/payload) — 46348⭐ · TypeScript — CMS headless e painel admin em Next.js.
+- [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) — 41390⭐ · TypeScript — Plataforma para painéis admin e ferramentas internas
+- [medusajs/medusa](https://github.com/medusajs/medusa) — 37789⭐ · TypeScript — Plataforma de e-commerce flexível e customizável
+- [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) — 37639⭐ · TypeScript — Criar e editar diagramas draw.io conversando com IA, web e desktop.
+- [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) — 30456⭐ · TypeScript — Videoconferência pronta e incorporável.
+- [hcengineering/platform](https://github.com/hcengineering/platform) — 28358⭐ · TypeScript — Plataforma tudo-em-um de gestão de projetos, alternativa a Linear/Jira/Slack/Notion.
+- [squidfunk/mkdocs-material](https://github.com/squidfunk/mkdocs-material) — 27689⭐ · Python — Gerador de documentação bonita a partir de Markdown
+- [mattermost-community/focalboard](https://github.com/mattermost-community/focalboard) — 26586⭐ · TypeScript — Quadros kanban self-hosted estilo Trello e Notion
+- [krayin/laravel-crm](https://github.com/krayin/laravel-crm) — 24383⭐ · PHP — CRM open source em Laravel
+- [yorukot/superfile](https://github.com/yorukot/superfile) — 24268⭐ · Go — Gerenciador de arquivos moderno no terminal.
+- [saleor/saleor](https://github.com/saleor/saleor) — 23675⭐ · Python — API de e-commerce headless completa.
+- [docmost/docmost](https://github.com/docmost/docmost) — 22698⭐ · TypeScript — Wiki colaborativa e documentação self-hosted, alternativa ao Notion/Confluence
+- [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) — 22337⭐ · Rust — CAD paramétrico 3D open source em Rust, desktop e web
+- [matomo-org/matomo](https://github.com/matomo-org/matomo) — 22105⭐ · PHP — Analytics web open-source auto-hospedado, alternativa ao Google Analytics
+- [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) — 20388⭐ · TypeScript — Gera diagramas de arquitetura de qualquer repo do GitHub
+- [windmill-labs/windmill](https://github.com/windmill-labs/windmill) — 19176⭐ · Rust — Workflows, apps internos e automações self-hosted.
+- [apitable/apitable](https://github.com/apitable/apitable) — 15694⭐ · TypeScript — Plataforma low-code colaborativa estilo planilha/banco de dados
+- [HMCL-dev/HMCL](https://github.com/HMCL-dev/HMCL) — 11264⭐ · Java — Launcher de Minecraft multiplataforma feito em JavaFX
+- [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) — 9888⭐ · TypeScript — Gestão de investimentos open source com Angular e NestJS
+- [redis/RedisInsight](https://github.com/redis/RedisInsight) — 8973⭐ · TypeScript — Interface gráfica oficial do Redis.
+- [BuilderIO/builder](https://github.com/BuilderIO/builder) — 8902⭐ · TypeScript — Editor visual para React, Vue, Svelte e Qwik.
+- [vendurehq/vendure](https://github.com/vendurehq/vendure) — 8662⭐ · TypeScript — Plataforma de e-commerce headless em TypeScript, NestJS, React e GraphQL.
+- [Lake1059/FFmpegFreeUI](https://github.com/Lake1059/FFmpegFreeUI) — 8660⭐ · Visual Basic .NET — Interface gráfica completa para o FFmpeg no Windows
+- [usefathom/fathom](https://github.com/usefathom/fathom) — 8037⭐ · Go — Analytics de site simples e focado em privacidade
+- [42wim/matterbridge](https://github.com/42wim/matterbridge) — 7637⭐ · Go — Ponte que conecta Discord, Telegram, WhatsApp, Matrix e outros chats
+- [ajnart/homarr](https://github.com/ajnart/homarr) — 7182⭐ · TypeScript — Página inicial personalizável para serviços e containers em casa
+- [modelscope/FunClip](https://github.com/modelscope/FunClip) — 6719⭐ · Python — Transcrição e corte de vídeo com IA e UI Gradio
+- [obsidiandynamics/kafdrop](https://github.com/obsidiandynamics/kafdrop) — 6158⭐ · Java — Interface web para inspecionar Kafka.
+- [mongo-express/mongo-express](https://github.com/mongo-express/mongo-express) — 5992⭐ · JavaScript — Admin web para MongoDB.
+- [remsky/Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) — 5816⭐ · Python — API de texto para voz pronta em Docker.
+- [colanode/colanode](https://github.com/colanode/colanode) — 5267⭐ · TypeScript — Alternativa local-first a Slack e Notion
+- [immense/Remotely](https://github.com/immense/Remotely) — 5095⭐ · C# — Controle remoto e scripts remotos self-hosted em .NET/Blazor
+- [szabodanika/microbin](https://github.com/szabodanika/microbin) — 4681⭐ · Rust — App de compartilhamento de arquivos e encurtador em Rust
+- [tianma-if/edgeever](https://github.com/tianma-if/edgeever) — 4523⭐ · TypeScript — App de notas auto-hospedável estilo Notion, roda em Cloudflare ou Docker
+- [apankrat/nullboard](https://github.com/apankrat/nullboard) — 4142⭐ · HTML — Quadro kanban minimalista e leve.
+- [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) — 4033⭐ · TypeScript — Alternativa open-source offline-first ao Notion e Confluence
+- [Textualize/toolong](https://github.com/Textualize/toolong) — 3971⭐ · Python — App de terminal para ver e buscar em logs
+- [fastapi-admin/fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) — 3828⭐ · Python — Painel admin pronto sobre FastAPI.
+- [Codennnn/vue-color-avatar](https://github.com/Codennnn/vue-color-avatar) — 3763⭐ · Vue — Gerador de avatar colorido feito só no frontend
+- [msgbyte/tailchat](https://github.com/msgbyte/tailchat) — 3651⭐ · TypeScript — App de chat/workspace self-hosted estilo Slack/Discord
+- [jitsi/docker-jitsi-meet](https://github.com/jitsi/docker-jitsi-meet) — 3647⭐ · Lua — Videoconferência Jitsi Meet via Docker
+- [diced/zipline](https://github.com/diced/zipline) — 3557⭐ · TypeScript — Servidor de upload e compartilhamento de arquivos self-hosted
+- [microweber/microweber](https://github.com/microweber/microweber) — 3449⭐ · HTML — Construtor de sites arrastar-e-soltar com CMS e e-commerce
+- [buqiyuan/vite-vue3-lowcode](https://github.com/buqiyuan/vite-vue3-lowcode) — 3408⭐ · TypeScript — Plataforma low-code visual drag-and-drop em Vue 3 para montar páginas H5.
+- [ospfranco/sol](https://github.com/ospfranco/sol) — 3259⭐ · TypeScript — Launcher e command palette para macOS
+- [veeso/termscp](https://github.com/veeso/termscp) — 3197⭐ · Rust — Explorador e transferência de arquivos no terminal via SFTP e S3
+- [miroslavpejic85/mirotalksfu](https://github.com/miroslavpejic85/mirotalksfu) — 3188⭐ · JavaScript — Videoconferência WebRTC self-hosted alternativa ao Zoom/Meet
+- [dooit-org/dooit](https://github.com/dooit-org/dooit) — 2985⭐ · Python — Gerenciador de tarefas bonito no terminal
+- [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) — 2909⭐ · JavaScript — Base de conhecimento self-hosted
+- [beilunyang/moemail](https://github.com/beilunyang/moemail) — 2858⭐ · TypeScript — Serviço de e-mail temporário com Next.js e Cloudflare
+- [Darkatse/TauriTavern](https://github.com/Darkatse/TauriTavern) — 2681⭐ · JavaScript — SillyTavern reescrito em Tauri/Rust
+- [flaskbb/flaskbb](https://github.com/flaskbb/flaskbb) — 2663⭐ · Python — Software de fórum clássico em Flask
+- [revezone/revezone](https://github.com/revezone/revezone) — 2663⭐ · TypeScript — Ferramenta local-first de notas e quadro branco estilo segundo cérebro
+- [estruyf/vscode-front-matter](https://github.com/estruyf/vscode-front-matter) — 2556⭐ · TypeScript — CMS dentro do VS Code para sites estáticos Hugo, Jekyll e Next
+- [RocketChat/Rocket.Chat.ReactNative](https://github.com/RocketChat/Rocket.Chat.ReactNative) — 2429⭐ · TypeScript — Cliente mobile open source do Rocket.Chat
+- [documize/community](https://github.com/documize/community) — 2420⭐ · JavaScript — Wiki e documentação interna alternativa ao Confluence
+- [mrvautin/expressCart](https://github.com/mrvautin/expressCart) — 2249⭐ · JavaScript — Loja virtual completa em Node.js com Stripe, PayPal e outros pagamentos.
+- [Kopuz-org/kopuz](https://github.com/Kopuz-org/kopuz) — 2063⭐ · Rust — Player de música em Rust com Dioxus
+- [zhitongblog/solomd](https://github.com/zhitongblog/solomd) — 1975⭐ · TypeScript — Editor Markdown WYSIWYG leve em Tauri/Rust com quadros tldraw/Excalidraw.
+- [hashicorp-forge/hermes](https://github.com/hashicorp-forge/hermes) — 1911⭐ · TypeScript — Gestão de documentos da HashiCorp
+- [itswadesh/svelte-commerce](https://github.com/itswadesh/svelte-commerce) — 1837⭐ · Svelte — Storefront headless SvelteKit para vários backends de e-commerce
+- [security-union/videocall-rs](https://github.com/security-union/videocall-rs) — 1827⭐ · Rust — Plataforma de videoconferência open source em Rust via WebTransport/WebSocket.
+- [debiki/talkyard](https://github.com/debiki/talkyard) — 1817⭐ · TypeScript — Plataforma de comunidade que mistura fórum, chat e perguntas e respostas.
+- [Litlyx/litlyx](https://github.com/Litlyx/litlyx) — 1744⭐ · TypeScript — Analytics self-hosted simples e privado.
+- [RocketChat/Rocket.Chat.Electron](https://github.com/RocketChat/Rocket.Chat.Electron) — 1706⭐ · TypeScript — App desktop oficial do Rocket.Chat
+- [whitphx/stlite](https://github.com/whitphx/stlite) — 1684⭐ · TypeScript — Streamlit rodando direto no navegador.
+- [saleor/storefront](https://github.com/saleor/storefront) — 1658⭐ · TypeScript — Loja virtual pronta em Next.js ligada ao e-commerce Saleor
+- [GZTimeWalker/GZCTF](https://github.com/GZTimeWalker/GZCTF) — 1646⭐ · C# — Plataforma open source para competições CTF
+- [jitsi/jitsi-meet-electron](https://github.com/jitsi/jitsi-meet-electron) — 1640⭐ · TypeScript — App desktop do Jitsi Meet em Electron
+- [jitsi/lib-jitsi-meet](https://github.com/jitsi/lib-jitsi-meet) — 1420⭐ · TypeScript — API baixa de vídeo para apps web próprios.
+- [kiswa/TaskBoard](https://github.com/kiswa/TaskBoard) — 1404⭐ · TypeScript — Quadro Kanban simples para organizar tarefas.
+- [Oxygem/Kanmail](https://github.com/Oxygem/Kanmail) — 1398⭐ · Go — Cliente de e-mail que organiza a caixa como kanban
+- [fastapiadmin/FastapiAdmin](https://github.com/fastapiadmin/FastapiAdmin) — 1383⭐ · Python — Admin full-stack FastAPI com Vue 3.
+- [codelitdev/courselit](https://github.com/codelitdev/courselit) — 1316⭐ · TypeScript — Plataforma auto-hospedada para vender cursos e downloads
+- [moonshine-software/moonshine](https://github.com/moonshine-software/moonshine) — 1308⭐ · PHP — Painel administrativo Laravel com Blade, Alpine.js e Tailwind.
+- [author-more/penpot-desktop](https://github.com/author-more/penpot-desktop) — 1287⭐ · JavaScript — App desktop do Penpot, ferramenta de design open source
+- [uasoft-indonesia/badaso](https://github.com/uasoft-indonesia/badaso) — 1254⭐ · PHP — CMS/admin headless Laravel+Vue com gerador de CRUD e API
+- [continuwuity/continuwuity](https://github.com/continuwuity/continuwuity) — 1242⭐ · Rust — Servidor Matrix (homeserver) mantido pela comunidade
+- [CodingFeng101/CanvasAnvil](https://github.com/CodingFeng101/CanvasAnvil) — 1172⭐ · TypeScript — Editor de diagramas em canvas infinito que escreve arquivos .drawio editáveis.
+- [kottster/kottster](https://github.com/kottster/kottster) — 1145⭐ · TypeScript — Painel admin Node.js instantâneo, seguro e self-hosted.
+- [saleor/saleor-dashboard](https://github.com/saleor/saleor-dashboard) — 1056⭐ · TypeScript — Painel administrativo da plataforma de e-commerce Saleor
+- [matomo-org/docker](https://github.com/matomo-org/docker) — 1008⭐ · Shell — Analytics Matomo pronto em Docker, alternativa ao Google Analytics
+- [OCA/server-tools](https://github.com/OCA/server-tools) — 974⭐ · Python — Ferramentas de administração para o ERP Odoo
+- [coollabsio/orbit](https://github.com/coollabsio/orbit) — 873⭐ · TypeScript — Workspace self-hosted alternativa a Slack/Linear/Notion
+- [getmydia/mydia](https://github.com/getmydia/mydia) — 823⭐ · Elixir — Companheiro pessoal de mídia em Phoenix LiveView
+- [eyeix/meilisearch-ui](https://github.com/eyeix/meilisearch-ui) — 790⭐ · TypeScript — Painel administrativo bonito para o Meilisearch
+- [mq1/TinyWiiBackupManager](https://github.com/mq1/TinyWiiBackupManager) — 787⭐ · Rust — Gerenciador de backups e homebrew do Wii
+- [nim-lang/nimforum](https://github.com/nim-lang/nimforum) — 786⭐ · Nim — Fórum leve em Nim, alternativa ao Discourse
+- [tldraw/tldraw-office](https://github.com/tldraw/tldraw-office) — 732⭐ — App desktop para usar o tldraw com arquivos locais.
+- [quotient-im/Quaternion](https://github.com/quotient-im/Quaternion) — 713⭐ · C++ — Cliente Matrix em Qt para desktop
+- [RustWTM/RustWTM](https://github.com/RustWTM/RustWTM) — 662⭐ · Rust — Gerenciador de tarefas e recursos do Windows em Rust
+- [bfritscher/typesense-dashboard](https://github.com/bfritscher/typesense-dashboard) — 659⭐ · Vue — Dashboard para gerenciar coleções Typesense
+- [alswl/excalidraw-collaboration](https://github.com/alswl/excalidraw-collaboration) — 644⭐ — Excalidraw colaborativo self-hosted.
+- [it-projects-llc/odoo-saas-tools](https://github.com/it-projects-llc/odoo-saas-tools) — 637⭐ · Python — Ferramentas SaaS para vender e gerenciar instâncias Odoo
+- [jitsi/jigasi](https://github.com/jitsi/jigasi) — 616⭐ · Java — Gateway SIP e transcrição para Jitsi Meet.
+- [niochat/nio](https://github.com/niochat/nio) — 557⭐ · Swift — Cliente Matrix para iOS, chat descentralizado open source.
+- [wilsonglasser/oryxis](https://github.com/wilsonglasser/oryxis) — 541⭐ · Rust — Cliente SSH e terminal em Rust com cofre criptografado
+- [tsirysndr/music-player](https://github.com/tsirysndr/music-player) — 538⭐ · Rust — Servidor de música extensível em Rust, binário único sem dependências.
+- [ucraft-com/POS-Awesome](https://github.com/ucraft-com/POS-Awesome) — 524⭐ · Vue — Ponto de venda open source p/ ERPNext em Vue
+- [angkosal/laravel-pos](https://github.com/angkosal/laravel-pos) — 513⭐ · PHP — Aplicação web de ponto de venda (PDV) em Laravel.
+- [TryGhost/Ghost-CLI](https://github.com/TryGhost/Ghost-CLI) — 503⭐ · JavaScript — CLI oficial para instalar e atualizar o CMS Ghost

@@ -1,0 +1,193 @@
+# Qualidade, testes e DevOps (191)
+
+- [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) — 127842⭐ · Go — Orquestração de contêineres em produção.
+- [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) — 95754⭐ · JavaScript — Monitoramento self-hosted de sites e serviços com alertas
+- [grafana/grafana](https://github.com/grafana/grafana) — 78636⭐ · Go — Dashboards de métricas, logs e observabilidade.
+- [nektos/act](https://github.com/nektos/act) — 72973⭐ · Go — Roda GitHub Actions localmente
+- [ansible/ansible](https://github.com/ansible/ansible) — 71856⭐ · Python — Automação de servidores e deploy.
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) — 68466⭐ · Go — Monitoramento e banco de séries temporais para métricas
+- [traefik/traefik](https://github.com/traefik/traefik) — 66051⭐ · Go — Proxy reverso cloud-native com descoberta automática de serviços
+- [cypress-io/cypress](https://github.com/cypress-io/cypress) — 51083⭐ · TypeScript — Testes end-to-end rápidos no navegador
+- [hashicorp/terraform](https://github.com/hashicorp/terraform) — 50529⭐ · Go — Infraestrutura como código declarativa
+- [getsentry/sentry](https://github.com/getsentry/sentry) — 46013⭐ · Python — Rastreamento de erros e monitoramento de performance
+- [jestjs/jest](https://github.com/jestjs/jest) — 45459⭐ · TypeScript — Framework de testes JavaScript
+- [docker/compose](https://github.com/docker/compose) — 39388⭐ · Go — Define e roda vários containers juntos com um arquivo
+- [k3s-io/k3s](https://github.com/k3s-io/k3s) — 34751⭐ · Go — Kubernetes leve para servidor pequeno, homelab e edge
+- [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) — 34671⭐ · Java — Automação de navegador para testes
+- [certbot/certbot](https://github.com/certbot/certbot) — 33392⭐ · Python — Certificados HTTPS gratuitos via Let's Encrypt
+- [grafana/k6](https://github.com/grafana/k6) — 32588⭐ · Go — Teste de carga moderno com Go e JavaScript
+- [kubernetes/minikube](https://github.com/kubernetes/minikube) — 32312⭐ · Go — Roda Kubernetes localmente para testar e aprender
+- [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) — 31401⭐ · JavaScript — Auditoria de performance, acessibilidade e boas práticas web
+- [helm/helm](https://github.com/helm/helm) — 30791⭐ · Go — Gerenciador de pacotes e deploys do Kubernetes
+- [grafana/loki](https://github.com/grafana/loki) — 29625⭐ · Go — Agregação e consulta de logs estilo Prometheus
+- [argoproj/argo-cd](https://github.com/argoproj/argo-cd) — 24852⭐ · Go — Deploy contínuo declarativo para Kubernetes
+- [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) — 19961⭐ · Python — Reverse proxy Nginx automatizado para containers Docker
+- [kubernetes/ingress-nginx](https://github.com/kubernetes/ingress-nginx) — 19414⭐ · Go — Controlador de entrada Nginx para Kubernetes
+- [fruitcake/laravel-debugbar](https://github.com/fruitcake/laravel-debugbar) — 19288⭐ · PHP — Barra de debug para Laravel
+- [deviantony/docker-elk](https://github.com/deviantony/docker-elk) — 18385⭐ · Shell — Stack de logs Elasticsearch, Logstash e Kibana via Docker Compose
+- [vitest-dev/vitest](https://github.com/vitest-dev/vitest) — 17639⭐ · TypeScript — Framework de testes rápido integrado ao Vite
+- [upptime/upptime](https://github.com/upptime/upptime) — 17239⭐ · Markdown — Monitor de uptime e página de status usando GitHub Actions.
+- [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) — 17169⭐ · Go — Motor de workflows e pipelines dentro do Kubernetes
+- [typescript-eslint/typescript-eslint](https://github.com/typescript-eslint/typescript-eslint) — 16502⭐ · TypeScript — ESLint com suporte completo a TypeScript, pega erro antes de rodar
+- [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) — 15705⭐ · Go — Cluster Kubernetes local dentro do Docker para testar
+- [microsoft/playwright-python](https://github.com/microsoft/playwright-python) — 15187⭐ · Python — Testes e automação de navegador em Python com Playwright
+- [pytest-dev/pytest](https://github.com/pytest-dev/pytest) — 14947⭐ · Python — Framework de testes Python
+- [GoogleCloudPlatform/terraformer](https://github.com/GoogleCloudPlatform/terraformer) — 14533⭐ · Go — Gera arquivos Terraform a partir de infraestrutura existente (engenharia reversa).
+- [actions/runner-images](https://github.com/actions/runner-images) — 13663⭐ · PowerShell — Imagens dos runners do GitHub Actions
+- [zalmoxisus/redux-devtools-extension](https://github.com/zalmoxisus/redux-devtools-extension) — 13419⭐ · JavaScript — Extensão de navegador para inspecionar estado e ações do Redux.
+- [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase) — 13345⭐ · Python — Automação e testes E2E em Python sobre Selenium
+- [fullstorydev/grpcurl](https://github.com/fullstorydev/grpcurl) — 12909⭐ · Go — Cliente de linha de comando para testar serviços gRPC
+- [webpack/webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) — 12655⭐ · JavaScript — Visualiza o conteúdo do bundle webpack em treemap interativo para otimizar tamanho.
+- [actions/starter-workflows](https://github.com/actions/starter-workflows) — 12371⭐ · TypeScript — Workflows prontos de CI/CD para GitHub Actions
+- [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) — 11182⭐ · Go — Provider Terraform para provisionar infraestrutura na AWS
+- [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) — 10002⭐ · Go — Gerencia clusters Prometheus no Kubernetes de forma declarativa.
+- [openstatusHQ/openstatus](https://github.com/openstatusHQ/openstatus) — 9325⭐ · TypeScript — Página de status e monitoramento de uptime open-source
+- [onsi/ginkgo](https://github.com/onsi/ginkgo) — 9093⭐ · Go — Framework de testes BDD para Go
+- [prometheus/alertmanager](https://github.com/prometheus/alertmanager) — 8758⭐ · Go — Gerencia alertas do Prometheus: agrupar, silenciar e rotear notificações.
+- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) — 8661⭐ · Go — Grid Selenium em containers para testar em vários navegadores
+- [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) — 8290⭐ · Astro — Coleção pronta de regras de alerta do Prometheus para vários serviços.
+- [elasticsearch-dump/elasticsearch-dump](https://github.com/elasticsearch-dump/elasticsearch-dump) — 7948⭐ · JavaScript — Importa e exporta dados do Elasticsearch
+- [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) — 7899⭐ · Go — Coletor de telemetria, traces, métricas e logs
+- [prometheus-operator/kube-prometheus](https://github.com/prometheus-operator/kube-prometheus) — 7767⭐ · Jsonnet — Stack Prometheus para monitorar Kubernetes e aplicações
+- [Raathigesh/majestic](https://github.com/Raathigesh/majestic) — 7432⭐ · TypeScript — Interface gráfica zero-config para rodar testes Jest
+- [tailwindlabs/prettier-plugin-tailwindcss](https://github.com/tailwindlabs/prettier-plugin-tailwindcss) — 7132⭐ · TypeScript — Plugin do Prettier que ordena classes Tailwind automaticamente.
+- [kulshekhar/ts-jest](https://github.com/kulshekhar/ts-jest) — 7068⭐ · TypeScript — Rodar testes Jest em projetos TypeScript
+- [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go) — 6636⭐ · Go — Telemetria e tracing em Go.
+- [actions/runner](https://github.com/actions/runner) — 6475⭐ · C# — Executor self-hosted do GitHub Actions
+- [containers/podman-compose](https://github.com/containers/podman-compose) — 6297⭐ · Python — Roda arquivos docker-compose usando Podman sem daemon
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) — 6254⭐ · Mustache — Charts Helm da comunidade Prometheus.
+- [prometheus/client_golang](https://github.com/prometheus/client_golang) — 6053⭐ · Go — Biblioteca de instrumentação Prometheus para aplicações Go.
+- [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) — 6013⭐ · Java — Opera clusters Kafka dentro do Kubernetes
+- [actions/toolkit](https://github.com/actions/toolkit) — 5929⭐ · TypeScript — Toolkit oficial para desenvolver GitHub Actions em TypeScript.
+- [Kaliiiiiiiiii-Vinyzu/patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright) — 5485⭐ · TypeScript — Playwright para testes e automação de navegador
+- [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) — 5375⭐ · TypeScript — GitHub Action para publicar site estático no GitHub Pages
+- [certd/certd](https://github.com/certd/certd) — 5182⭐ · JavaScript — Gestão automática de certificados SSL: emissão, renovação e deploy
+- [nginx/kubernetes-ingress](https://github.com/nginx/kubernetes-ingress) — 5126⭐ · Go — Ingress controller NGINX para Kubernetes
+- [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) — 5112⭐ · Go — Coletor de telemetria com integrações extras.
+- [actions/github-script](https://github.com/actions/github-script) — 5074⭐ · TypeScript — Scripts JavaScript dentro do GitHub Actions.
+- [terraform-aws-modules/terraform-aws-eks](https://github.com/terraform-aws-modules/terraform-aws-eks) — 5025⭐ · HCL — Módulo Terraform para criar cluster EKS na AWS
+- [hashicorp/terraform-provider-azurerm](https://github.com/hashicorp/terraform-provider-azurerm) — 4982⭐ · Go — Provider Terraform para Azure Resource Manager
+- [testing-library/jest-dom](https://github.com/testing-library/jest-dom) — 4619⭐ · JavaScript — Matchers de DOM para testes Jest.
+- [vegasbrianc/prometheus](https://github.com/vegasbrianc/prometheus) — 4553⭐ — Stack de monitoramento Prometheus pronta em Docker Compose
+- [prometheus/client_python](https://github.com/prometheus/client_python) — 4395⭐ · Python — Instrumentação Prometheus para aplicações Python
+- [Xabaril/AspNetCore.Diagnostics.HealthChecks](https://github.com/Xabaril/AspNetCore.Diagnostics.HealthChecks) — 4374⭐ · C# — Health checks completos para ASP.NET Core.
+- [lyc8503/UptimeFlare](https://github.com/lyc8503/UptimeFlare) — 3991⭐ · TypeScript — Monitoramento e página de status grátis no Cloudflare Workers
+- [linkedin/Burrow](https://github.com/linkedin/Burrow) — 3968⭐ · Go — Monitora atraso de consumidores Kafka
+- [ansible/ansible-lint](https://github.com/ansible/ansible-lint) — 3946⭐ · Python — Verifica playbooks Ansible e corrige práticas ruins automaticamente.
+- [americanexpress/jest-image-snapshot](https://github.com/americanexpress/jest-image-snapshot) — 3921⭐ · JavaScript — Teste de regressão visual comparando screenshots no Jest
+- [dotdc/grafana-dashboards-kubernetes](https://github.com/dotdc/grafana-dashboards-kubernetes) — 3839⭐ — Dashboards Grafana prontos para Kubernetes
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) — 3804⭐ · Go — Servidor MCP para consultar o Grafana
+- [composerize/composerize](https://github.com/composerize/composerize) — 3780⭐ · JavaScript — Converte docker run em docker compose.
+- [open-telemetry/opentelemetry-dotnet](https://github.com/open-telemetry/opentelemetry-dotnet) — 3774⭐ · C# — Telemetria, traces e métricas padronizados para .NET
+- [jsx-eslint/eslint-plugin-jsx-a11y](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y) — 3633⭐ · JavaScript — Regras de acessibilidade para JSX no ESLint
+- [conduktor/kafka-stack-docker-compose](https://github.com/conduktor/kafka-stack-docker-compose) — 3623⭐ · Shell — Stack Kafka completa via Docker Compose para desenvolvimento
+- [fzaninotto/uptime](https://github.com/fzaninotto/uptime) — 3579⭐ · JavaScript — Aplicação de monitoramento remoto de sites em Node.js.
+- [open-telemetry/opentelemetry-js](https://github.com/open-telemetry/opentelemetry-js) — 3563⭐ · TypeScript — Telemetria e tracing em JavaScript.
+- [felixmosh/bull-board](https://github.com/felixmosh/bull-board) — 3547⭐ · TypeScript — Painel para inspecionar filas BullMQ.
+- [argos-ci/jest-puppeteer](https://github.com/argos-ci/jest-puppeteer) — 3541⭐ · TypeScript — Testes de navegador com Jest e Puppeteer
+- [nginx/docker-nginx](https://github.com/nginx/docker-nginx) — 3518⭐ · Shell — Imagens Docker oficiais do NGINX
+- [oh-my-mermaid/oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid) — 3511⭐ · TypeScript — Diagramas de arquitetura a partir do código.
+- [tailwindlabs/tailwindcss-intellisense](https://github.com/tailwindlabs/tailwindcss-intellisense) — 3484⭐ · TypeScript — Autocompletar Tailwind no VS Code.
+- [cypress-io/cypress-example-recipes](https://github.com/cypress-io/cypress-example-recipes) — 3476⭐ · JavaScript — Receitas de testes Cypress para cenários comuns
+- [feiyu563/PrometheusAlert](https://github.com/feiyu563/PrometheusAlert) — 3355⭐ · JavaScript — Encaminha alertas do Prometheus para vários canais
+- [nuxt/devtools](https://github.com/nuxt/devtools) — 3319⭐ · TypeScript — Ferramentas de desenvolvedor integradas para projetos Nuxt.
+- [terraform-aws-modules/terraform-aws-vpc](https://github.com/terraform-aws-modules/terraform-aws-vpc) — 3288⭐ · HCL — Módulo Terraform pronto para rede VPC na AWS
+- [wmnnd/nginx-certbot](https://github.com/wmnnd/nginx-certbot) — 3216⭐ · Shell — Configuração pronta de Nginx + Certbot com Docker Compose e HTTPS.
+- [SeleniumHQ/selenium-ide](https://github.com/SeleniumHQ/selenium-ide) — 3115⭐ · TypeScript — Grava e reproduz testes de navegador sem programar
+- [microsoft/playwright-dotnet](https://github.com/microsoft/playwright-dotnet) — 3041⭐ · C# — Playwright para testes em .NET
+- [jest-community/vscode-jest](https://github.com/jest-community/vscode-jest) — 2890⭐ · TypeScript — Rodar e depurar testes Jest dentro do VS Code
+- [sprintcube/docker-compose-lamp](https://github.com/sprintcube/docker-compose-lamp) — 2843⭐ · Dockerfile — Ambiente LAMP completo (Linux, Apache, MySQL, PHP) com Docker Compose.
+- [open-telemetry/opentelemetry-rust](https://github.com/open-telemetry/opentelemetry-rust) — 2791⭐ · Rust — Telemetria e tracing em Rust.
+- [open-telemetry/opentelemetry-python](https://github.com/open-telemetry/opentelemetry-python) — 2764⭐ · Python — Telemetria, traces e métricas padronizados para Python
+- [open-telemetry/opentelemetry-java-instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) — 2679⭐ · Java — Instrumentação automática de telemetria em Java.
+- [tebeka/selenium](https://github.com/tebeka/selenium) — 2654⭐ · Go — Cliente Selenium WebDriver para Go
+- [aschmelyun/docker-compose-laravel](https://github.com/aschmelyun/docker-compose-laravel) — 2643⭐ · Dockerfile — Fluxo de desenvolvimento Laravel local com Docker Compose.
+- [myoung34/docker-github-actions-runner](https://github.com/myoung34/docker-github-actions-runner) — 2576⭐ · Shell — Runner self-hosted do GitHub Actions em Docker
+- [danielqsj/kafka_exporter](https://github.com/danielqsj/kafka_exporter) — 2542⭐ · Go — Exporta métricas do Kafka para o Prometheus monitorar.
+- [open-telemetry/opentelemetry-java](https://github.com/open-telemetry/opentelemetry-java) — 2495⭐ · Java — SDK Java de observabilidade OpenTelemetry
+- [pytest-dev/pytest-testinfra](https://github.com/pytest-dev/pytest-testinfra) — 2481⭐ · Python — Testar infraestrutura com pytest
+- [btd/rollup-plugin-visualizer](https://github.com/btd/rollup-plugin-visualizer) — 2431⭐ · TypeScript — Visualiza e analisa o tamanho do bundle gerado pelo Rollup.
+- [jest-community/jest-extended](https://github.com/jest-community/jest-extended) — 2347⭐ · TypeScript — Matchers extras para testes Jest
+- [geerlingguy/ansible-role-docker](https://github.com/geerlingguy/ansible-role-docker) — 2311⭐ — Role Ansible para instalar Docker
+- [grafana/grafana-zabbix](https://github.com/grafana/grafana-zabbix) — 2262⭐ · TypeScript — Plugin Zabbix para dashboards Grafana
+- [rustrak/rustrak](https://github.com/rustrak/rustrak) — 2220⭐ · Rust — Alternativa auto-hospedada ao Sentry para rastrear erros
+- [prometheus/snmp_exporter](https://github.com/prometheus/snmp_exporter) — 2212⭐ · Go — Coleta métricas SNMP para Prometheus.
+- [traefik/mesh](https://github.com/traefik/mesh) — 2103⭐ · Go — Service mesh simples do Traefik.
+- [pytest-dev/pytest-cov](https://github.com/pytest-dev/pytest-cov) — 2089⭐ · Python — Cobertura de código nos testes pytest
+- [lensesio/fast-data-dev](https://github.com/lensesio/fast-data-dev) — 2076⭐ · Shell — Kafka em Docker para desenvolvimento com conectores
+- [pytest-dev/pytest-mock](https://github.com/pytest-dev/pytest-mock) — 2048⭐ · Python — Mocks fáceis em testes pytest.
+- [nezhar/wordpress-docker-compose](https://github.com/nezhar/wordpress-docker-compose) — 2036⭐ · Shell — WordPress pronto para desenvolvimento com Docker Compose.
+- [nginx/nginx-prometheus-exporter](https://github.com/nginx/nginx-prometheus-exporter) — 2026⭐ · Go — Métricas do NGINX para Prometheus.
+- [brotandgames/ciao](https://github.com/brotandgames/ciao) — 1980⭐ · Ruby — Monitoramento de URLs e checks HTTP.
+- [weaveworks/grafanalib](https://github.com/weaveworks/grafanalib) — 1978⭐ · Python — Criar dashboards Grafana com código Python
+- [evloghq/evlog](https://github.com/evloghq/evlog) — 1977⭐ · TypeScript — Observabilidade com eventos largos e erros estruturados em TypeScript
+- [pytest-dev/pytest-xdist](https://github.com/pytest-dev/pytest-xdist) — 1947⭐ · Python — Testes pytest distribuídos e em paralelo
+- [oblador/loki](https://github.com/oblador/loki) — 1914⭐ · JavaScript — Regressão visual de componentes Storybook.
+- [addyosmani/puppeteer-webperf](https://github.com/addyosmani/puppeteer-webperf) — 1863⭐ · JavaScript — Testes automatizados de performance web com Puppeteer e Lighthouse.
+- [testing-library/cypress-testing-library](https://github.com/testing-library/cypress-testing-library) — 1823⭐ · JavaScript — Comandos Cypress focados em boas práticas de teste
+- [rfmoz/grafana-dashboards](https://github.com/rfmoz/grafana-dashboards) — 1809⭐ — Dashboards Grafana prontos para importar.
+- [open-telemetry/opentelemetry-operator](https://github.com/open-telemetry/opentelemetry-operator) — 1799⭐ · Go — Operator Kubernetes para coletar telemetria com OpenTelemetry.
+- [nccgroup/sobelow](https://github.com/nccgroup/sobelow) — 1797⭐ · Elixir — Análise estática de segurança para Phoenix
+- [pytest-dev/pytest-asyncio](https://github.com/pytest-dev/pytest-asyncio) — 1674⭐ · Python — Suporte a testes assíncronos no pytest.
+- [jrottenberg/ffmpeg](https://github.com/jrottenberg/ffmpeg) — 1647⭐ · Python — Imagens Docker prontas do FFmpeg.
+- [tauri-apps/tauri-action](https://github.com/tauri-apps/tauri-action) — 1643⭐ · TypeScript — Build de app Tauri para macOS, Linux e Windows no CI
+- [bamlab/flashlight](https://github.com/bamlab/flashlight) — 1621⭐ · TypeScript — Auditoria de performance de apps mobile estilo Lighthouse
+- [elastic/ansible-elasticsearch](https://github.com/elastic/ansible-elasticsearch) — 1583⭐ · Ruby — Playbook Ansible para instalar e configurar Elasticsearch.
+- [microsoft/playwright-java](https://github.com/microsoft/playwright-java) — 1579⭐ · Java — Playwright para testes em Java
+- [styled-components/jest-styled-components](https://github.com/styled-components/jest-styled-components) — 1577⭐ · JavaScript — Utilitários Jest para styled-components.
+- [pytest-dev/pytest-django](https://github.com/pytest-dev/pytest-django) — 1550⭐ · Python — Plugin pytest para testar aplicações Django
+- [watir/watir](https://github.com/watir/watir) — 1548⭐ · Ruby — Automação de navegador em Ruby sobre Selenium
+- [Teemu/pytest-sugar](https://github.com/Teemu/pytest-sugar) — 1538⭐ · Python — Saída de testes pytest mais legível.
+- [pytest-dev/pytest-bdd](https://github.com/pytest-dev/pytest-bdd) — 1482⭐ · Python — Testes BDD com pytest.
+- [robotframework/SeleniumLibrary](https://github.com/robotframework/SeleniumLibrary) — 1480⭐ · Python — Biblioteca de testes web com Selenium para Robot Framework.
+- [cypress-io/github-action](https://github.com/cypress-io/github-action) — 1468⭐ · JavaScript — GitHub Action oficial para rodar testes Cypress no CI
+- [ionelmc/pytest-benchmark](https://github.com/ionelmc/pytest-benchmark) — 1459⭐ · Python — Benchmark de código como fixture do pytest
+- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) — 1436⭐ · Go Template — Helm chart oficial do proxy Traefik
+- [open-telemetry/opentelemetry-cpp](https://github.com/open-telemetry/opentelemetry-cpp) — 1404⭐ · C++ — Telemetria e rastreamento OpenTelemetry em C++
+- [grafana/grafana-operator](https://github.com/grafana/grafana-operator) — 1396⭐ · Go — Operador Kubernetes para gerenciar Grafana
+- [treosh/lighthouse-ci-action](https://github.com/treosh/lighthouse-ci-action) — 1291⭐ · JavaScript — Auditoria de performance Lighthouse automatizada no CI
+- [0xfurai/peekaping](https://github.com/0xfurai/peekaping) — 1248⭐ · Go — Monitoramento de uptime self-hosted
+- [VerySleepy/verysleepy](https://github.com/VerySleepy/verysleepy) — 1244⭐ · C++ — Profiler de CPU leve para Windows
+- [paulirish/pwmetrics](https://github.com/paulirish/pwmetrics) — 1235⭐ · TypeScript — Métricas de performance web progressivas via Lighthouse
+- [JonasAlfredsson/docker-nginx-certbot](https://github.com/JonasAlfredsson/docker-nginx-certbot) — 1210⭐ · Shell — Nginx em Docker com certificados Let's Encrypt automáticos
+- [jest-community/eslint-plugin-jest](https://github.com/jest-community/eslint-plugin-jest) — 1172⭐ · TypeScript — Regras ESLint para testes Jest
+- [gotempsh/temps](https://github.com/gotempsh/temps) — 1172⭐ · Rust — Plataforma auto-hospedada de deploy, analytics e monitoramento
+- [caddymanager/caddymanager](https://github.com/caddymanager/caddymanager) — 1165⭐ · Vue — Gerencia servidores Caddy 2 por interface web
+- [Owloops/updo](https://github.com/Owloops/updo) — 1152⭐ · Go — Monitoramento de uptime por CLI com alertas
+- [open-telemetry/opentelemetry-python-contrib](https://github.com/open-telemetry/opentelemetry-python-contrib) — 1136⭐ · Python — Instrumentações OpenTelemetry para bibliotecas Python.
+- [geerlingguy/ansible-role-mysql](https://github.com/geerlingguy/ansible-role-mysql) — 1133⭐ · Jinja — Role Ansible pronta para instalar e configurar MySQL
+- [rabbitmq/cluster-operator](https://github.com/rabbitmq/cluster-operator) — 1131⭐ · Go — Operador Kubernetes para clusters RabbitMQ
+- [ansible-collections/community.general](https://github.com/ansible-collections/community.general) — 1097⭐ · Python — Coleção geral de módulos Ansible da comunidade
+- [spatie/laravel-uptime-monitor](https://github.com/spatie/laravel-uptime-monitor) — 1072⭐ · PHP — Monitor de uptime e certificado SSL para Laravel
+- [tarpas/pytest-testmon](https://github.com/tarpas/pytest-testmon) — 1060⭐ · Python — Roda só os testes afetados pelas mudanças de código
+- [maxlerebourg/crowdsec-bouncer-traefik-plugin](https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin) — 1002⭐ · Go — Plugin Traefik de WAF/proteção de IP com CrowdSec
+- [zachleat/speedlify](https://github.com/zachleat/speedlify) — 978⭐ · JavaScript — Mede performance e acessibilidade de sites ao longo do tempo
+- [emberjs/ember-inspector](https://github.com/emberjs/ember-inspector) — 971⭐ · JavaScript — Extensão de DevTools para inspecionar apps Ember
+- [vitest-dev/vscode](https://github.com/vitest-dev/vscode) — 934⭐ · TypeScript — Extensão Vitest para VS Code
+- [thymikee/jest-preset-angular](https://github.com/thymikee/jest-preset-angular) — 915⭐ · TypeScript — Preset Jest para projetos Angular
+- [geerlingguy/ansible-role-certbot](https://github.com/geerlingguy/ansible-role-certbot) — 886⭐ · Shell — Role Ansible para certificados Let's Encrypt com Certbot
+- [vitalets/playwright-bdd](https://github.com/vitalets/playwright-bdd) — 855⭐ · TypeScript — Testes BDD com o runner do Playwright
+- [docker-library/rabbitmq](https://github.com/docker-library/rabbitmq) — 841⭐ · Dockerfile — Imagem Docker oficial do RabbitMQ para filas de mensagens.
+- [filipsobol/sonda](https://github.com/filipsobol/sonda) — 789⭐ · TypeScript — Visualizador e analisador de bundles JS/CSS
+- [pytest-dev/pytest-html](https://github.com/pytest-dev/pytest-html) — 779⭐ · Python — Relatórios HTML de resultados do pytest
+- [akshayp7/playwright-typescript-playwright-test](https://github.com/akshayp7/playwright-typescript-playwright-test) — 757⭐ · TypeScript — Boilerplate de testes Playwright com Docker e CI
+- [vuejs/vue-jest](https://github.com/vuejs/vue-jest) — 747⭐ · JavaScript — Transformador Jest para testar componentes Vue.
+- [swc-project/jest](https://github.com/swc-project/jest) — 740⭐ — Transformador Jest rápido com SWC
+- [Env-Kit/envkit-releases](https://github.com/Env-Kit/envkit-releases) — 734⭐ · Python — Ambiente local completo com HTTPS para desenvolvimento.
+- [PostHog/posthog-js](https://github.com/PostHog/posthog-js) — 726⭐ · TypeScript — Analytics de produto e autocaptura na web.
+- [ThePrimeagen/htmx-lsp](https://github.com/ThePrimeagen/htmx-lsp) — 710⭐ · Rust — Servidor de linguagem para HTMX.
+- [MarketSquare/robotframework-browser](https://github.com/MarketSquare/robotframework-browser) — 674⭐ · Python — Testes de navegador Robot Framework com Playwright.
+- [DoTheEvo/Traefik-v2-examples](https://github.com/DoTheEvo/Traefik-v2-examples) — 662⭐ — Guia do proxy Traefik com exemplos práticos
+- [cypress-visual-regression/cypress-visual-regression](https://github.com/cypress-visual-regression/cypress-visual-regression) — 661⭐ · TypeScript — Testes de regressão visual integrados ao Cypress.
+- [MEONMedical/Log4Qt](https://github.com/MEONMedical/Log4Qt) — 644⭐ · C++ — Logging para apps Qt em C++
+- [ziolko/aria-devtools](https://github.com/ziolko/aria-devtools) — 608⭐ · TypeScript — Detecta problemas de acessibilidade ARIA e teclado no navegador
+- [alpine-collective/alpinejs-devtools](https://github.com/alpine-collective/alpinejs-devtools) — 595⭐ · TypeScript — DevTools de navegador para Alpine.js
+- [prometheus-community/ansible](https://github.com/prometheus-community/ansible) — 593⭐ · Python — Coleção Ansible para instalar e operar Prometheus
+- [RobinCK/typeorm-fixtures](https://github.com/RobinCK/typeorm-fixtures) — 581⭐ · TypeScript — Carrega dados de teste fixtures no TypeORM
+- [dlapiduz/certbot-s3front](https://github.com/dlapiduz/certbot-s3front) — 580⭐ · Python — Plugin Certbot para validar certificados via S3/CloudFront.
+- [adferrand/dnsrobocert](https://github.com/adferrand/dnsrobocert) — 565⭐ · Python — Certificados Let's Encrypt via DNS c/ Certbot
+- [boyney123/garie](https://github.com/boyney123/garie) — 522⭐ · Shell — Monitoramento de performance web open source.
+- [vitest-dev/eslint-plugin-vitest](https://github.com/vitest-dev/eslint-plugin-vitest) — 519⭐ · TypeScript — Regras ESLint para testes Vitest
+- [aelbore/esbuild-jest](https://github.com/aelbore/esbuild-jest) — 518⭐ · TypeScript — Transformador Jest usando esbuild
+- [grafana/terraform-provider-grafana](https://github.com/grafana/terraform-provider-grafana) — 518⭐ · Go — Provider Terraform para gerenciar Grafana como código.
+- [foo-software/lighthouse-check-action](https://github.com/foo-software/lighthouse-check-action) — 515⭐ · TypeScript — Auditoria Lighthouse automática no GitHub Actions

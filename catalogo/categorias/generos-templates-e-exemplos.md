@@ -1,0 +1,309 @@
+# Gêneros, templates e exemplos (307)
+
+- [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — 46509⭐ · TypeScript — Template full-stack FastAPI + React + Postgres + Tailwind
+- [ant-design/ant-design-pro](https://github.com/ant-design/ant-design-pro) — 39038⭐ · TypeScript — Template de painel administrativo completo com Ant Design
+- [Anuken/Mindustry](https://github.com/Anuken/Mindustry) — 30191⭐ · Java — Tower defense + RTS de automação open-source completo para estudar gênero, multiplayer e modding.
+- [akveo/ngx-admin](https://github.com/akveo/ngx-admin) — 25654⭐ · TypeScript — Template de dashboard admin em Angular
+- [electron-react-boilerplate/electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate) — 24231⭐ · TypeScript — Base pronta para app desktop Electron com React
+- [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit) — 23747⭐ · TypeScript — Starter React moderno com tRPC, Stripe e Cloudflare
+- [electronicarts/CnC_Remastered_Collection](https://github.com/electronicarts/CnC_Remastered_Collection) — 21363⭐ · C++ — Código-fonte oficial liberado do Command & Conquer Remastered; estudar RTS clássico por dentro.
+- [id-Software/DOOM](https://github.com/id-Software/DOOM) — 20070⭐ · C++ — Código-fonte do Doom; referência histórica de engine FPS.
+- [lin-xin/vue-manage-system](https://github.com/lin-xin/vue-manage-system) — 19558⭐ · Vue — Template de painel administrativo Vue 3 + Element Plus + TypeScript
+- [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) — 17990⭐ · C# — Engine RTS open-source estilo Command & Conquer (C#/SDL/OpenGL, Win/Linux/Mac): referência completa de estratégia em tempo real, rede e modding.
+- [satnaing/shadcn-admin](https://github.com/satnaing/shadcn-admin) — 17399⭐ · TypeScript — Template de dashboard admin com shadcn/ui.
+- [OpenRCT2/OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) — 16708⭐ · C++ — Reimplementação do RollerCoaster Tycoon 2; simulação/gestão.
+- [nextjs/saas-starter](https://github.com/nextjs/saas-starter) — 16299⭐ · TypeScript — Starter SaaS com Next.js, Postgres, Stripe e shadcn/ui
+- [soybeanjs/soybean-admin](https://github.com/soybeanjs/soybean-admin) — 15441⭐ · TypeScript — Template admin Vue 3 completo.
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) — 15421⭐ · Rust — Minecraft reescrito em Rust: referência aberta para estudar mundo voxel, chunks e sandbox em primeira pessoa.
+- [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA) — 13683⭐ · C++ — Roguelike de sobrevivência gigante em texto/tiles; sistema profundo p/ estudar.
+- [gabrielecirulli/2048](https://github.com/gabrielecirulli/2048) — 13537⭐ · JavaScript — Código do 2048: exemplo clássico de puzzle web enxuto p/ estudar mecânica e UI.
+- [ixartz/Next-js-Boilerplate](https://github.com/ixartz/Next-js-Boilerplate) — 13101⭐ · TypeScript — Starter Next.js completo com Tailwind, Drizzle, lint e testes
+- [OpenDiablo2/OpenDiablo2](https://github.com/OpenDiablo2/OpenDiablo2) — 11115⭐ · Go — Reimplementação open-source do Diablo 2 em Go (arquivada em 2021): estudar ARPG isométrico, loot e dungeon, não como base ativa.
+- [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) — 10358⭐ · HTML — Tema Jekyll responsivo e completo para escrita técnica e blogs.
+- [ValveSoftware/source-sdk-2013](https://github.com/ValveSoftware/source-sdk-2013) — 10272⭐ · C++ — SDK da Source Engine; estudar FPS e level design clássico.
+- [electron/electron-api-demos](https://github.com/electron/electron-api-demos) — 10221⭐ · HTML — Exemplos interativos das APIs do Electron
+- [antfu-collective/vitesse](https://github.com/antfu-collective/vitesse) — 9422⭐ · TypeScript — Template opinativo Vite + Vue para começar projetos
+- [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) — 8613⭐ · C++ — Simulador de transporte open-source completo (Tycoon).
+- [barryclark/jekyll-now](https://github.com/barryclark/jekyll-now) — 8398⭐ · CSS — Blog Jekyll pronto em minutos
+- [HalseySpicy/Geeker-Admin](https://github.com/HalseySpicy/Geeker-Admin) — 8098⭐ · Vue — Template de painel admin Vue 3 + TypeScript + Vite + Pinia + Element Plus.
+- [vercel/next-forge](https://github.com/vercel/next-forge) — 7818⭐ · TypeScript — Template Next.js de produção em monorepo Turborepo
+- [veloren/veloren](https://github.com/veloren/veloren) — 7764⭐ · Rust — RPG voxel de mundo aberto open-source em Rust; referência de mundo aberto, voxel e multiplayer em escala.
+- [hagopj13/node-express-boilerplate](https://github.com/hagopj13/node-express-boilerplate) — 7665⭐ · JavaScript — Boilerplate de API REST com Node, Express e MongoDB
+- [Kiranism/next-shadcn-dashboard-starter](https://github.com/Kiranism/next-shadcn-dashboard-starter) — 7400⭐ · TypeScript — Template de dashboard Next.js + shadcn/ui com auth e billing
+- [abuanwar072/Flutter-Responsive-Admin-Panel-or-Dashboard](https://github.com/abuanwar072/Flutter-Responsive-Admin-Panel-or-Dashboard) — 7123⭐ · Dart — Template de painel administrativo responsivo em Flutter
+- [un-pany/v3-admin-vite](https://github.com/un-pany/v3-admin-vite) — 7070⭐ · Vue — Template de painel admin Vue 3 com Vite
+- [transitive-bullshit/nextjs-notion-starter-kit](https://github.com/transitive-bullshit/nextjs-notion-starter-kit) — 7041⭐ · TypeScript — Site Next.js alimentado pelo Notion
+- [wesnoth/wesnoth](https://github.com/wesnoth/wesnoth) — 7040⭐ · C++ — Estratégia por turnos open-source com campanha e multiplayer.
+- [OpenMW/openmw](https://github.com/OpenMW/openmw) — 6852⭐ · C++ — Engine open-source de RPG de mundo aberto compatível com Morrowind; referência de mundo aberto e sistemas de RPG.
+- [pshenok/server-survival](https://github.com/pshenok/server-survival) — 6549⭐ · JavaScript — Tower defense open-source no navegador; estudar mecânica de ondas, torres e economia.
+- [id-Software/Quake](https://github.com/id-Software/Quake) — 6160⭐ · C — Código-fonte do Quake; render 3D e netcode clássicos.
+- [srizzon/git-city](https://github.com/srizzon/git-city) — 6026⭐ · TypeScript — Cidade 3D pixel art interativa; referência visual e de código para cenário urbano isométrico/voxel.
+- [samarthagarwal/FlutterScreens](https://github.com/samarthagarwal/FlutterScreens) — 6011⭐ · Dart — Telas e UIs Flutter prontas para usar
+- [cypress-io/cypress-realworld-app](https://github.com/cypress-io/cypress-realworld-app) — 5924⭐ · TypeScript — App real de exemplo para testes Cypress.
+- [daattali/beautiful-jekyll](https://github.com/daattali/beautiful-jekyll) — 5836⭐ · HTML — Tema Jekyll bonito e simples para sites
+- [belnadris/angular-electron](https://github.com/belnadris/angular-electron) — 5702⭐ · TypeScript — Starter Angular + Electron para apps desktop com stack web.
+- [rappasoft/laravel-boilerplate](https://github.com/rappasoft/laravel-boilerplate) — 5616⭐ · PHP — Boilerplate Laravel com autenticação e painel prontos
+- [electron-vite/electron-vite-vue](https://github.com/electron-vite/electron-vite-vue) — 4889⭐ · TypeScript — Boilerplate simples de Electron com Vite e Vue
+- [AlmasB/FXGL](https://github.com/AlmasB/FXGL) — 4888⭐ · Kotlin — Biblioteca/engine de jogos Java/JavaFX/Kotlin
+- [AhmadHassan-BTed/CursedTomorrow](https://github.com/AhmadHassan-BTed/CursedTomorrow) — 4870⭐ · C++ — Horror-survival 2D em C++ do zero, com core próprio e documentação de arquitetura.
+- [AhmadHassan-BTed/RoseWish](https://github.com/AhmadHassan-BTed/RoseWish) — 4746⭐ · Python — Mini-jogo narrativo interativo em Python com diálogo dinâmico, partículas e áudio; exemplo de narrativa.
+- [cookiecutter-flask/cookiecutter-flask](https://github.com/cookiecutter-flask/cookiecutter-flask) — 4716⭐ · Python — Template Flask com Bootstrap, autenticação e bundling de assets.
+- [tomlooman/ActionRoguelike](https://github.com/tomlooman/ActionRoguelike) — 4696⭐ · C++ — Template de action roguelike cooperativo em Unreal C++; exemplo de mecânicas, habilidades e co-op.
+- [brocoders/nestjs-boilerplate](https://github.com/brocoders/nestjs-boilerplate) — 4438⭐ · TypeScript — Boilerplate NestJS com auth, TypeORM, i18n e Docker
+- [obytes/react-native-template-obytes](https://github.com/obytes/react-native-template-obytes) — 4395⭐ · TypeScript — Template React Native completo com Expo, testes e CI
+- [Warzone2100/warzone2100](https://github.com/Warzone2100/warzone2100) — 4102⭐ · C++ — RTS open-source completo e mantido p/ estudar estratégia em tempo real.
+- [NetHack/NetHack](https://github.com/NetHack/NetHack) — 4047⭐ · C — O roguelike clássico oficial, ainda mantido: referência máxima de dungeon procedural, sistemas e permadeath em texto/tiles.
+- [google/eleventy-high-performance-blog](https://github.com/google/eleventy-high-performance-blog) — 4029⭐ · JavaScript — Template de blog Eleventy de alta performance
+- [zclzone/vue-naive-admin](https://github.com/zclzone/vue-naive-admin) — 3982⭐ · Vue — Template de admin leve Vue 3 + Vite + Pinia + Naive UI
+- [actix/examples](https://github.com/actix/examples) — 3969⭐ · Rust — Exemplos oficiais do ecossistema Actix Web.
+- [MovingBlocks/Terasology](https://github.com/MovingBlocks/Terasology) — 3921⭐ · Java — Mundo voxel open-source em Java, estilo Minecraft, para estudar voxel, chunks e modding.
+- [PixelGuys/Cubyz](https://github.com/PixelGuys/Cubyz) — 3805⭐ · Zig — Sandbox voxel em Zig com grande distância de render e mundo procedural: estudar voxel moderno e performance.
+- [ihhub/fheroes2](https://github.com/ihhub/fheroes2) — 3771⭐ · C++ — Recriação open-source da engine de Heroes of Might and Magic II; estudar estratégia/RPG tático em grade.
+- [dotnet/maui-samples](https://github.com/dotnet/maui-samples) — 3668⭐ · C# — Exemplos oficiais do .NET MAUI
+- [iczer/vue-antd-admin](https://github.com/iczer/vue-antd-admin) — 3650⭐ · Vue — Implementação do Ant Design Pro em Vue para painéis administrativos.
+- [ionic-team/ionic-conference-app](https://github.com/ionic-team/ionic-conference-app) — 3587⭐ · TypeScript — App de exemplo completo com Ionic e Angular
+- [fullstackhero/blazor-starter-kit](https://github.com/fullstackhero/blazor-starter-kit) — 3555⭐ · C# — Template Blazor WebAssembly com Clean Architecture e MudBlazor.
+- [Renovamen/playground-macos](https://github.com/Renovamen/playground-macos) — 3506⭐ · TypeScript — Portfólio que simula a interface do macOS em React
+- [arhamkhnz/next-shadcn-admin-dashboard](https://github.com/arhamkhnz/next-shadcn-admin-dashboard) — 3408⭐ · TypeScript — Template de dashboard administrativo Next.js com shadcn/ui
+- [lujakob/nestjs-realworld-example-app](https://github.com/lujakob/nestjs-realworld-example-app) — 3359⭐ · TypeScript — API real de exemplo com NestJS e ORM.
+- [kitian616/jekyll-TeXt-theme](https://github.com/kitian616/jekyll-TeXt-theme) — 3338⭐ · SCSS — Tema Jekyll customizável p/ site, blog e documentação
+- [BulmaTemplates/bulma-templates](https://github.com/BulmaTemplates/bulma-templates) — 3311⭐ · HTML — Templates gratuitos com o framework CSS Bulma
+- [victorqribeiro/isocity](https://github.com/victorqribeiro/isocity) — 3265⭐ · JavaScript — City builder isométrico em JavaScript; exemplo de grade isométrica e construção de cidade no navegador.
+- [MaxBittker/sandspiel](https://github.com/MaxBittker/sandspiel) — 3246⭐ · JavaScript — Jogo de autômato celular no navegador; referência de simulação de areia/água/fogo estilo falling-sand.
+- [crawl/crawl](https://github.com/crawl/crawl) — 3106⭐ · C++ — Dungeon Crawl Stone Soup: roguelike completo e balanceado.
+- [nsidnev/fastapi-realworld-example-app](https://github.com/nsidnev/fastapi-realworld-example-app) — 3098⭐ · Python — Exemplo RealWorld completo em FastAPI
+- [DescentDevelopers/Descent3](https://github.com/DescentDevelopers/Descent3) — 3029⭐ · C++ — Código-fonte do Descent 3; estudar engine e gameplay de shooter 3D clássico.
+- [vercel/next-app-router-playground](https://github.com/vercel/next-app-router-playground) — 3004⭐ · TypeScript — Playground oficial para explorar layouts, streaming e data fetching do Next.js.
+- [jsynowiec/node-typescript-boilerplate](https://github.com/jsynowiec/node-typescript-boilerplate) — 2964⭐ · TypeScript — Boilerplate Node.js + TypeScript pronto para produção com testes e CI.
+- [dragonir/3d](https://github.com/dragonir/3d) — 2933⭐ · JavaScript — Coleção de demos 3D em Three.js (cidade, personagem, carro) para estudar cena e efeito.
+- [pmndrs/react-three-next](https://github.com/pmndrs/react-three-next) — 2896⭐ · JavaScript — Starter pronto de React Three Fiber + Three.js + Next.js para começar projeto 3D web sem montar boilerplate.
+- [poole/poole](https://github.com/poole/poole) — 2846⭐ · CSS — Tema Jekyll responsivo e sem firula para blogs
+- [0ad/0ad](https://github.com/0ad/0ad) — 2829⭐ · C++ — RTS histórico open-source completo; referência de jogo grande.
+- [NarHakobyan/awesome-nest-boilerplate](https://github.com/NarHakobyan/awesome-nest-boilerplate) — 2823⭐ · TypeScript — Boilerplate NestJS com TypeScript, Postgres e TypeORM
+- [minimal-ui-kit/material-kit-react](https://github.com/minimal-ui-kit/material-kit-react) — 2786⭐ · TypeScript — Template de dashboard React com Material UI
+- [eduard-permyakov/permafrost-engine](https://github.com/eduard-permyakov/permafrost-engine) — 2777⭐ · C — Engine de RTS em C com OpenGL, feita p/ jogo de estratégia.
+- [microsoft/dotnet-podcasts](https://github.com/microsoft/dotnet-podcasts) — 2767⭐ · C# — App de referência .NET completo: ASP.NET Core, Blazor, MAUI e microserviços.
+- [in0finite/SanAndreasUnity](https://github.com/in0finite/SanAndreasUnity) — 2748⭐ · C# — Reimplementação open-source do GTA San Andreas em Unity; estudar mundo aberto, streaming e missões.
+- [serverless/serverless-graphql](https://github.com/serverless/serverless-graphql) — 2695⭐ · JavaScript — Exemplos de GraphQL serverless com AWS AppSync e Apollo.
+- [TailAdmin/free-nextjs-admin-dashboard](https://github.com/TailAdmin/free-nextjs-admin-dashboard) — 2609⭐ · TypeScript — Template de dashboard Next.js + Tailwind gratuito
+- [laravel-frontend-presets/tall](https://github.com/laravel-frontend-presets/tall) — 2597⭐ · Blade — Preset Tailwind, Alpine, Laravel e Livewire.
+- [Buuntu/fastapi-react](https://github.com/Buuntu/fastapi-react) — 2588⭐ · Python — Template FastAPI com React, PostgreSQL e Docker
+- [phongnguyend/Practical.CleanArchitecture](https://github.com/phongnguyend/Practical.CleanArchitecture) — 2462⭐ · C# — Template full-stack Clean Architecture com vários frontends e mobiles.
+- [magefree/mage](https://github.com/magefree/mage) — 2438⭐ · Java — Engine/jogo de cartas Magic completo em Java; referência de regras, IA e multiplayer de card game.
+- [zubairehman/flutter_boilerplate_project](https://github.com/zubairehman/flutter_boilerplate_project) — 2418⭐ · Dart — Boilerplate Flutter com MobX e Provider
+- [agmmnn/tauri-ui](https://github.com/agmmnn/tauri-ui) — 2368⭐ · TypeScript — Scaffolder Tauri com shadcn/ui pronto.
+- [CytopiaTeam/Cytopia](https://github.com/CytopiaTeam/Cytopia) — 2190⭐ · C++ — Jogo open-source de construção e simulação de cidade em C++; estudar gênero city builder.
+- [stepmania/stepmania](https://github.com/stepmania/stepmania) — 2139⭐ · C++ — Jogo de ritmo avançado open-source p/ casa e arcade; referência do gênero.
+- [realworld-apps/aspnetcore-realworld-example-app](https://github.com/realworld-apps/aspnetcore-realworld-example-app) — 2093⭐ · C# — Backend de exemplo RealWorld em ASP.NET Core.
+- [decaporg/gatsby-starter-decap-cms](https://github.com/decaporg/gatsby-starter-decap-cms) — 2038⭐ · JavaScript — Starter Gatsby com CMS Decap para editar conteúdo
+- [mlynch/nextjs-tailwind-ionic-capacitor-starter](https://github.com/mlynch/nextjs-tailwind-ionic-capacitor-starter) — 1927⭐ · TypeScript — Starter Next.js + Tailwind + Ionic + Capacitor para iOS, Android e PWA.
+- [enkodellc/blazorboilerplate](https://github.com/enkodellc/blazorboilerplate) — 1911⭐ · C# — Template inicial Blazor com MudBlazor
+- [fishfolk/jumpy](https://github.com/fishfolk/jumpy) — 1899⭐ · Rust — Shooter 2D tático em pixel art feito com Rust + Bevy; jogo completo aberto para estudar estrutura e gameplay.
+- [FreezingMoon/AncientBeast](https://github.com/FreezingMoon/AncientBeast) — 1897⭐ · TypeScript — Jogo de estratégia por turnos open-source; estudar mecânica, tabuleiro e multiplayer de turno.
+- [LekoArts/gatsby-themes](https://github.com/LekoArts/gatsby-themes) — 1874⭐ · TypeScript — Temas Gatsby prontos para bootstrapar sites
+- [liyupi/yulegeyu](https://github.com/liyupi/yulegeyu) — 1838⭐ · TypeScript — Jogo de combinar peças em camadas feito em Vue 3; estudar mecânica match, dificuldade e embaralhamento.
+- [MengTo/kage](https://github.com/MengTo/kage) — 1827⭐ · HTML — Caminhada noturna interativa em templo de Kyoto renderizada em Three.js; referência de cena atmosférica e iluminação web.
+- [StartBootstrap/startbootstrap-clean-blog](https://github.com/StartBootstrap/startbootstrap-clean-blog) — 1813⭐ · Pug — Tema de blog limpo em Bootstrap
+- [viandwi24/nuxt3-awesome-starter](https://github.com/viandwi24/nuxt3-awesome-starter) — 1784⭐ · Vue — Starter Nuxt 3 com Tailwind e vários recursos prontos
+- [swift502/Sketchbook](https://github.com/swift502/Sketchbook) — 1758⭐ · TypeScript — Playground 3D em Three.js e cannon.js; exemplo de personagem e física (arquivado, valor de estudo).
+- [TeamHypersomnia/Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) — 1747⭐ · C++ — Shooter top-down multiplayer feito do zero em C++ com versão web; estudar netcode e gameplay.
+- [ikemen-engine/Ikemen-GO](https://github.com/ikemen-engine/Ikemen-GO) — 1742⭐ · Go — Engine de jogo de luta compatível com recursos MUGEN, em Go.
+- [reZach/secure-electron-template](https://github.com/reZach/secure-electron-template) — 1702⭐ · JavaScript — Template Electron focado em segurança
+- [phaserjs/examples](https://github.com/phaserjs/examples) — 1673⭐ · JavaScript — Exemplos oficiais do Phaser por mecânica.
+- [Uriopass/Egregoria](https://github.com/Uriopass/Egregoria) — 1669⭐ · Rust — City builder 3D sem grade em Rust; exemplo de simulação urbana.
+- [OpenSAGE/OpenSAGE](https://github.com/OpenSAGE/OpenSAGE) — 1663⭐ · C# — Reimplementação open-source da engine RTS SAGE (Command & Conquer Generals); estudar RTS 3D em C#.
+- [mumuy/pacman](https://github.com/mumuy/pacman) — 1647⭐ · JavaScript — Pac-Man em HTML5; exemplo clássico de grade, IA de fantasma e colisão para estudar.
+- [electronicarts/CnC_Renegade](https://github.com/electronicarts/CnC_Renegade) — 1632⭐ · C++ — Código-fonte liberado do Command & Conquer: Renegade p/ estudar FPS/RTS.
+- [KoBeWi/Metroidvania-System](https://github.com/KoBeWi/Metroidvania-System) — 1620⭐ · GDScript — Framework de metroidvania para Godot: mapa interligado, salas, habilidades e progressão prontos para adaptar.
+- [vercel/nextjs-postgres-nextauth-tailwindcss-template](https://github.com/vercel/nextjs-postgres-nextauth-tailwindcss-template) — 1618⭐ · TypeScript — Template de dashboard Next.js com Postgres e NextAuth
+- [triplea-game/triplea](https://github.com/triplea-game/triplea) — 1611⭐ · Java — Engine de estratégia por turnos/tabuleiro open-source p/ estudar e criar o seu.
+- [JetBrains/compose-multiplatform-ios-android-template](https://github.com/JetBrains/compose-multiplatform-ios-android-template) — 1601⭐ · Kotlin — Template Compose Multiplatform iOS e Android.
+- [angband/angband](https://github.com/angband/angband) — 1598⭐ · C — Roguelike clássico completo e mantido; referência de dungeon, itens, monstros e progressão.
+- [BrogueCE/BrogueCE](https://github.com/BrogueCE/BrogueCE) — 1556⭐ · C — Roguelike minimalista completo e mantido pela comunidade; referência de design e geração de masmorra.
+- [Vagr9K/gatsby-advanced-starter](https://github.com/Vagr9K/gatsby-advanced-starter) — 1554⭐ · TypeScript — Starter Gatsby de alta performance com recursos avançados.
+- [11ty/eleventy-base-blog](https://github.com/11ty/eleventy-base-blog) — 1548⭐ · JavaScript — Template inicial de blog com Eleventy
+- [rohitg00/k8sgames](https://github.com/rohitg00/k8sgames) — 1534⭐ · JavaScript — Jogo 3D de navegador que ensina Kubernetes jogando; exemplo de jogo educativo com comandos reais.
+- [hauptrolle/chakra-templates](https://github.com/hauptrolle/chakra-templates) — 1519⭐ · TypeScript — Templates responsivos prontos com Chakra UI
+- [creativetimofficial/notus-nextjs](https://github.com/creativetimofficial/notus-nextjs) — 1492⭐ · JavaScript — UI kit e admin Tailwind para Next.js.
+- [shadcn-ui/next-template](https://github.com/shadcn-ui/next-template) — 1492⭐ · TypeScript — Template Next.js com Radix UI e Tailwind
+- [alan345/AI-Fullstack-SaaS-Boilerplate](https://github.com/alan345/AI-Fullstack-SaaS-Boilerplate) — 1437⭐ · TypeScript — Boilerplate SaaS com tRPC, Fastify e React
+- [LekoArts/gatsby-starter-portfolio-cara](https://github.com/LekoArts/gatsby-starter-portfolio-cara) — 1436⭐ · TypeScript — Starter Gatsby de portfólio colorido com parallax e animações.
+- [liyupi/daxigua](https://github.com/liyupi/daxigua) — 1433⭐ · JavaScript — Jogo casual web de física (estilo Suika) open-source e customizável; template de puzzle físico.
+- [mugnavo/cove](https://github.com/mugnavo/cove) — 1412⭐ · TypeScript — Template TanStack Start com Better Auth, Drizzle ORM e shadcn/ui.
+- [codebygina/mediumish-theme-jekyll](https://github.com/codebygina/mediumish-theme-jekyll) — 1402⭐ · JavaScript — Tema Jekyll estilo Medium
+- [gatsbyjs/gatsby-starter-default](https://github.com/gatsbyjs/gatsby-starter-default) — 1393⭐ · JavaScript — Starter oficial padrão do Gatsby para sites estáticos.
+- [flareteam/flare-game](https://github.com/flareteam/flare-game) — 1376⭐ · CMake — Action RPG de fantasia completo na engine FLARE: exemplo jogável de ARPG 2D isométrico com dados abertos.
+- [cataclysmbn/Cataclysm-BN](https://github.com/cataclysmbn/Cataclysm-BN) — 1339⭐ · C++ — Roguelike de sobrevivência zumbi enorme e ativo (fork do Cataclysm DDA): sistemas profundos, mundo aberto e modding.
+- [doukutsu-rs/doukutsu-rs](https://github.com/doukutsu-rs/doukutsu-rs) — 1339⭐ · Rust — Remake fiel da engine de Cave Story em Rust; estudar platformer/metroidvania clássico por dentro.
+- [kevinshen56714/SkyOffice](https://github.com/kevinshen56714/SkyOffice) — 1324⭐ · TypeScript — Escritório virtual 2D com Phaser, PeerJS e Colyseus; exemplo completo de mundo multiplayer no navegador.
+- [TailAdmin/free-react-tailwind-admin-dashboard](https://github.com/TailAdmin/free-react-tailwind-admin-dashboard) — 1321⭐ · JavaScript — Template gratuito de dashboard admin React com Tailwind
+- [DCurrent/openbor](https://github.com/DCurrent/openbor) — 1310⭐ · C — Engine 2D de beat 'em up e shooters estilo clássico
+- [s010s/prehistoric-animal-museum](https://github.com/s010s/prehistoric-animal-museum) — 1285⭐ · TypeScript — Museu 3D open-source explorável; exemplo de cena 3D navegável e educativa.
+- [nginxinc/NGINX-Demos](https://github.com/nginxinc/NGINX-Demos) — 1285⭐ · HTML — Demos oficiais de configurações e recursos do NGINX.
+- [bemusic/bemuse](https://github.com/bemusic/bemuse) — 1259⭐ · TypeScript — Jogo de ritmo web com React e PixiJS; exemplo completo do gênero.
+- [yvt/openspades](https://github.com/yvt/openspades) — 1255⭐ · C++ — Cliente voxel FPS compatível com Ace of Spades: exemplo de shooter voxel com terreno destrutível.
+- [gothinkster/react-mobx-realworld-example-app](https://github.com/gothinkster/react-mobx-realworld-example-app) — 1237⭐ · JavaScript — App real de exemplo React + MobX no padrão RealWorld.
+- [chansee97/nova-admin](https://github.com/chansee97/nova-admin) — 1234⭐ · Vue — Template admin Vue 3 com Vite e Naive UI
+- [Massad/gin-boilerplate](https://github.com/Massad/gin-boilerplate) — 1217⭐ · Go — API REST em Go com Gin, JWT, Redis e Swagger prontos
+- [nuxt-ui-templates/dashboard](https://github.com/nuxt-ui-templates/dashboard) — 1143⭐ · Vue — Template de dashboard com Nuxt UI.
+- [Unvanquished/Unvanquished](https://github.com/Unvanquished/Unvanquished) — 1135⭐ · C++ — FPS/RTS híbrido open-source completo; estudar tiro, construção e estratégia no mesmo jogo.
+- [LekoArts/gatsby-starter-minimal-blog](https://github.com/LekoArts/gatsby-starter-minimal-blog) — 1134⭐ · MDX — Tema de blog minimalista para Gatsby.
+- [huangkaoya/ts-redalert2](https://github.com/huangkaoya/ts-redalert2) — 1129⭐ · TypeScript — Engine RTS de navegador inspirada em Red Alert 2, com Three.js otimizado para mapa grande e milhares de unidades; estudar estratégia em tempo real web.
+- [launchbadge/realworld-axum-sqlx](https://github.com/launchbadge/realworld-axum-sqlx) — 1123⭐ · Rust — Exemplo RealWorld em Rust com Axum e SQLx
+- [create-go-app/fiber-go-template](https://github.com/create-go-app/fiber-go-template) — 1120⭐ · Go — Template backend pronto para produção com Fiber em Go.
+- [cxong/cdogs-sdl](https://github.com/cxong/cdogs-sdl) — 1119⭐ · C — Run-and-gun clássico visto de cima, open-source; estudar gameplay e estrutura do gênero.
+- [robbins23/daisyui-admin-dashboard-template](https://github.com/robbins23/daisyui-admin-dashboard-template) — 1109⭐ · JavaScript — Template de dashboard admin com DaisyUI e React
+- [TryGhost/gatsby-starter-ghost](https://github.com/TryGhost/gatsby-starter-ghost) — 1084⭐ · JavaScript — Starter de site rápido com Ghost e Gatsby
+- [BluestormDNA/ProjectPSX](https://github.com/BluestormDNA/ProjectPSX) — 1083⭐ · C# — Emulador de PlayStation em C#; estudar como o hardware do PS1 renderiza para reproduzir o estilo com fidelidade.
+- [boona13/mykonos-island-voxels](https://github.com/boona13/mykonos-island-voxels) — 1075⭐ · JavaScript — Construtor de ilha voxel isométrica no navegador, sem bundler e amigável no celular; exemplo de editor de cenário.
+- [Tencent/tdesign-vue-next-starter](https://github.com/Tencent/tdesign-vue-next-starter) — 1042⭐ · Vue — Starter-kit com componentes TDesign para Vue 3.
+- [iniside/ActionRPGGame](https://github.com/iniside/ActionRPGGame) — 1038⭐ · C++ — Starter kit de action RPG em Unreal; base de combate, habilidades e inventário para estudar.
+- [digitsensitive/phaser3-typescript](https://github.com/digitsensitive/phaser3-typescript) — 1030⭐ · TypeScript — Template e exemplos de Phaser 3 com TypeScript para começar projeto 2D web já estruturado.
+- [peter-kish/gloot](https://github.com/peter-kish/gloot) — 1003⭐ · GDScript — Sistema de inventário universal p/ Godot.
+- [ramaureirac/godot-tactical-rpg](https://github.com/ramaureirac/godot-tactical-rpg) — 993⭐ · GDScript — Demo de RPG tático no Godot; grade, movimento e turno prontos p/ estudar.
+- [rollup/rollup-starter-lib](https://github.com/rollup/rollup-starter-lib) — 990⭐ · JavaScript — Exemplo mínimo de biblioteca com Rollup
+- [themeselection/materio-vuetify-vuejs-admin-template-free](https://github.com/themeselection/materio-vuetify-vuejs-admin-template-free) — 972⭐ · Vue — Template admin gratuito Vuetify pronto para produção.
+- [Mudlet/Mudlet](https://github.com/Mudlet/Mudlet) — 932⭐ · C++ — Cliente MUD multiplataforma com scripting Lua; referência de jogo de texto multiplayer.
+- [y7kim/agency-jekyll-theme](https://github.com/y7kim/agency-jekyll-theme) — 916⭐ · JavaScript — Tema Jekyll estilo agência/landing page de uma página.
+- [AlmasB/FXGLGames](https://github.com/AlmasB/FXGLGames) — 893⭐ · Java — Jogos de exemplo da engine Java FXGL p/ estudar mecânicas 2D.
+- [ZeroK-RTS/Zero-K](https://github.com/ZeroK-RTS/Zero-K) — 893⭐ · Lua — RTS open-source completo sobre a engine Spring/Recoil para estudar estratégia em tempo real.
+- [pratik227/quasar-admin](https://github.com/pratik227/quasar-admin) — 863⭐ · Vue — Template admin gratuito com Quasar Framework e Vue
+- [UnityTechnologies/ATerribleKingdom](https://github.com/UnityTechnologies/ATerribleKingdom) — 856⭐ · C# — Exemplo Unity de RTS pequeno usando Timeline de forma criativa para cinemática e gameplay.
+- [agustinusnathaniel/nextarter-chakra](https://github.com/agustinusnathaniel/nextarter-chakra) — 836⭐ · TypeScript — Template Next.js com Chakra UI e TypeScript
+- [gdquest-demos/godot-platformer-2d](https://github.com/gdquest-demos/godot-platformer-2d) — 827⭐ · GDScript — Platformer 2D estilo metroidvania em Godot do curso GDQuest: template de movimento, inimigo e fase para estudar.
+- [gdquest-demos/godot-platformer-2d](https://github.com/gdquest-demos/godot-platformer-2d) — 827⭐ · GDScript — Template de platformer 2D em Godot p/ estudar movimento e fases.
+- [Quaver/Quaver](https://github.com/Quaver/Quaver) — 818⭐ · C# — Jogo de ritmo competitivo open-source completo p/ estudar mecânica, editor e ranking.
+- [exch-bms2/beatoraja](https://github.com/exch-bms2/beatoraja) — 806⭐ · Java — Jogo de ritmo multiplataforma em Java/libGDX p/ estudar mecânica musical.
+- [jeddygong/vite-templates](https://github.com/jeddygong/vite-templates) — 795⭐ · TypeScript — Coleção de templates Vite para vários frameworks.
+- [delvedor/fastify-example](https://github.com/delvedor/fastify-example) — 784⭐ · JavaScript — App de exemplo completo Fastify + Svelte mostrando boas práticas.
+- [graphql-boilerplates/node-graphql-server](https://github.com/graphql-boilerplates/node-graphql-server) — 778⭐ · JavaScript — Boilerplate de servidor GraphQL escalável
+- [Kaetram/Kaetram-Open](https://github.com/Kaetram/Kaetram-Open) — 764⭐ · TypeScript — MMORPG 2D HTML5 open-source (evolução do BrowserQuest); estudar mundo online, mapa, combate e servidor de jogo web.
+- [alexeagleson/nextjs-fullstack-app-template](https://github.com/alexeagleson/nextjs-fullstack-app-template) — 738⭐ · TypeScript — Template full-stack Next.js pronto para começar um produto.
+- [delmarle/RPG-Core](https://github.com/delmarle/RPG-Core) — 734⭐ · C# — Framework de RPG para Unity; sistemas de personagem, itens e combate prontos para estudar.
+- [victoriadrake/hugo-theme-introduction](https://github.com/victoriadrake/hugo-theme-introduction) — 723⭐ · HTML — Tema Hugo minimalista de página única com rolagem suave.
+- [Hopson97/open-builder](https://github.com/Hopson97/open-builder) — 716⭐ · C++ — Jogo estilo Minecraft aberto com multiplayer e scripting Lua no cliente e no servidor.
+- [soonfx-engine/core](https://github.com/soonfx-engine/core) — 715⭐ · TypeScript — Engine numérica TypeScript para RPG e estratégia: fórmulas, batalha e atributos sem dependências.
+- [Kamona-WD/kwd-dashboard](https://github.com/Kamona-WD/kwd-dashboard) — 699⭐ · HTML — Template de dashboard Tailwind + Alpine.js
+- [aframevr/a-painter](https://github.com/aframevr/a-painter) — 696⭐ · JavaScript — Pintura em VR no navegador (A-Frame); exemplo completo de interação WebXR com controles.
+- [fogbender/b2b-saaskit](https://github.com/fogbender/b2b-saaskit) — 684⭐ · TypeScript — Starter kit gratuito para montar um SaaS B2B rapidamente.
+- [snowlyg/iris-admin](https://github.com/snowlyg/iris-admin) — 682⭐ · Go — Template admin web em Go com Gin e Iris
+- [Euterpe-org/App](https://github.com/Euterpe-org/App) — 677⭐ · C# — Plataforma comunitária de charts customizados e ferramentas de criador p/ jogo de ritmo.
+- [imranhsayed/nextjs-headless-wordpress](https://github.com/imranhsayed/nextjs-headless-wordpress) — 671⭐ · JavaScript — Template Next.js com WordPress headless
+- [supermedium/moonrider](https://github.com/supermedium/moonrider) — 668⭐ · JavaScript — Jogo musical WebXR de surfar entre estrelas; exemplo de jogo VR web feito por duas pessoas.
+- [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) — 663⭐ · Haskell — Biblioteca Haskell de roguelike dungeon crawler com jogo de exemplo e frontend web.
+- [openjfx/samples](https://github.com/openjfx/samples) — 658⭐ · Java — Exemplos oficiais de JavaFX.
+- [d-ivashchuk/cascade](https://github.com/d-ivashchuk/cascade) — 656⭐ · TypeScript — Boilerplate SaaS open source gratuito e extensível.
+- [devshane/zork](https://github.com/devshane/zork) — 655⭐ · C — Código-fonte original do Zork I (DUNGEON); a referência histórica de adventure de texto.
+- [stuntrally/stuntrally](https://github.com/stuntrally/stuntrally) — 653⭐ · C++ — Jogo de corrida 3D open-source com editor de pistas próprio.
+- [111116/webosu](https://github.com/111116/webosu) — 648⭐ · JavaScript — Jogo de ritmo estilo osu! rodando no navegador; referência de mecânica rítmica web.
+- [Flaque/merchant.js](https://github.com/Flaque/merchant.js) — 647⭐ · JavaScript — Framework JavaScript p/ criar idle/clicker game.
+- [Vivify-Ideas/nestjs-boilerplate](https://github.com/Vivify-Ideas/nestjs-boilerplate) — 645⭐ · TypeScript — Boilerplate NestJS com auth, TypeORM e Swagger
+- [MattSurabian/DuckHunt-JS](https://github.com/MattSurabian/DuckHunt-JS) — 642⭐ · JavaScript — Duck Hunt portado para JS/HTML5; estudar tiro com mouse, alvo em movimento e pontuação.
+- [Blecki/dwarfcorp](https://github.com/Blecki/dwarfcorp) — 635⭐ · C# — Jogo 3D open-source de gerenciamento de colônia p/ PC/Mac/Linux; estudar simulação e IA de colonos.
+- [JetBrains/compose-multiplatform-template](https://github.com/JetBrains/compose-multiplatform-template) — 635⭐ · Kotlin — Template oficial de app Compose Multiplatform
+- [madrilene/eleventy-excellent](https://github.com/madrilene/eleventy-excellent) — 616⭐ · Nunjucks — Starter Eleventy com CUBE CSS e design tokens
+- [Amjad50/plastic](https://github.com/Amjad50/plastic) — 589⭐ · Rust — Emulador de NES em Rust com interface egui e TUI, ótimo estudo de emulação.
+- [dimartarmizi/web-flight-simulator](https://github.com/dimartarmizi/web-flight-simulator) — 584⭐ · JavaScript — Simulador de voo arcade no navegador com Three.js e Cesium sobre terreno real; exemplo de gênero.
+- [kivy/kivent](https://github.com/kivy/kivent) — 576⭐ · Cython — Motor de jogos baseado em entidades para Kivy/Python
+- [nuxt-ui-templates/saas](https://github.com/nuxt-ui-templates/saas) — 569⭐ · Vue — Template SaaS Nuxt com Nuxt UI e Nuxt Content.
+- [Dreamtowards/Ethertum](https://github.com/Dreamtowards/Ethertum) — 565⭐ · Rust — Sandbox voxel multiplayer de sobrevivência em Rust + Bevy; exemplo completo do gênero.
+- [garkimasera/rusted-ruins](https://github.com/garkimasera/rusted-ruins) — 564⭐ · Rust — Roguelike de mundo aberto em pixel art e extensível, para estudar exploração e ruínas procedurais.
+- [SakaDream/actix-web-rest-api-with-jwt](https://github.com/SakaDream/actix-web-rest-api-with-jwt) — 564⭐ · Rust — API REST de exemplo com Actix e JWT.
+- [ndelvalle/rustapi](https://github.com/ndelvalle/rustapi) — 553⭐ · Rust — Template de API REST em Rust.
+- [KevinVandy/react-data-fetching](https://github.com/KevinVandy/react-data-fetching) — 551⭐ · TypeScript — Mesmo app em vários frameworks React para comparar.
+- [trevortylerlee/astro-micro](https://github.com/trevortylerlee/astro-micro) — 544⭐ · Astro — Tema de blog Astro com busca e comentários
+- [danurbanowicz/eleventy-netlify-boilerplate](https://github.com/danurbanowicz/eleventy-netlify-boilerplate) — 543⭐ · Nunjucks — Template de blog Eleventy + Decap CMS
+- [creativetimofficial/purity-ui-dashboard](https://github.com/creativetimofficial/purity-ui-dashboard) — 543⭐ · JavaScript — Dashboard gratuito em Chakra UI para painéis administrativos.
+- [setube/ogame-vue-ts](https://github.com/setube/ogame-vue-ts) — 537⭐ · TypeScript — Jogo de estratégia espacial estilo OGame em Vue 3/TypeScript p/ estudar gênero web.
+- [saasykits/nextjs-sessionauth-template](https://github.com/saasykits/nextjs-sessionauth-template) — 535⭐ · TypeScript — Template Next.js com auth por sessão, Drizzle, Tailwind e Stripe
+- [ionic-team/ionic-react-conference-app](https://github.com/ionic-team/ionic-react-conference-app) — 527⭐ · TypeScript — App de exemplo Ionic com React.
+- [kinngh/shopify-nextjs-prisma-app](https://github.com/kinngh/shopify-nextjs-prisma-app) — 517⭐ · JavaScript — Starter de app Shopify com Next.js e Prisma
+- [felixpy/tailfin](https://github.com/felixpy/tailfin) — 514⭐ · TypeScript — Simulador de voo WebGPU no navegador com Terra e clima; referência de mundo aberto e voo.
+- [Arcthesia/ArcCreate](https://github.com/Arcthesia/ArcCreate) — 513⭐ · C# — Editor e player de jogo de ritmo da comunidade, feito em Unity.
+- [mantinedev/next-pages-template](https://github.com/mantinedev/next-pages-template) — 510⭐ · TypeScript — Template Mantine com Next.js
+- [binyamin/eleventy-garden](https://github.com/binyamin/eleventy-garden) — 502⭐ · HTML — Starter de site jardim digital com Eleventy
+- [kotcity/kotcity](https://github.com/kotcity/kotcity) — 492⭐ · Kotlin — Simulador de cidade open-source em Kotlin p/ estudar o gênero.
+- [SandroMaglione/inkline-town](https://github.com/SandroMaglione/inkline-town) — 473⭐ · TypeScript — Simulação de cidade isométrica com ECS e PixiJS; estudar agente, grade e render 2D estilizado.
+- [pixijs/examples](https://github.com/pixijs/examples) — 469⭐ · JavaScript — Exemplos oficiais do PixiJS.
+- [dungeons-of-moria/umoria](https://github.com/dungeons-of-moria/umoria) — 464⭐ · C++ — Roguelike clássico Moria, dungeon crawler completo em C++.
+- [CTR-tools/ctr-native](https://github.com/CTR-tools/ctr-native) — 462⭐ · C — Projeto de descompilação do Crash Team Racing; estudar engine de kart clássica.
+- [fofix/fofix](https://github.com/fofix/fofix) — 451⭐ · Python — Frets on Fire X: jogo de ritmo estilo Guitar Hero open-source para estudar chart e timing.
+- [halftheopposite/TOSIOS](https://github.com/halftheopposite/TOSIOS) — 449⭐ · TypeScript — Shooter multiplayer open-source no navegador; exemplo completo de IO game com rede e tiro.
+- [Moonzel/Godot-PerfBullets](https://github.com/Moonzel/Godot-PerfBullets) — 426⭐ · C++ — Plugin Godot p/ renderizar milhares de projéteis com lógica em C++; bullet hell performático.
+- [jobtalle/Koi](https://github.com/jobtalle/Koi) — 415⭐ · JavaScript — Jogo de criação de carpas koi; referência de simulação relaxante, genética e render aquático 2D.
+- [Larkenx/Rotten-Soup](https://github.com/Larkenx/Rotten-Soup) — 408⭐ · JavaScript — Roguelike web completo com Vue, Tiled, rot.js e PixiJS; exemplo de stack de navegador.
+- [vahabahmadvand/ActionRPG_UE5](https://github.com/vahabahmadvand/ActionRPG_UE5) — 406⭐ · C++ — Projeto de exemplo Action RPG na Unreal 5: referência prática do Gameplay Ability System (habilidades, atributos, efeitos).
+- [wolandark/bash-dungeon](https://github.com/wolandark/bash-dungeon) — 397⭐ · Shell — Dungeon crawler educacional no terminal; exemplo enxuto de jogo de texto.
+- [jbreckmckye/nortis](https://github.com/jbreckmckye/nortis) — 388⭐ · C — Clone de Tetris para PlayStation 1; exemplo de homebrew/retrô rodando no hardware original.
+- [mikeyk730/Rogue-Collection](https://github.com/mikeyk730/Rogue-Collection) — 382⭐ · C — Coleção de versões clássicas de Rogue com gráficos retrô customizáveis.
+- [Dark-Peace/BulletUpHell](https://github.com/Dark-Peace/BulletUpHell) — 372⭐ · GDScript — Engine/plugin de bullet hell para Godot 3 e 4; padrões de tiro e chefes estilo danmaku.
+- [Attnam/ivan](https://github.com/Attnam/ivan) — 364⭐ · C++ — Roguelike gráfico clássico mantido pela comunidade, com sistemas profundos de itens e corpo.
+- [Liquidream/scumm-8](https://github.com/Liquidream/scumm-8) — 362⭐ · Lua — Engine de aventura point-and-click estilo SCUMM feita em PICO-8.
+- [WistfulHopes/NightSkyEngine](https://github.com/WistfulHopes/NightSkyEngine) — 348⭐ · C++ — Framework de jogo de luta em Unreal Engine.
+- [egordorichev/BurningKnight](https://github.com/egordorichev/BurningKnight) — 343⭐ · C# — Roguelike top-down completo em C# (goblins, lâmpadas e magia): exemplo de dungeon, item e combate 2D.
+- [jongallant/Unity-Bullet-Hell](https://github.com/jongallant/Unity-Bullet-Hell) — 331⭐ · C# — Gerador eficiente de projéteis bullet hell no Unity.
+- [oskarrough/slaytheweb](https://github.com/oskarrough/slaytheweb) — 325⭐ · JavaScript — Deckbuilder roguelike de cartas para web inspirado em Slay the Spire; referência de mecânica de cartas.
+- [facundoolano/advenjure](https://github.com/facundoolano/advenjure) — 320⭐ · Clojure — Engine declarativa de adventure de texto em Clojure.
+- [Nashet/Prosperity-Wars](https://github.com/Nashet/Prosperity-Wars) — 320⭐ · C# — Simulador econômico baseado em agentes p/ estudar economia emergente de jogo.
+- [Robosturm/Commander_Wars](https://github.com/Robosturm/Commander_Wars) — 312⭐ · C++ — Clone de Advance Wars com modding; exemplo de estratégia por turnos.
+- [NYRDS/remixed-dungeon](https://github.com/NYRDS/remixed-dungeon) — 304⭐ · Java — Roguelike tradicional em pixel art derivado do Pixel Dungeon, forte no Android.
+- [setube/vue-idle-xiuxian](https://github.com/setube/vue-idle-xiuxian) — 299⭐ · Vue — Jogo idle/放置 web em Vue p/ estudar progressão offline e loop incremental.
+- [KilledByAPixel/SpaceHuggers](https://github.com/KilledByAPixel/SpaceHuggers) — 291⭐ · JavaScript — Roguelike platformer com ambiente destrutível em 13KB de JavaScript; estudar jogo enxuto.
+- [Kermalis/PokemonGameEngine](https://github.com/Kermalis/PokemonGameEngine) — 277⭐ · C# — Engine 2D estilo Pokémon em C# com editor de mapa.
+- [nanolathe-gg/nanolathe](https://github.com/nanolathe-gg/nanolathe) — 270⭐ · Go — Reimplementação da engine de Total Annihilation em Go; estudar RTS clássico.
+- [NoisyChain/Sakuga-Engine](https://github.com/NoisyChain/Sakuga-Engine) — 267⭐ · C# — Engine de jogo de luta p/ Godot 4 em C#, com rollback netcode.
+- [chrislo27/PolyrhythmMania](https://github.com/chrislo27/PolyrhythmMania) — 265⭐ · Kotlin — Jogo de ritmo com editor de fases embutido p/ estudar o gênero.
+- [Patashu/break_infinity.js](https://github.com/Patashu/break_infinity.js) — 255⭐ · TypeScript — Números gigantes rápidos p/ jogo incremental/idle além de 1e308.
+- [GoMudEngine/GoMud](https://github.com/GoMudEngine/GoMud) — 244⭐ · Go — Servidor de MUD em Go: MMORPG de texto completo e extensível.
+- [tapio/rlutil](https://github.com/tapio/rlutil) — 240⭐ · C++ — Utilitários C/C++ para roguelike de console multiplataforma: tela, cor, tecla e tempo no terminal.
+- [AllureOfTheStars/Allure](https://github.com/AllureOfTheStars/Allure) — 238⭐ · Haskell — Roguelike sci-fi de combate tático em Haskell, com versão web; exemplo de gênero completo.
+- [stuntrally/stuntrally3](https://github.com/stuntrally/stuntrally3) — 238⭐ · C++ — Jogo de corrida 3D open-source com editor de pistas p/ estudar gênero e ferramenta.
+- [Praytic/youtd2](https://github.com/Praytic/youtd2) — 233⭐ · GDScript — Tower defense com elementos de RPG em Godot, orientado à comunidade.
+- [harfang3d/dogfight-sandbox-hg2](https://github.com/harfang3d/dogfight-sandbox-hg2) — 228⭐ · Python — Sandbox de combate aéreo em Python com HARFANG 3D; exemplo de simulação/voo.
+- [rustcraft-dev/rustcraft](https://github.com/rustcraft-dev/rustcraft) — 227⭐ · Rust — Sandbox voxel em Rust/Bevy com mods WASM e servidor multiplayer oficial.
+- [PieKing1215/FallingSandSurvival](https://github.com/PieKing1215/FallingSandSurvival) — 226⭐ · C++ — Sobrevivência 2D com simulação de areia/pixel estilo Noita.
+- [Patashu/break_eternity.js](https://github.com/Patashu/break_eternity.js) — 214⭐ · TypeScript — Números gigantes para jogo incremental/idle; economia que passa de 1e308 sem quebrar.
+- [TinyTakinTeller/GodotProjectZero](https://github.com/TinyTakinTeller/GodotProjectZero) — 213⭐ · GDScript — Jogo idle/incremental minimalista em Godot p/ estudar o gênero.
+- [jurerotar/Pillage-First-Ask-Questions-Later](https://github.com/jurerotar/Pillage-First-Ask-Questions-Later) — 208⭐ · TypeScript — Alternativa open-source single-player ao Travian; estratégia de navegador com aldeia e recursos.
+- [chrisdiana/TinyCity](https://github.com/chrisdiana/TinyCity) — 207⭐ · Python — Simulação de cidade estilo SimCity em MicroPython.
+- [BigJk/end_of_eden](https://github.com/BigJk/end_of_eden) — 206⭐ · Go — Roguelite estilo Slay the Spire jogável inteiro no console, em Go.
+- [chr15m/rogule.com](https://github.com/chr15m/rogule.com) — 205⭐ · JavaScript — Dungeon diária jogável no navegador; exemplo de roguelike web enxuto e compartilhável.
+- [maxilevi/project-hedra](https://github.com/maxilevi/project-hedra) — 201⭐ · C# — Jogo 3D de mundo aberto escrito do zero em C# (mais de 100 mil linhas): estudar mundo aberto, render e sistemas em código real.
+- [rakugoteam/VisualNovelKit](https://github.com/rakugoteam/VisualNovelKit) — 200⭐ · CSS — Template e addons p/ criar visual novel no Godot estilo Ren'Py.
+- [arcomage/arcomage-hd](https://github.com/arcomage/arcomage-hd) — 197⭐ · TypeScript — Jogo de cartas web open-source com IA, multiplayer P2P WebRTC e PWA.
+- [Rhythia/Client](https://github.com/Rhythia/Client) — 185⭐ · C# — Cliente de jogo de ritmo de mira em Godot 4 p/ estudar mecânica e UI.
+- [SoftbearStudios/kiomet](https://github.com/SoftbearStudios/kiomet) — 185⭐ · Rust — RTS web em tempo real open-source p/ estudar estratégia online.
+- [ihtasham42/progress-knight](https://github.com/ihtasham42/progress-knight) — 184⭐ · TypeScript — Jogo idle em JavaScript; exemplo de progressão, prestígio e números grandes.
+- [RiddleTime/Race-Element](https://github.com/RiddleTime/Race-Element) — 182⭐ · C# — Soluções p/ simulador de direção, voo e espaço em C#.
+- [hyvanmielenpelit/GnollHack](https://github.com/hyvanmielenpelit/GnollHack) — 176⭐ · C — NetHack moderno multiplataforma com gráficos, até Android/iOS e Steam Deck.
+- [nikoladevelops/godot-blast-bullets-2d](https://github.com/nikoladevelops/godot-blast-bullets-2d) — 171⭐ · GDScript — Plugin bullet hell p/ Godot 4 com milhares de projéteis e padrões danmaku.
+- [mizanxali/uno-online](https://github.com/mizanxali/uno-online) — 160⭐ · JavaScript — Jogo de cartas online p/ dois jogadores com React e Socket.IO.
+- [panthavma/castagne](https://github.com/panthavma/castagne) — 157⭐ · GDScript — Engine e toolkit de jogo de luta em Godot.
+- [ArchaicQuest/ArchaicQuest-II](https://github.com/ArchaicQuest/ArchaicQuest-II) — 153⭐ · C# — MUD multiplayer de RPG em texto jogável pelo navegador: referência de mundo de texto com vários jogadores.
+- [kennedyvnak/unity-metroidvania](https://github.com/kennedyvnak/unity-metroidvania) — 152⭐ · C# — Metroidvania open-source em Unity p/ usar de template e estudar.
+- [RuolinZheng08/renpy-rhythm](https://github.com/RuolinZheng08/renpy-rhythm) — 151⭐ · Ren'Py — Engine leve de jogo de ritmo no Ren'Py com geração automática de beatmap.
+- [SLASHEM-Extended/SLASHEM-Extended](https://github.com/SLASHEM-Extended/SLASHEM-Extended) — 149⭐ · C — Variante expandida de SLASH'EM/NetHack; referência de roguelike clássico gigante.
+- [LiamKenneth/ArchaicQuest](https://github.com/LiamKenneth/ArchaicQuest) — 144⭐ · C# — MUD/MMORPG de texto completo em C#.
+- [philipcass/uClicker](https://github.com/philipcass/uClicker) — 141⭐ · C# — Biblioteca Unity p/ jogo clicker/idle.
+- [winchxyz/moon-rover](https://github.com/winchxyz/moon-rover) — 140⭐ · JavaScript — Jogo 3D WebGL2 sem assets externos, tudo gerado em runtime.
+- [ondras/trw](https://github.com/ondras/trw) — 133⭐ · JavaScript — Roguelike curto com história, iluminação e zumbis, do autor do ROT.js: exemplo compacto de roguelike web completo.
+- [rhythm-game-utilities/rhythm-game-utilities](https://github.com/rhythm-game-utilities/rhythm-game-utilities) — 131⭐ · C++ — Utilitários p/ criar jogo de ritmo em Unity, Unreal, Godot e outras engines.
+- [InventiveRhythm/fluXis](https://github.com/InventiveRhythm/fluXis) — 131⭐ · C# — Jogo de ritmo comunitário focado em criatividade e expressão, código aberto para estudar.
+- [Sesu8642/FeudalTactics](https://github.com/Sesu8642/FeudalTactics) — 127⭐ · Java — Jogo de estratégia completo com muitos níveis p/ estudar o gênero.
+- [painfulmoments/lockdown_breakout](https://github.com/painfulmoments/lockdown_breakout) — 126⭐ · C# — Horror VR em Unity com OpenXR, nível jogável e assets incluídos.
+- [Kenton-GMI/sakuragaoka-station](https://github.com/Kenton-GMI/sakuragaoka-station) — 123⭐ · JavaScript — Cidade/estação procedural explorável em primeira pessoa com Three.js puro.
+- [kenamick/game-off-2017](https://github.com/kenamick/game-off-2017) — 118⭐ · JavaScript — Beat 'em up retrô 8-bit com gráficos de Game Boy em JavaScript; exemplo do gênero para estudar.
+- [Bagoum/danmokou](https://github.com/Bagoum/danmokou) — 117⭐ · C# — Engine de bullet hell p/ Unity.
+- [imaxs/CityBuilder-and-Traffic-System](https://github.com/imaxs/CityBuilder-and-Traffic-System) — 116⭐ · C# — Sistema simples de city builder e tráfego em Unity 3D.
+- [CableDorado2/Ikemen-Plus-Ultra](https://github.com/CableDorado2/Ikemen-Plus-Ultra) — 109⭐ · C — Ramo clássico do Ikemen, engine de luta 2D compatível com recursos MUGEN.
+- [semyon422/rizu](https://github.com/semyon422/rizu) — 104⭐ · Lua — Jogo de ritmo completo p/ estudar chart, timing e julgamento de nota.
+- [quiver-dev/tower-defense-godot4](https://github.com/quiver-dev/tower-defense-godot4) — 100⭐ · GDScript — Template de tower defense p/ Godot 4.
+- [YAVSRG/YAVSRG](https://github.com/YAVSRG/YAVSRG) — 100⭐ · F# — Interlude: jogo de ritmo de teclado open-source; chart, timing e julgamento de nota.
+- [Valkryst/VTerminal](https://github.com/Valkryst/VTerminal) — 91⭐ · Java — Display em grade de caracteres Unicode para Java, feito para roguelike: terminal colorido com pseudo-shaders.
+- [quou/openmv](https://github.com/quou/openmv) — 71⭐ · C — Engine open-source de metroidvania em C.
+- [2600th/Kinema](https://github.com/2600th/Kinema) — 69⭐ · TypeScript — Framework de platformer 3D no navegador (Three.js WebGPU + Rapier) com controlador, criaturas, portais, veículos e editor de nível embutido.
+- [andreas-jonsson/openwar](https://github.com/andreas-jonsson/openwar) — 59⭐ · Go — RTS clássico estilo Warcraft: Orcs & Humans, em Go.
+- [hlorenzi/galaxy](https://github.com/hlorenzi/galaxy) — 57⭐ · JavaScript — Protótipo WebGL de plataforma 3D com gravidade orbital estilo Mario Galaxy.
+- [Ggross98/Unity-RhythmLane](https://github.com/Ggross98/Unity-RhythmLane) — 51⭐ · C# — Jogo de ritmo Unity com notas caindo e editor de partitura/fase.
+- [ostef/GMS2-MetroidvaniaEngine](https://github.com/ostef/GMS2-MetroidvaniaEngine) — 24⭐ · Game Maker Language — Engine de metroidvania para GameMaker Studio 2; base de mapa, habilidades e exploração.
+- [hiyokun-d/witch-hat-alterier-in-rust](https://github.com/hiyokun-d/witch-hat-alterier-in-rust) — 0⭐ · Rust — Referência do Ginzu: desenhar o selo à mão e o app reconhece e dispara a magia, Rust + Bevy.

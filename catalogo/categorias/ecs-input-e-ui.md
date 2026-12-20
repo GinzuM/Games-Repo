@@ -1,0 +1,48 @@
+# ECS, input e UI (46)
+
+- [hammerjs/hammer.js](https://github.com/hammerjs/hammer.js) — 24304⭐ · JavaScript — Gestos touch: swipe, pinch, rotate, tap.
+- [Tencent/vConsole](https://github.com/Tencent/vConsole) — 17548⭐ · TypeScript — Console mobile p/ debugar jogo no celular.
+- [skypjack/entt](https://github.com/skypjack/entt) — 13333⭐ · C++ — ECS C++ de referência (Minecraft usa); arquitetura de entidade.
+- [ccampbell/mousetrap](https://github.com/ccampbell/mousetrap) — 11766⭐ · JavaScript — Atalhos de teclado simples e confiáveis.
+- [MengTo/threeui](https://github.com/MengTo/threeui) — 7852⭐ · HTML — Catálogo de componentes interativos para Three.js com código-fonte; referência para UI/menus em cena 3D web.
+- [sschmid/Entitas](https://github.com/sschmid/Entitas) — 7682⭐ · C# — ECS rápido em C# feito para Unity: organizar entidades/componentes de jogo grande sem virar espaguete.
+- [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) — 7385⭐ · TypeScript — Controles React com efeito de vidro refratando via WebGL e física de mola; visual caprichado para menu/HUD de jogo web.
+- [jaywcjlove/hotkeys-js](https://github.com/jaywcjlove/hotkeys-js) — 7136⭐ · JavaScript — Hotkeys com escopo p/ jogo/editor.
+- [pmndrs/leva](https://github.com/pmndrs/leva) — 6289⭐ · TypeScript — GUI de controles p/ React Three (ajustar cena ao vivo).
+- [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui) — 5996⭐ · TypeScript — Componentes canvas criativos com efeitos WebGL sobre HTML real; menus e HUD de jogo estilizados.
+- [opentrack/opentrack](https://github.com/opentrack/opentrack) — 5380⭐ · C++ — Head tracking p/ Windows/Linux/macOS; entrada por movimento de cabeça em simulador/VR.
+- [cocopon/tweakpane](https://github.com/cocopon/tweakpane) — 4884⭐ · TypeScript — Painel de ajuste fino de parâmetro (debug de jogo).
+- [pmndrs/uikit](https://github.com/pmndrs/uikit) — 3286⭐ · TypeScript — Interfaces de usuário 3D para react-three-fiber; HUD e menu dentro da cena.
+- [gkngkc/UnityStandaloneFileBrowser](https://github.com/gkngkc/UnityStandaloneFileBrowser) — 2457⭐ · C# — Navegador de arquivos nativo para jogos Unity standalone (abrir/salvar arquivo do jogador).
+- [yoannmoinet/nipplejs](https://github.com/yoannmoinet/nipplejs) — 1953⭐ · TypeScript — Joystick virtual touch p/ celular.
+- [NateTheGreatt/bitECS](https://github.com/NateTheGreatt/bitECS) — 1560⭐ · TypeScript — ECS data-oriented minimalista e rápido em TS.
+- [sebas77/Svelto.ECS](https://github.com/sebas77/Svelto.ECS) — 1365⭐ · C# — Entity Component System em C# para organizar entidades e sistemas com performance.
+- [hmans/miniplex](https://github.com/hmans/miniplex) — 1073⭐ · TypeScript — Gerenciador de entidades amigável p/ jogo em TS.
+- [esengine/ecs-framework](https://github.com/esengine/ecs-framework) — 934⭐ · TypeScript — Framework ECS em TypeScript de alta performance p/ arquitetura de jogo.
+- [friflo/Friflo.Engine.ECS](https://github.com/friflo/Friflo.Engine.ECS) — 836⭐ · C# — ECS C# de alta performance para organizar entidades e sistemas do jogo.
+- [pmndrs/koota](https://github.com/pmndrs/koota) — 779⭐ · TypeScript — Estado reativo estilo ECS p/ React/Three.
+- [Doraku/DefaultEcs](https://github.com/Doraku/DefaultEcs) — 765⭐ · C# — ECS em C# focado em sintaxe simples e alta performance para jogos.
+- [gogpu/ui](https://github.com/gogpu/ui) — 572⭐ · Go — Toolkit de GUI em Go sobre GPU (widgets, layout, estilo); interface de jogo/ferramenta em Go.
+- [czyzby/gdx-skins](https://github.com/czyzby/gdx-skins) — 534⭐ — Temas gratuitos de GUI para libGDX Scene2D; menu e HUD prontos para jogo Java/Android.
+- [Ohjurot/DualSense-Windows](https://github.com/Ohjurot/DualSense-Windows) — 456⭐ · C++ — API Windows para controle DualSense do PS5; usar gatilho adaptativo e recursos do controle.
+- [jeromeetienne/virtualjoystick.js](https://github.com/jeromeetienne/virtualjoystick.js) — 432⭐ · JavaScript — Joystick virtual touch para controlar jogo no celular.
+- [yohamta0/donburi-ecs](https://github.com/yohamta0/donburi-ecs) — 407⭐ · Go — Biblioteca ECS para Go/Ebitengine.
+- [dominion-dev/dominion-ecs-java](https://github.com/dominion-dev/dominion-ecs-java) — 401⭐ · Java — ECS Java muito rápido para jogos e simulações.
+- [andrico1234/beautiful-skill-tree](https://github.com/andrico1234/beautiful-skill-tree) — 391⭐ · TypeScript — Componente de árvore de habilidades p/ web, pronto p/ RPG.
+- [JibbSmart/JoyShockLibrary](https://github.com/JibbSmart/JoyShockLibrary) — 319⭐ · C++ — Lê input de DualSense, DualShock 4, Joy-Con e Pro Controller no PC.
+- [maomentai817/pixel-ui](https://github.com/maomentai817/pixel-ui) — 317⭐ · TypeScript — Componentes Vue de UI pixel estilo NES.css para menu/HUD retrô.
+- [fritzy/ape-ecs](https://github.com/fritzy/ape-ecs) — 312⭐ · TypeScript — Biblioteca ECS (entidade-componente-sistema) para JavaScript.
+- [LastOliveGames/becsy](https://github.com/LastOliveGames/becsy) — 300⭐ · TypeScript — ECS multithreaded para TypeScript/JavaScript, inspirado em ECSY e bitECS.
+- [alvaromontoro/gamecontroller.js](https://github.com/alvaromontoro/gamecontroller.js) — 271⭐ · JavaScript — Gamepad API simplificada (controle Xbox/PS no navegador).
+- [shika-works/pixelium-design](https://github.com/shika-works/pixelium-design) — 262⭐ · TypeScript — Biblioteca de componentes UI pixel art p/ Vue com temas claro/escuro.
+- [BeanCheeseBurrito/Flecs.NET](https://github.com/BeanCheeseBurrito/Flecs.NET) — 258⭐ · C# — Wrapper C# do Flecs, ECS rápido e maduro.
+- [kirikayakazuto/CocosCreator_ECS](https://github.com/kirikayakazuto/CocosCreator_ECS) — 218⭐ · TypeScript — ECS + behavior tree no Cocos Creator com demo de IA de luta; arquitetura e IA de inimigo em exemplo prático.
+- [typeonce-dev/ritmo](https://github.com/typeonce-dev/ritmo) — 217⭐ · TypeScript — Toolkit TypeScript para desenvolvimento de jogo: ECS, assets, efeitos, sons e música.
+- [nidorx/ecs-lib](https://github.com/nidorx/ecs-lib) — 216⭐ · TypeScript — Biblioteca ECS pequena e fácil para programação de jogos; organizar entidade e sistema sem framework pesado.
+- [Felid-Force-Studios/StaticEcs](https://github.com/Felid-Force-Studios/StaticEcs) — 216⭐ · C# — Framework ECS hierárquico em C# baseado em bitmap invertido.
+- [3mcd/javelin](https://github.com/3mcd/javelin) — 210⭐ · TypeScript — Toolkit de ECS e desenvolvimento de jogo multiplayer.
+- [ddmills/geotic](https://github.com/ddmills/geotic) — 199⭐ · JavaScript — Biblioteca ECS leve em JavaScript.
+- [nikomatsakis/skill-tree](https://github.com/nikomatsakis/skill-tree) — 171⭐ · Rust — Renderização de árvore de habilidades (skill tree) em Rust.
+- [Eniripsa96/SkillAPI](https://github.com/Eniripsa96/SkillAPI) — 114⭐ · Java — API de skills e classes com árvore visual p/ RPG.
+- [sedyh/mizu](https://github.com/sedyh/mizu) — 95⭐ · Go — Framework ECS p/ Ebitengine (engine 2D Go).
+- [oliverbestmann/byke](https://github.com/oliverbestmann/byke) — 32⭐ · Go — Engine ECS em Go sobre Ebitengine, inspirada no Bevy.

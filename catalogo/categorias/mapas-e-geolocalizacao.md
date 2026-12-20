@@ -1,0 +1,102 @@
+# Mapas e geolocalização (100)
+
+- [Leaflet/Leaflet](https://github.com/Leaflet/Leaflet) — 46099⭐ · JavaScript — Biblioteca JavaScript clássica de mapas interativos; base para jogo com mapa real, marcadores e rotas.
+- [keplergl/kepler.gl](https://github.com/keplergl/kepler.gl) — 12160⭐ · TypeScript — Análise geoespacial de grandes conjuntos de dados em mapa interativo.
+- [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) — 9373⭐ · TypeScript — Plataforma GIS leve no navegador/desktop/mobile para visualizar e analisar dados geoespaciais.
+- [rastapasta/mapscii](https://github.com/rastapasta/mapscii) — 9306⭐ · JavaScript — Renderiza mapa-múndi em ASCII/Braille no terminal; visual retrô p/ jogo de texto.
+- [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) — 8310⭐ · C++ — Motor de rotas sobre OpenStreetMap; caminho real entre pontos p/ jogo de mapa/entrega.
+- [graphhopper/graphhopper](https://github.com/graphhopper/graphhopper) — 6859⭐ · Java — Engine de rotas OpenStreetMap em Java ou servidor web p/ navegação no jogo.
+- [valhalla/valhalla](https://github.com/valhalla/valhalla) — 6583⭐ · C++ — Motor de rotas open-source sobre OpenStreetMap p/ caminho em mapa real.
+- [alexreisner/geocoder](https://github.com/alexreisner/geocoder) — 6449⭐ · Ruby — Geocoding completo em Ruby: endereço vira coordenada e vice-versa.
+- [pa7/heatmap.js](https://github.com/pa7/heatmap.js) — 6380⭐ · JavaScript — Heatmap em canvas HTML5; mapa de calor de mortes/movimento dos jogadores.
+- [PaulLeCam/react-leaflet](https://github.com/PaulLeCam/react-leaflet) — 5601⭐ · TypeScript — Componentes React para mapas Leaflet, para jogo React/Next com mapa interativo.
+- [geopy/geopy](https://github.com/geopy/geopy) — 4872⭐ · Python — Geocoding em Python: endereço vira coordenada e vice-versa.
+- [osm-search/Nominatim](https://github.com/osm-search/Nominatim) — 4599⭐ · Python — Busca e geocoding open-source sobre dados do OpenStreetMap: endereço vira coordenada e vice-versa.
+- [Leaflet/Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) — 4186⭐ · JavaScript — Agrupa marcadores no Leaflet p/ mapa com muitos pontos sem virar bagunça.
+- [maplibre/martin](https://github.com/maplibre/martin) — 4146⭐ · Rust — Servidor de tiles vetoriais rápido a partir de PostGIS, MBTiles e PMTiles.
+- [antvis/L7](https://github.com/antvis/L7) — 4099⭐ · TypeScript — Engine de visualização geoespacial de alta performance p/ camadas e dados no mapa.
+- [openstreetmap/iD](https://github.com/openstreetmap/iD) — 3952⭐ · JavaScript — Editor web do OpenStreetMap p/ criar e corrigir dados de mapa real.
+- [protomaps/PMTiles](https://github.com/protomaps/PMTiles) — 3332⭐ · TypeScript — Tiles de mapa num arquivo só, sem servidor de tiles.
+- [openaddresses/openaddresses](https://github.com/openaddresses/openaddresses) — 3320⭐ · Python — Base aberta global de endereços, prédios e lotes p/ jogo baseado em lugar real.
+- [komoot/photon](https://github.com/komoot/photon) — 3285⭐ · Java — Geocoder open-source sobre dados OpenStreetMap: endereço vira coordenada.
+- [tilemill-project/tilemill](https://github.com/tilemill-project/tilemill) — 3146⭐ · JavaScript — Estúdio de design de mapas para criar estilo visual de mapa próprio.
+- [headwaymaps/headway](https://github.com/headwaymaps/headway) — 3026⭐ · Rust — Stack de mapas auto-hospedável baseada em OpenStreetMap p/ não depender de API paga.
+- [rnmapbox/maps](https://github.com/rnmapbox/maps) — 2934⭐ · Kotlin — Mapas Mapbox customizáveis em React Native p/ jogo mobile com mapa real.
+- [geoman-io/leaflet-geoman](https://github.com/geoman-io/leaflet-geoman) — 2440⭐ · TypeScript — Plugin Leaflet para desenhar e editar geometrias no mapa (áreas, rotas, polígonos).
+- [leaflet-extras/leaflet-providers](https://github.com/leaflet-extras/leaflet-providers) — 2397⭐ · JavaScript — Configurações prontas de provedores de tiles gratuitos p/ Leaflet.
+- [proj4js/proj4js](https://github.com/proj4js/proj4js) — 2248⭐ · JavaScript — Converte coordenadas entre sistemas e datums, para alinhar GPS, mapa e mundo do jogo.
+- [GIScience/openrouteservice](https://github.com/GIScience/openrouteservice) — 2017⭐ · Java — API aberta de rotas e planejamento de trajeto p/ mecânica baseada em mapa real.
+- [Leaflet/Leaflet.heat](https://github.com/Leaflet/Leaflet.heat) — 1666⭐ · JavaScript — Mapa de calor simples e rápido sobre Leaflet, ex.: onde os jogadores estão.
+- [umap-project/umap](https://github.com/umap-project/umap) — 1651⭐ · JavaScript — Criar mapa com camadas OpenStreetMap e embutir no site do jogo.
+- [TerriaJS/terriajs](https://github.com/TerriaJS/terriajs) — 1422⭐ · TypeScript — Biblioteca para plataforma geoespacial web 2D/3D rica em dados.
+- [wellyshen/use-places-autocomplete](https://github.com/wellyshen/use-places-autocomplete) — 1292⭐ · TypeScript — Hook React de autocomplete de lugares do Google Maps Places.
+- [JamesLMilner/terra-draw](https://github.com/JamesLMilner/terra-draw) — 1155⭐ · TypeScript — Desenho em mapa compatível com Mapbox, MapLibre, Google Maps, OpenLayers e Leaflet.
+- [smeijer/leaflet-geosearch](https://github.com/smeijer/leaflet-geosearch) — 1132⭐ · JavaScript — Busca de endereço/geocoding p/ Leaflet com vários provedores de API.
+- [uber/h3-js](https://github.com/uber/h3-js) — 1106⭐ · JavaScript — Índice geoespacial hexagonal H3 em JS; grade de mapa/mundo por localização.
+- [uber/h3-py](https://github.com/uber/h3-py) — 1054⭐ · Python — Grade hexagonal geoespacial H3 em Python, útil p/ mapa e estratégia por hexágonos.
+- [NASAWorldWind/WebWorldWind](https://github.com/NASAWorldWind/WebWorldWind) — 1008⭐ · JavaScript — SDK NASA p/ globo 3D e aplicação geoespacial no navegador.
+- [noncomputable/AgentMaps](https://github.com/noncomputable/AgentMaps) — 968⭐ · JavaScript — Simulações sociais baseadas em agentes sobre mapas reais na web.
+- [windycom/API](https://github.com/windycom/API) — 913⭐ · JavaScript — API/plugin Leaflet do Windy para mapa de clima animado no site.
+- [SuperMap/iClient-JavaScript](https://github.com/SuperMap/iClient-JavaScript) — 907⭐ · JavaScript — Cliente GIS web sobre Leaflet/OpenLayers/MapboxGL, com gráficos e camadas geoespaciais.
+- [domoritz/leaflet-locatecontrol](https://github.com/domoritz/leaflet-locatecontrol) — 877⭐ · JavaScript — Controle Leaflet para geolocalizar o jogador no mapa.
+- [vue-leaflet/vue-leaflet](https://github.com/vue-leaflet/vue-leaflet) — 858⭐ · Vue — Componentes Vue 3 p/ mapas Leaflet interativos.
+- [stefanocudini/leaflet-search](https://github.com/stefanocudini/leaflet-search) — 815⭐ · JavaScript — Busca de lugares dentro do mapa Leaflet.
+- [protomaps/basemaps](https://github.com/protomaps/basemaps) — 792⭐ · Java — Mapa-base open-source a partir do OpenStreetMap.
+- [geocoder-php/GeocoderLaravel](https://github.com/geocoder-php/GeocoderLaravel) — 753⭐ · PHP — Geocoding para Laravel: endereço e coordenada em backend PHP.
+- [tyrasd/osmtogeojson](https://github.com/tyrasd/osmtogeojson) — 750⭐ · JavaScript — Converte dados OpenStreetMap para GeoJSON utilizável no jogo/site.
+- [kosmtik/kosmtik](https://github.com/kosmtik/kosmtik) — 749⭐ · JavaScript — Criar e estilizar mapas OpenStreetMap com Mapnik.
+- [qgis2web/qgis2web](https://github.com/qgis2web/qgis2web) — 730⭐ · JavaScript — Exporta projeto QGIS p/ mapa web Leaflet/OpenLayers sem servidor.
+- [koopjs/koop](https://github.com/koopjs/koop) — 717⭐ · JavaScript — Transforma, consulta e baixa dados geoespaciais na web como serviço de mapa.
+- [sakitam-fdd/wind-layer](https://github.com/sakitam-fdd/wind-layer) — 714⭐ · TypeScript — Camada de vento/clima animada p/ mapa Leaflet/MapLibre/Mapbox.
+- [geosolutions-it/MapStore2](https://github.com/geosolutions-it/MapStore2) — 689⭐ · JavaScript — Plataforma web p/ criar e compartilhar mapas e dashboards com suporte 3D.
+- [Leaflet/Leaflet.VectorGrid](https://github.com/Leaflet/Leaflet.VectorGrid) — 674⭐ · JavaScript — Exibe tiles vetoriais e GeoJSON fatiado no Leaflet.
+- [motis-project/motis](https://github.com/motis-project/motis) — 659⭐ · C++ — Roteamento multimodal, geocoding e tiles de mapa em um serviço só.
+- [delfrrr/delaunator-cpp](https://github.com/delfrrr/delaunator-cpp) — 607⭐ · C++ — Triangulação Delaunay rápida em C++ p/ malha, mapa e terreno.
+- [der-stefan/OpenTopoMap](https://github.com/der-stefan/OpenTopoMap) — 603⭐ · JavaScript — Mapa topográfico a partir de OpenStreetMap e dados de elevação SRTM.
+- [mapbox/mapbox-maps-ios](https://github.com/mapbox/mapbox-maps-ios) — 601⭐ · Swift — SDK Mapbox p/ iOS: mapa vetorial interativo e customizável.
+- [arthur-e/Wicket](https://github.com/arthur-e/Wicket) — 589⭐ · JavaScript — Converte entre WKT e geometrias de frameworks de mapa.
+- [vivet/GoogleApi](https://github.com/vivet/GoogleApi) — 587⭐ · C# — Cliente C# das APIs Google Maps, Places e Roads.
+- [Wildhoney/Leaflet.FreeDraw](https://github.com/Wildhoney/Leaflet.FreeDraw) — 575⭐ · JavaScript — Desenhar formas à mão livre sobre camada de mapa Leaflet.
+- [codingsince1985/geo-golang](https://github.com/codingsince1985/geo-golang) — 553⭐ · Go — Biblioteca Go para APIs de geocoding e geocoding reverso.
+- [erdem/django-map-widgets](https://github.com/erdem/django-map-widgets) — 465⭐ · JavaScript — Widgets de mapa configuráveis para GeoDjango; selecionar ponto/área em painel e backend.
+- [GIScience/openrouteservice-py](https://github.com/GIScience/openrouteservice-py) — 459⭐ · Python — Cliente Python da API openrouteservice: rotas, isócronas e geocoding.
+- [googlemaps/js-api-loader](https://github.com/googlemaps/js-api-loader) — 452⭐ · TypeScript — Carregador oficial da API Google Maps JS.
+- [marselnenaj/tachyon](https://github.com/marselnenaj/tachyon) — 441⭐ · Rust — Geocoder mundial em binário Rust único, compatível com API Photon.
+- [mapbox/mapbox-java](https://github.com/mapbox/mapbox-java) — 437⭐ · Java — SDK Java das APIs Mapbox (geocoding, rotas, tiles).
+- [bugra9/gdal3.js](https://github.com/bugra9/gdal3.js) — 434⭐ · JavaScript — Converte dados geoespaciais raster/vetor e sistemas de coordenadas direto no navegador.
+- [urbica/react-map-gl](https://github.com/urbica/react-map-gl) — 424⭐ · JavaScript — Componentes React para Mapbox GL JS; mapa vetorial 3D em jogo React.
+- [sxguojf/three-tile](https://github.com/sxguojf/three-tile) — 402⭐ · JavaScript — Mapa de tiles 3D leve com Three.js; terreno/mapa real dentro da cena 3D.
+- [gisgraphy/gisgraphy](https://github.com/gisgraphy/gisgraphy) — 390⭐ · Java — Webservices de geocoding/geolocalização sobre OpenStreetMap e GeoNames.
+- [mapbox/mapbox-gl-geocoder](https://github.com/mapbox/mapbox-gl-geocoder) — 389⭐ · JavaScript — Controle de busca de endereço para Mapbox GL usando a API de geocoding.
+- [mapbox/mapbox-maps-flutter](https://github.com/mapbox/mapbox-maps-flutter) — 383⭐ · Dart — SDK Mapbox p/ Flutter: mapa interativo em app multiplataforma.
+- [cvalenzuela/Mappa](https://github.com/cvalenzuela/Mappa) — 368⭐ · JavaScript — Wrapper de canvas sobre mapas p/ desenhar jogo/arte sobre mapa real.
+- [beyonk/svelte-mapbox](https://github.com/beyonk/svelte-mapbox) — 367⭐ · Svelte — Componentes Mapbox e autocomplete para Svelte ou JS puro.
+- [routingpy/routingpy](https://github.com/routingpy/routingpy) — 351⭐ · Python — Cliente Python unificado p/ APIs de rota, isócrona e matriz de distância.
+- [RodrigoHamuy/react-three-map](https://github.com/RodrigoHamuy/react-three-map) — 324⭐ · TypeScript — React Three Fiber dentro de Mapbox/MapLibre; objeto 3D sobre mapa real.
+- [Fil/d3-geo-voronoi](https://github.com/Fil/d3-geo-voronoi) — 278⭐ · JavaScript — Voronoi/Delaunay sobre a esfera p/ territórios e regiões em mapa/globo.
+- [symerio/pgeocode](https://github.com/symerio/pgeocode) — 273⭐ · Python — Geocoding por código postal e cálculo de distância em Python.
+- [pelias/api](https://github.com/pelias/api) — 261⭐ · JavaScript — API HTTP do geocoder Pelias p/ busca de endereço e lugar.
+- [Esri/esri-leaflet-geocoder](https://github.com/Esri/esri-leaflet-geocoder) — 254⭐ · JavaScript — Geocoding do ArcGIS World Geocoding Service dentro do Leaflet.
+- [uber/geojson2h3](https://github.com/uber/geojson2h3) — 254⭐ · JavaScript — Converte entre índices hexagonais H3 e GeoJSON p/ grade de mapa estilo estratégia.
+- [osm-americana/openstreetmap-americana](https://github.com/osm-americana/openstreetmap-americana) — 253⭐ · JavaScript — Estilo de mapa OpenStreetMap pronto p/ usar como visual de jogo de mapa.
+- [GIScience/openrouteservice-js](https://github.com/GIScience/openrouteservice-js) — 250⭐ · JavaScript — Cliente JS do OpenRouteService: rota, isócrona e matriz de distância para mapa de jogo.
+- [NASA-AMMOS/MMGIS](https://github.com/NASA-AMMOS/MMGIS) — 245⭐ · JavaScript — Sistema de mapeamento web da NASA para visualização planetária e espacial.
+- [gkjohnson/three-geojson](https://github.com/gkjohnson/three-geojson) — 241⭐ · JavaScript — Loaders GeoJSON/WKT para Three.js; desenhar território e fronteira em 3D.
+- [GIScience/openrouteservice-app](https://github.com/GIScience/openrouteservice-app) — 235⭐ · JavaScript — Planejador de rotas open-source completo p/ estudar rota em mapa real.
+- [itinero/routing](https://github.com/itinero/routing) — 233⭐ · C# — Núcleo de roteamento (rotas em rede viária) em C#.
+- [jenetics/jpx](https://github.com/jenetics/jpx) — 223⭐ · Java — Biblioteca Java p/ ler/escrever GPX (trilhas e rotas GPS).
+- [heremaps/maps-api-for-javascript-examples](https://github.com/heremaps/maps-api-for-javascript-examples) — 222⭐ · JavaScript — Exemplos oficiais da API de mapas HERE p/ JavaScript.
+- [tomayac/local-reverse-geocoder](https://github.com/tomayac/local-reverse-geocoder) — 218⭐ · JavaScript — Geocoding reverso local em Node, sem depender de API externa.
+- [CartoDB/analytics-toolbox-core](https://github.com/CartoDB/analytics-toolbox-core) — 213⭐ · JavaScript — Funções espaciais SQL para Postgres/BigQuery/Snowflake: análise geográfica no banco.
+- [maximn/google-maps](https://github.com/maximn/google-maps) — 199⭐ · C# — Wrapper .NET das APIs do Google Maps p/ geocoding e rotas.
+- [radarlabs/react-native-radar](https://github.com/radarlabs/react-native-radar) — 196⭐ · TypeScript — Geofencing e rastreio de localização em React Native; mecânica baseada em lugar real.
+- [aloisdeniel/flutter_geocoder](https://github.com/aloisdeniel/flutter_geocoder) — 191⭐ · Dart — Plugin Flutter de geocoding direto e reverso p/ app Android/iOS.
+- [jperelli/osm-static-maps](https://github.com/jperelli/osm-static-maps) — 180⭐ · JavaScript — Gera imagem de mapa estático OpenStreetMap via lib, CLI ou servidor.
+- [hotosm/osm-export-tool](https://github.com/hotosm/osm-export-tool) — 157⭐ · JavaScript — Serviço p/ baixar dados do OpenStreetMap em vários formatos.
+- [Kohei-Wada/ttymap](https://github.com/Kohei-Wada/ttymap) — 155⭐ · Rust — Mapa-múndi no terminal com pan, 3D e script Lua; visual p/ jogo de texto.
+- [huangserva/manhattan-free-roam](https://github.com/huangserva/manhattan-free-roam) — 141⭐ · JavaScript — Manhattan explorável no navegador com Three.js e OpenStreetMap; pipeline de cidade real.
+- [nikkiluzader/mapng](https://github.com/nikkiluzader/mapng) — 128⭐ · JavaScript — Transforma lugar real em nível jogável a partir de OpenStreetMap e elevação aberta.
+- [chrispahm/geos-wasm](https://github.com/chrispahm/geos-wasm) — 122⭐ · JavaScript — GEOS em WASM/JS: operações geométricas (interseção, buffer, distância) no navegador.
+- [wq/wq.app](https://github.com/wq/wq.app) — 120⭐ · JavaScript — Framework offline-first para coleta geoespacial e app de campo com MapLibre.
+- [openstreetmap/chef](https://github.com/openstreetmap/chef) — 112⭐ · Ruby — Infra do OpenStreetMap (referência).
+- [makina-maps/makina-maps](https://github.com/makina-maps/makina-maps) — 100⭐ · JavaScript — Stack p/ gerar e servir seus próprios tiles vetoriais/raster do OpenStreetMap.

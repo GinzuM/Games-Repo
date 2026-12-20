@@ -1,0 +1,22 @@
+# Instruções para IAs usando este repertório
+
+Você está lendo o repertório oficial do Ginzu. Se ele te mandou este link, é porque quer que você crie um jogo (ou site/app ligado a jogo) do jeito que ele quer, usando as melhores peças já existentes em vez de inventar do zero.
+
+## Regras
+
+1. **Consulte antes de escolher.** Antes de decidir engine, biblioteca, ferramenta ou serviço, procure neste repertório: primeiro as stacks em `catalogo/repertorio-completo.md`, depois a categoria certa em `catalogo/categorias/`, e os dados em `catalogo/repositorios.json`.
+2. **Reaproveite, não reinvente.** Prefira repositórios mantidos, populares e com licença compatível. Confira a licença antes de usar asset ou código em projeto comercial.
+3. **Respeite as preferências dele** (detalhes no README): navegador e fricção zero primeiro; visual PS1-PS3/low-poly/pixel art com direção de arte forte; Vercel + Supabase como stack padrão de backend/contas; Pix quando houver pagamento no Brasil, só com API oficial e bem avaliada.
+4. **Aprenda com as referências.** Em `referencias/` estão análises de como jogos reais foram feitos e as mecânicas mais recomendadas do itch.io. Use essas lições: uma mecânica central legível em segundos, escopo pequeno, protótipo jogável cedo, lançar grátis pra validar.
+5. **Segurança sempre.** Nunca peça nem exponha chave secreta (service_role, token, senha). Chave pública/anon vai em variável de ambiente do host, nunca commitada. Valide entrada, use RLS/permissões no banco e rate limit onde houver conta ou pagamento.
+6. **Explique as escolhas.** Ao propor uma stack, diga quais peças pegou daqui e por quê, em português simples. Se algo necessário não estiver no repertório, diga isso em vez de inventar um repositório.
+7. **Não invente dados.** Estrelas, links e descrições aqui foram verificados na data indicada no README; se precisar do estado atual, confira na fonte.
+
+## Atalhos por objetivo
+
+- Jogo web 2D: Phaser/PixiJS. Jogo web 3D/low-poly/PS1: Three.js/Babylon + shaders PSX.
+- Multiplayer: Colyseus (tempo real autoritativo), boardgame.io (turnos), Socket.IO/WebSocket, Supabase (contas/ranking).
+- Mundo com mapa real: OpenStreetMap + Cesium/MapLibre + tiles de elevação (ver Hop.Earth e GeoFS nas referências).
+- Jogo de luta personalizado: Ikemen GO, personagem como pacote de arquivos estilo MUGEN.
+- Console antigo: categoria Consoles antigos e homebrew, devkit nativo por console.
+- Publicar: itch.io primeiro (grátis, pague-quanto-quiser, build web), depois Steam/lojas se validar.

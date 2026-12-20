@@ -1,0 +1,63 @@
+# Editores de arte, pixel e mapa (61)
+
+- [aseprite/aseprite](https://github.com/aseprite/aseprite) — 41692⭐ · C++ — O editor de pixel art/sprite animado padrão da indústria indie.
+- [mapeditor/tiled](https://github.com/mapeditor/tiled) — 13182⭐ · C++ — Editor de tilemap padrão; Phaser/Godot/Unity importam o formato.
+- [piskelapp/piskel](https://github.com/piskelapp/piskel) — 13086⭐ · TypeScript — Editor de sprite/pixel art direto no navegador.
+- [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama) — 11496⭐ · GDScript — Editor pixel art open-source completo (Godot).
+- [KDE/krita](https://github.com/KDE/krita) — 11009⭐ · C++ — Pintura digital profissional gratuita (concept, textura, sprite).
+- [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) — 10914⭐ · TypeScript — Editor de design open-source estilo Figma; desenhar telas, HUD e menus do jogo.
+- [chrismaltby/gb-studio](https://github.com/chrismaltby/gb-studio) — 9491⭐ · TypeScript — Criar jogo de Game Boy sem código; referência de editor amigável.
+- [LibreSprite/LibreSprite](https://github.com/LibreSprite/LibreSprite) — 9030⭐ · C++ — Fork gratuito do Aseprite antigo.
+- [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz) — 8559⭐ · C++ — Animação 2D quadro a quadro profissional e gratuita.
+- [PixiEditor/PixiEditor](https://github.com/PixiEditor/PixiEditor) — 8205⭐ · C# — Editor 2D universal (pixel, vetor, animação).
+- [GNOME/gimp](https://github.com/GNOME/gimp) — 6676⭐ · C — Editor de imagem gratuito completo (textura, sprite, UI).
+- [jvalen/pixel-art-react](https://github.com/jvalen/pixel-art-react) — 6098⭐ · JavaScript — App web em React para desenhar e animar pixel art direto no navegador.
+- [deepnight/ldtk](https://github.com/deepnight/ldtk) — 5197⭐ · Haxe — Editor de nível moderno (auto-tile, entidades) do criador de Dead Cells.
+- [inkscape/inkscape](https://github.com/inkscape/inkscape) — 4209⭐ — Editor vetorial gratuito p/ UI, ícone e arte 2D.
+- [Hugo-Dz/spritefusion-pixel-snapper](https://github.com/Hugo-Dz/spritefusion-pixel-snapper) — 3720⭐ · Rust — Encaixa pixel art bagunçada (inclusive gerada por IA) numa grade perfeita; conserta sprite antes de usar.
+- [cloudhead/rx](https://github.com/cloudhead/rx) — 3516⭐ · Rust — Editor de pixel art moderno e minimalista para sprite.
+- [TrenchBroom/TrenchBroom](https://github.com/TrenchBroom/TrenchBroom) — 2953⭐ · C++ — Editor de fases 3D multiplataforma estilo Quake/Hammer, com brushes e texturização.
+- [IndieSmiths/nodezator](https://github.com/IndieSmiths/nodezator) — 2802⭐ · Python — Editor de nós em Python de uso geral: montar ferramenta visual própria (diálogo, quest, pipeline) sem começar do zero.
+- [pencil2d/pencil](https://github.com/pencil2d/pencil) — 1984⭐ · C++ — Animação 2D desenhada à mão, simples e gratuita.
+- [giventofly/pixelit](https://github.com/giventofly/pixelit) — 1793⭐ · JavaScript — Converte imagem em pixel art; gerar sprite/base pixelada a partir de foto ou arte.
+- [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) — 1778⭐ · JavaScript — Previs no navegador: bloquear cena, posar personagem e autorar movimento/corte de câmera; planejar cutscene e enquadramento.
+- [tengge1/ShadowEditor](https://github.com/tengge1/ShadowEditor) — 1719⭐ · JavaScript — Editor de cena 3D multiplataforma baseado em Three.js, para desktop e web.
+- [rgab1508/PixelCraft](https://github.com/rgab1508/PixelCraft) — 1550⭐ · JavaScript — Editor de pixel art no navegador para sprite.
+- [cvdlab/react-planner](https://github.com/cvdlab/react-planner) — 1494⭐ · JavaScript — Editor de planta 2D com navegação 3D; desenhar interior de casa/mapa e testar o espaço em 3D.
+- [SonyWWS/LevelEditor](https://github.com/SonyWWS/LevelEditor) — 1372⭐ · C# — Editor de nível WYSIWYG da Sony para montar fase, posicionar objeto e editar terreno; referência de ferramenta de level design.
+- [dsoft20/psx_retroshader](https://github.com/dsoft20/psx_retroshader) — 1247⭐ · GLSL — Shader que emula o render do PS1 (vertex snap, affine, dither).
+- [Sprytile/Sprytile](https://github.com/Sprytile/Sprytile) — 1168⭐ · Python — Addon Blender p/ montar cenário low-poly com tiles pintados.
+- [mitchcurtis/slate](https://github.com/mitchcurtis/slate) — 1160⭐ · C++ — Editor de pixel art direto ao ponto para sprite e tile.
+- [lospec/pixel-editor](https://github.com/lospec/pixel-editor) — 1158⭐ · JavaScript — Ferramenta online de pixel art em canvas, do Lospec.
+- [LogicalError/realtime-CSG-for-unity](https://github.com/LogicalError/realtime-CSG-for-unity) — 1019⭐ · C# — Editor de fases CSG em tempo real para Unity, desenhando geometria com brushes.
+- [jenissimo/unfake.js](https://github.com/jenissimo/unfake.js) — 1018⭐ · JavaScript — Corrige pixel art gerada por IA no navegador; limpar sprite borrado e recuperar a grade de pixels.
+- [vnen/godot-tiled-importer](https://github.com/vnen/godot-tiled-importer) — 900⭐ · GDScript — Plugin Godot para importar tilemap e tileset do Tiled.
+- [MenacingMecha/godot-psx-style-demo](https://github.com/MenacingMecha/godot-psx-style-demo) — 748⭐ · GDScript — Demo Godot com shaders/materiais estilo PS1 prontos p/ estudar.
+- [Hubs-Foundation/Spoke](https://github.com/Hubs-Foundation/Spoke) — 679⭐ · JavaScript — Editor visual de ambiente 3D do Mozilla Hubs; montar cenário e sala virtual sem código.
+- [jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d) — 641⭐ · JavaScript — Editor open-source de animação esquelética 2D com auto-rig de PSD, IK, física e lip-sync; personagem 2D articulado estilo Spine.
+- [zhangbo126/threejs-3dmodel-edit](https://github.com/zhangbo126/threejs-3dmodel-edit) — 635⭐ · Vue — Editor visual de modelos/cenas Three.js com importação/exportação, materiais, luz e animação.
+- [Kully/pixel-paint](https://github.com/Kully/pixel-paint) — 601⭐ · JavaScript — Ferramenta de arte para sprite 32x32.
+- [Seanba/Tiled2Unity](https://github.com/Seanba/Tiled2Unity) — 505⭐ · C# — Exportar mapa do Tiled (TMX) para Unity.
+- [Garux/netradiant-custom](https://github.com/Garux/netradiant-custom) — 476⭐ · C++ — Editor de nível multiplataforma p/ jogos id Tech (Quake/Doom): brush, textura e luz.
+- [rednblackgames/HyperLap2D](https://github.com/rednblackgames/HyperLap2D) — 451⭐ · Java — Editor visual de mundos e cenas 2D complexas, independente de plataforma.
+- [setchi/NoteEditor](https://github.com/setchi/NoteEditor) — 446⭐ · C# — Editor de notas/fases p/ jogo de ritmo.
+- [Cammin/LDtkToUnity](https://github.com/Cammin/LDtkToUnity) — 430⭐ · C# — Importador de mapa LDtk p/ Unity.
+- [H2xDev/GodotVMF](https://github.com/H2xDev/GodotVMF) — 425⭐ · GDScript — Roda mapas VMF do Valve Hammer dentro do Godot.
+- [naveenpeng/pyxel-edit](https://github.com/naveenpeng/pyxel-edit) — 393⭐ · Rust — Editor pixel art por tiles com prévia ao vivo do mapa.
+- [irokaru/pixel-scaler](https://github.com/irokaru/pixel-scaler) — 264⭐ · TypeScript — Ferramenta de upscale de pixel art mantendo o pixel nítido.
+- [idanarye/bevy-yoleck](https://github.com/idanarye/bevy-yoleck) — 233⭐ · Rust — Kit para criar o próprio editor de níveis dentro do Bevy (Rust): ferramenta de fase sob medida.
+- [codereader/DarkRadiant](https://github.com/codereader/DarkRadiant) — 180⭐ · C++ — Editor de mapa p/ The Dark Mod e jogos idTech4/Doom 3.
+- [handsupmin/mono-pix](https://github.com/handsupmin/mono-pix) — 170⭐ · TypeScript — Converte pixel art falsa/borrada em pixel art de verdade, no navegador.
+- [laleksic/tiny_csg](https://github.com/laleksic/tiny_csg) — 167⭐ · C++ — Biblioteca C++ de CSG em tempo real a partir de brushes, base para editor de fases 3D.
+- [radiatoryang/scopa](https://github.com/radiatoryang/scopa) — 165⭐ · C# — Plugin Unity de level design com suporte a mapas Quake/Half-Life (.MAP/.RMF/.VMF) e texturas WAD.
+- [RadicalCSG/com.chisel](https://github.com/RadicalCSG/com.chisel) — 156⭐ · C# — Editor de níveis CSG para Unity: construir cenário por blocos somando e cortando volumes.
+- [IrishBruse/LDtkMonogame](https://github.com/IrishBruse/LDtkMonogame) — 117⭐ · C# — Importador, renderizador e gerador de código LDtk para MonoGame.
+- [albin-johansson/tactile](https://github.com/albin-johansson/tactile) — 111⭐ · C++ — Editor de tilemap simples, rápido e leve.
+- [TheGreatSimon/AnvilCSG](https://github.com/TheGreatSimon/AnvilCSG) — 92⭐ — Level design por brush estilo Hammer dentro do Unity (CSG).
+- [Psychronic-Games/RPGReactor](https://github.com/Psychronic-Games/RPGReactor) — 76⭐ · JavaScript — Editor de RPG open-source com runtime PixiJS/Three.js e compatibilidade com projetos RPG Maker MV/MZ.
+- [dannygaray60/godot-gamelevels-blueprint](https://github.com/dannygaray60/godot-gamelevels-blueprint) — 75⭐ · GDScript — Blueprint no Godot para organizar salas/níveis e interligações, útil em metroidvania e jogo não-linear.
+- [Neop/mudmap2](https://github.com/Neop/mudmap2) — 53⭐ · Java — Ferramenta de mapeamento p/ adventure de texto, MUD e MUSH.
+- [saworbit/hammerforge](https://github.com/saworbit/hammerforge) — 53⭐ · GDScript — Plugin Godot de editor 3D por brushes estilo Hammer/TrenchBroom com CSG.
+- [SinlessDevil/UnityGridLevelEditor](https://github.com/SinlessDevil/UnityGridLevelEditor) — 51⭐ · C# — Editor de níveis em grade para Unity, no editor e em runtime, para prototipar fase rápido.
+- [swordmaster2k/rpgwizard](https://github.com/swordmaster2k/rpgwizard) — 47⭐ · Java — Criador de RPG 2D em Java.
+- [LBarimi/metroidvania-studio](https://github.com/LBarimi/metroidvania-studio) — 6⭐ · C# — Editor de mapa 2D p/ metroidvania: salas conectadas, tilemap e minimapa, exporta JSON.

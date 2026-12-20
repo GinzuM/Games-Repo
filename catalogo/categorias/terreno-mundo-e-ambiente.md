@@ -1,0 +1,39 @@
+# Terreno, mundo e ambiente (37)
+
+- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — 69810⭐ · JavaScript — Globo 3D fotorrealista no navegador; referência para jogo de mapa/mundo aberto em escala planetária.
+- [openlayers/openlayers](https://github.com/openlayers/openlayers) — 12715⭐ · JavaScript — Mapas web completos (tiles, vetor, projeções).
+- [mapbox/mapbox-gl-js](https://github.com/mapbox/mapbox-gl-js) — 12526⭐ · TypeScript — Mapas interativos WebGL com tiles vetoriais no navegador; base para jogo que usa mapa do mundo real.
+- [Turfjs/turf](https://github.com/Turfjs/turf) — 10583⭐ · TypeScript — Análise geoespacial JS (distância, polígono, grade) p/ jogo de mapa.
+- [visgl/react-map-gl](https://github.com/visgl/react-map-gl) — 8516⭐ · TypeScript — Wrapper React para Mapbox GL; base para jogo que usa mapa real como cenário.
+- [s-macke/VoxelSpace](https://github.com/s-macke/VoxelSpace) — 6865⭐ · C — Algoritmo clássico de render de terreno voxel estilo Comanche em poucas linhas; base p/ voo sobre paisagem simples.
+- [shuding/cobe](https://github.com/shuding/cobe) — 6147⭐ · TypeScript — Globo WebGL de só 5KB; tela de seleção de região/mapa-múndi leve para jogo web.
+- [vasturiano/globe.gl](https://github.com/vasturiano/globe.gl) — 3272⭐ · HTML — Globo 3D interativo pronto (pontos, arcos, calor).
+- [BlueMap-Minecraft/BlueMap](https://github.com/BlueMap-Minecraft/BlueMap) — 2891⭐ · Java — Gera modelos 3D de mundos Minecraft e exibe em visualizador web; referência de mapa/mundo voxel.
+- [cartesiancs/map3d](https://github.com/cartesiancs/map3d) — 2737⭐ · TypeScript — Gera mapa 3D de cidade com prédios e ruas em react-three-fiber; cenário urbano a partir de dados reais.
+- [CesiumGS/3d-tiles](https://github.com/CesiumGS/3d-tiles) — 2667⭐ · Batchfile — Especificação 3D Tiles para streaming de cenários geoespaciais enormes; mundo/cidade gigante carregando por partes.
+- [tangrams/tangram](https://github.com/tangrams/tangram) — 2343⭐ · JavaScript — Engine WebGL de renderização de mapas para cartografia criativa; mundo baseado em mapa real.
+- [VoxelPlugin/VoxelPluginFreeLegacy](https://github.com/VoxelPlugin/VoxelPluginFreeLegacy) — 1777⭐ · C++ — Plugin voxel legado para Unreal: terreno voxel editável dentro da Unreal Engine.
+- [scallyw4g/bonsai](https://github.com/scallyw4g/bonsai) — 1544⭐ · C — Engine voxel procedural em C: geração e render de mundo voxel para estudar por dentro.
+- [w3reality/three-geo](https://github.com/w3reality/three-geo) — 1432⭐ · JavaScript — Visualização geográfica 3D com Three.js; terreno e mapa do mundo real.
+- [SebLague/Procedural-Landmass-Generation](https://github.com/SebLague/Procedural-Landmass-Generation) — 1256⭐ · C# — Geração procedural de terreno/mapa em Unity, série completa.
+- [IceCreamYou/THREE.Terrain](https://github.com/IceCreamYou/THREE.Terrain) — 940⭐ · JavaScript — Terreno procedural p/ Three.js (heightmap, textura por altura).
+- [tordanik/OSM2World](https://github.com/tordanik/OSM2World) — 907⭐ · Java — Converte dados do OpenStreetMap em modelo 3D do mundo; gerar cidade/cenário a partir de mapa real.
+- [radiatoryang/hedera](https://github.com/radiatoryang/hedera) — 815⭐ · C# — Pinta hera 3D no editor da Unity com crescimento procedural; vegetação trepadeira em parede e ruína.
+- [hyqzz/Solar-Wanderer](https://github.com/hyqzz/Solar-Wanderer) — 800⭐ · JavaScript — Explorador do sistema solar em tempo real no navegador com Three.js; referência de mundo/escala espacial.
+- [ZyFou/ProceduralTerrains](https://github.com/ZyFou/ProceduralTerrains) — 779⭐ · JavaScript — Terreno infinito/planeta com nuvem volumétrica em Three.js.
+- [fenomas/noa](https://github.com/fenomas/noa) — 695⭐ · JavaScript — Engine voxel experimental em JavaScript: mundo voxel no navegador para estudar chunk, meshing e colisão.
+- [Eldemarkki/Marching-Cubes-Terrain](https://github.com/Eldemarkki/Marching-Cubes-Terrain) — 601⭐ · C# — Terreno marching cubes em Unity com Job System e Burst; caverna/mundo voxel escavável.
+- [bw2012/UE4VoxelTerrain](https://github.com/bw2012/UE4VoxelTerrain) — 592⭐ · C++ — Exemplo de terreno voxel suave (marching cubes) na Unreal 4: caverna e montanha editável.
+- [matsuoka-601/WebGPU-Ocean](https://github.com/matsuoka-601/WebGPU-Ocean) — 581⭐ · TypeScript — Simulação de fluido/oceano 3D em tempo real em WebGPU; água para cenário.
+- [alexanderperrin/threejs-ballooning](https://github.com/alexanderperrin/threejs-ballooning) — 560⭐ · JavaScript — Pesquisa com Three.js: terreno procedural, merge de geometria e sombra.
+- [Scrawk/Marching-Cubes](https://github.com/Scrawk/Marching-Cubes) — 522⭐ · C# — Marching cubes no Unity: gerar terreno/malha a partir de campo de densidade (voxel suave).
+- [karimnaaji/vectiler](https://github.com/karimnaaji/vectiler) — 505⭐ · C++ — Gera tiles vetoriais, terreno e modelo 3D de cidade a partir de mapa.
+- [Geodan/pg2b3dm](https://github.com/Geodan/pg2b3dm) — 501⭐ · C# — Cria 3D Tiles a partir de geometria PostGIS; cidade real virando cenário 3D em streaming.
+- [theSoenke/ProceduralTerrain](https://github.com/theSoenke/ProceduralTerrain) — 394⭐ · C# — Geração procedural de terreno voxel em Unity.
+- [Erkaman/wireframe-world](https://github.com/Erkaman/wireframe-world) — 364⭐ · JavaScript — Mundo wireframe infinito em WebGL; referência de terreno procedural sem fim e estética retrô.
+- [Game4all/vx_bevy](https://github.com/Game4all/vx_bevy) — 331⭐ · Rust — Protótipo de engine voxel em Bevy para experimentar terreno e geração voxel.
+- [Token-Gremlin/natural-disasters](https://github.com/Token-Gremlin/natural-disasters) — 317⭐ · JavaScript — Simulação procedural de oceano e clima extremo no navegador (ondas FFT, nuvem volumétrica, furacão) em Three.js/GLSL.
+- [dengxiaoning/cesium_dev_kit](https://github.com/dengxiaoning/cesium_dev_kit) — 273⭐ · TypeScript — Kit Cesium para GIS 3D: terreno, materiais, clima e integração com Three.js; mundo em mapa real.
+- [cyanfish-x/tellux](https://github.com/cyanfish-x/tellux) — 224⭐ · TypeScript — Engine 3D de Terra em Three.js: terreno, 3D Tiles, atmosfera e nuvens para mundo aberto.
+- [raguilar011095/planet_heightmap_generation](https://github.com/raguilar011095/planet_heightmap_generation) — 173⭐ · JavaScript — Estúdio web de geração de planeta: tectônica, clima e heightmap.
+- [maxliebscher/WeedsJS](https://github.com/maxliebscher/WeedsJS) — 161⭐ · JavaScript — Grama, plantação e flores procedurais para Three.js/WebGPU; vegetação de cenário.

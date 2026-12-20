@@ -1,0 +1,72 @@
+# Repertório de Jogos e Desenvolvimento do Ginzu
+
+**Tudo pra fazer jogo. do texto ao mundo aberto — e o site. o app e o backend que vêm junto.**
+
+São **2.827 repositórios verificados em 29 categorias**. mais jogos e sites de referência analisados um por um. A ideia é simples: antes de inventar qualquer coisa do zero. procure aqui. Quase certamente a peça já existe. testada e com comunidade.
+
+## Como usar (humanos e IAs)
+
+1. **Comece pelas stacks** em [`catalogo/repertorio-completo.md`](catalogo/repertorio-completo.md): são 22 receitas prontas por objetivo (jogo web 2D/3D. PS1/low-poly. pixel art. RPG em Python. console antigo/homebrew. backend seguro. mapas. Pix. frontend. UX/UI. interface gráfica. DevOps. plataforma pronta. jogo de luta estilo MUGEN e mais).
+2. **Precisa de uma peça específica?** Abra a categoria dela na tabela abaixo. ou busque em [`catalogo/repositorios.json`](catalogo/repositorios.json) (dados estruturados: nome. link. estrelas. linguagem. categoria e pra que serve. em português).
+3. **Quer inspiração de mecânica?** [`referencias/jogos-de-referencia.md`](referencias/jogos-de-referencia.md) analisa como foram feitos Project P.I.T.T.. Messenger. Hop.Earth. Witch Hat Atelier em Rust. os clássicos MUGEN e jogos de navegador como Krunker. GeoFS e Eaglercraft. [`referencias/itch-io.md`](referencias/itch-io.md) traz os jogos mais votados. as ferramentas por tipo e as mecânicas mais recomendadas do itch.io.
+
+Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
+
+## Preferências do Ginzu (resumo)
+
+- **Plataforma preferida:** navegador. entrar e jogar sem instalar e sem conta. Mas o repertório cobre PC. Android. Linux e consoles antigos (GBA. Atari. Mega Drive. PS1. Xbox 360 e outros. nativo em emulador).
+- **Visual:** gráfico simples com direção de arte forte — PS1 a PS3. low-poly. pixel art. Silhueta. paleta limitada e luz bem posta valem mais que polígono.
+- **Stack que ele já sabe:** Vercel + Supabase. Alternativas estão catalogadas. mas essa é a casa dele.
+- **Escopo:** todos os gêneros e mecânicas. do jogo de texto ao mundo aberto. beat 'em up. RPG. luta personalizada estilo MUGEN; e tudo em volta: frontend. UX/UI. interfaces gráficas. backend. contas. banco. segurança. testes. DevOps. plataformas prontas. mapas. pagamento via Pix e publicação (itch.io. Steam e lojas).
+
+## Categorias
+
+| Categoria | Repositórios |
+|---|---:|
+| [Backend. hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md) | 398 |
+| [Gêneros. templates e exemplos](catalogo/categorias/generos-templates-e-exemplos.md) | 307 |
+| [Frontend e frameworks web](catalogo/categorias/frontend-e-frameworks-web.md) | 296 |
+| [Qualidade. testes e DevOps](catalogo/categorias/qualidade-testes-e-devops.md) | 191 |
+| [UX/UI e design systems](catalogo/categorias/ux-ui-e-design-systems.md) | 185 |
+| [Interfaces gráficas](catalogo/categorias/interfaces-graficas.md) | 166 |
+| [Listas. aprendizado e build](catalogo/categorias/listas-aprendizado-e-build.md) | 128 |
+| [Consoles antigos e homebrew](catalogo/categorias/consoles-antigos-e-homebrew.md) | 113 |
+| [Plataformas e apps prontos](catalogo/categorias/plataformas-e-apps-prontos.md) | 110 |
+| [Mapas e geolocalização](catalogo/categorias/mapas-e-geolocalizacao.md) | 100 |
+| [Assets. modelos e otimização](catalogo/categorias/assets-modelos-e-otimizacao.md) | 91 |
+| [Engines multiplataforma (exporta web)](catalogo/categorias/engines-multiplataforma-exporta-web.md) | 89 |
+| [Áudio. música e SFX](catalogo/categorias/audio-musica-e-sfx.md) | 71 |
+| [Render 3D e ecossistema](catalogo/categorias/render-3d-e-ecossistema.md) | 70 |
+| [Procedural. IA e pathfinding](catalogo/categorias/procedural-ia-e-pathfinding.md) | 68 |
+| [Editores de arte. pixel e mapa](catalogo/categorias/editores-de-arte-pixel-e-mapa.md) | 61 |
+| [ECS. input e UI](catalogo/categorias/ecs-input-e-ui.md) | 46 |
+| [Engines web 2D/3D](catalogo/categorias/engines-web-2d-3d.md) | 43 |
+| [Shaders e pós-processamento](catalogo/categorias/shaders-e-pos-processamento.md) | 43 |
+| [Multiplayer. rede e backend](catalogo/categorias/multiplayer-rede-e-backend.md) | 41 |
+| [Terreno. mundo e ambiente](catalogo/categorias/terreno-mundo-e-ambiente.md) | 37 |
+| [Narrativa e diálogo](catalogo/categorias/narrativa-e-dialogo.md) | 33 |
+| [Python e RPG](catalogo/categorias/python-e-rpg.md) | 25 |
+| [Personagens e animação 3D](catalogo/categorias/personagens-e-animacao-3d.md) | 24 |
+| [2D. canvas e vetor](catalogo/categorias/2d-canvas-e-vetor.md) | 21 |
+| [Animação. tween e partículas](catalogo/categorias/animacao-tween-e-particulas.md) | 20 |
+| [Física e colisão](catalogo/categorias/fisica-e-colisao.md) | 18 |
+| [Publicação. venda e distribuição](catalogo/categorias/publicacao-venda-e-distribuicao.md) | 16 |
+| [Pagamentos e Pix](catalogo/categorias/pagamentos-e-pix.md) | 16 |
+
+## Estrutura
+
+```text
+README.md                  <- você está aqui
+AGENTS.md                  <- instruções pra qualquer IA usar este repertório
+llms.txt                   <- mapa rápido pros modelos de linguagem
+catalogo/
+  repertorio-completo.md   <- stacks. checklist visual e catálogo inteiro
+  repositorios.json        <- dados estruturados (pra IA e script)
+  repositorios.csv         <- planilha
+  categorias/              <- um arquivo por categoria
+referencias/
+  jogos-de-referencia.md   <- como os jogos de referência foram feitos
+  itch-io.md               <- jogos. ferramentas e mecânicas do itch.io
+```
+
+Mantido pelo Ginzu com o Labubu. Contagem e categorias conferidas em 20/12/2026.

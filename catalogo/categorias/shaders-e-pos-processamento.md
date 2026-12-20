@@ -1,0 +1,45 @@
+# Shaders e pós-processamento (43)
+
+- [lettier/3d-game-shaders-for-beginners](https://github.com/lettier/3d-game-shaders-for-beginners) — 20261⭐ · C++ — Guia passo a passo: SSAO, DOF, normal map, iluminação.
+- [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) — 13438⭐ · JavaScript — 244 efeitos de pixel art em código pequeno; aplicar efeito retrô em sprite e cena 2D.
+- [openscad/openscad](https://github.com/openscad/openscad) — 10944⭐ · C++ — CAD por código; peça/objeto procedural preciso.
+- [patriciogonzalezvivo/thebookofshaders](https://github.com/patriciogonzalezvivo/thebookofshaders) — 7111⭐ · GLSL — O livro interativo p/ aprender shader do zero.
+- [patriciogonzalezvivo/glslViewer](https://github.com/patriciogonzalezvivo/glslViewer) — 5374⭐ · C++ — Sandbox GLSL por console para testar shader 2D/3D rápido, do autor do Book of Shaders.
+- [gdquest-demos/godot-shaders](https://github.com/gdquest-demos/godot-shaders) — 4269⭐ · GDShader — Biblioteca grande de shaders 2D e 3D gratuitos para Godot, com demos jogáveis para copiar e adaptar.
+- [paper-design/shaders](https://github.com/paper-design/shaders) — 4240⭐ · TypeScript — Shaders de canvas sem dependência, instaláveis via npm; fundos e efeitos prontos para tela de jogo web.
+- [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) — 3608⭐ · GLSL — Biblioteca de funções GLSL reutilizáveis (ruído, cor, SDF, luz).
+- [ruucm/shadergradient](https://github.com/ruucm/shadergradient) — 3421⭐ · TypeScript — Gradientes animados em shader para React/Framer/Figma; fundo vivo para menu e tela inicial.
+- [jscad/OpenJSCAD.org](https://github.com/jscad/OpenJSCAD.org) — 3296⭐ · JavaScript — Modelagem 3D por código no navegador (CAD paramétrico).
+- [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) — 3119⭐ · JavaScript — Pós-processamento Three.js: bloom, DOF, glitch, SMAA, vinheta.
+- [gre/gl-react](https://github.com/gre/gl-react) — 3033⭐ · TypeScript — Escrever e compor shaders WebGL em React; efeito de tela, distorção e transição em jogo web.
+- [hydra-synth/hydra](https://github.com/hydra-synth/hydra) — 2799⭐ · JavaScript — Live coding visual; fundo psicodélico/reativo em tempo real.
+- [patriciogonzalezvivo/glslEditor](https://github.com/patriciogonzalezvivo/glslEditor) — 2642⭐ · JavaScript — Editor de fragment shader WebGL para prototipar efeito visual.
+- [CrossGL/crosstl](https://github.com/CrossGL/crosstl) — 2632⭐ · Python — Traduz shader entre GLSL, HLSL, Metal, SPIR-V, Slang e WGSL; portar efeito entre engine/plataforma.
+- [elalish/manifold](https://github.com/elalish/manifold) — 2518⭐ · C++ — Geometria sólida (CSG) robusta; cortar/fundir malha sem quebrar.
+- [gl-transitions/gl-transitions](https://github.com/gl-transitions/gl-transitions) — 2301⭐ · GLSL — Coleção aberta de transições GL; troca de tela e efeito entre cenas.
+- [patriciogonzalezvivo/glslCanvas](https://github.com/patriciogonzalezvivo/glslCanvas) — 2298⭐ · JavaScript — Carrega shader GLSL em canvas HTML com WebGL; testar efeito de fundo e pós-processamento rápido.
+- [glslify/glslify](https://github.com/glslify/glslify) — 2297⭐ · JavaScript — Módulos GLSL com require/import no build.
+- [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) — 1992⭐ · TypeScript — Pós-processamento (bloom, DOF, glitch etc.) para react-three-fiber; acabamento visual em jogo 3D React.
+- [0beqz/realism-effects](https://github.com/0beqz/realism-effects) — 1766⭐ · Roff — Efeitos SSGI, motion blur e TRAA para deixar cena Three.js mais realista.
+- [Friduric/voxel-cone-tracing](https://github.com/Friduric/voxel-cone-tracing) — 960⭐ · C++ — Iluminação global em tempo real com voxel cone tracing em C++ e GLSL.
+- [Kodrin/URP-PSX](https://github.com/Kodrin/URP-PSX) — 941⭐ · C# — Plugin de gráfico retrô PSX para Unity URP com Shadergraph; visual de PS1 dentro da Unity.
+- [shader-park/shader-park-core](https://github.com/shader-park/shader-park-core) — 833⭐ · JavaScript — Shader 2D/3D escrito em JS simples (SDF escultural).
+- [DeadlyRedCube/Cathode-Retro](https://github.com/DeadlyRedCube/Cathode-Retro) — 827⭐ · HLSL — Shaders que emulam sinal NTSC em TV CRT, p/ visual retrô autêntico.
+- [basementstudio/shader-lab](https://github.com/basementstudio/shader-lab) — 741⭐ · TypeScript — Toolkit para criar, empilhar e animar shaders; prototipar efeito visual de jogo.
+- [blurbusters/crt-beam-simulator](https://github.com/blurbusters/crt-beam-simulator) — 631⭐ · GLSL — Shader que simula o feixe de elétrons de um CRT em tempo real.
+- [mausimus/ShaderBeam](https://github.com/mausimus/ShaderBeam) — 582⭐ · C++ — Overlay de shaders CRT beam simulation no desktop Windows.
+- [AmesingFlank/taichi.js](https://github.com/AmesingFlank/taichi.js) — 536⭐ · TypeScript — Computação e render em GPU no JavaScript; simulação e efeito pesado no navegador.
+- [RetroCrisis/Retro-Crisis-GDV-NTSC](https://github.com/RetroCrisis/Retro-Crisis-GDV-NTSC) — 487⭐ — Presets de shader CRT/NTSC p/ libretro com visual de TV antiga.
+- [gjtorikian/Earthbound-Battle-Backgrounds-JS](https://github.com/gjtorikian/Earthbound-Battle-Backgrounds-JS) — 453⭐ · JavaScript — Gera fundos psicodélicos estilo EarthBound em JavaScript.
+- [henriquelalves/SimpleGodotCRTShader](https://github.com/henriquelalves/SimpleGodotCRTShader) — 400⭐ · GDScript — Shader CRT simples p/ Godot, efeito de TV antiga no jogo.
+- [viler-int10h/FFmpeg-CRT-transform](https://github.com/viler-int10h/FFmpeg-CRT-transform) — 360⭐ · Batchfile — Simulação de CRT via FFmpeg; referência do visual tubo/scanline para render retrô.
+- [Zorochase/ultimate-retro-shader-collection](https://github.com/Zorochase/ultimate-retro-shader-collection) — 349⭐ · GDShader — Shaders que trazem a estética de console de 5ª geração (PS1) ao Godot 4.
+- [hiulit/Godot-3-2D-CRT-Shader](https://github.com/hiulit/Godot-3-2D-CRT-Shader) — 309⭐ · GLSL — Shader 2D p/ Godot que simula tela CRT retrô.
+- [marmitoTH/godot-psx-shaders](https://github.com/marmitoTH/godot-psx-shaders) — 296⭐ · GLSL — Shaders de visual PS1 para Godot 3.1, arquivado; referência direta do efeito retrô para adaptar ao Godot atual.
+- [Cyanilux/URP_RetroCRTShader](https://github.com/Cyanilux/URP_RetroCRTShader) — 267⭐ · C# — Shader Unity de TV retrô/VHS: curvatura CRT, scanlines e estática.
+- [dmitrykurash/vhs-productions](https://github.com/dmitrykurash/vhs-productions) — 216⭐ · TypeScript — 69 filtros de vídeo analógico no navegador (VHS, CRT, filme) em shaders WebGL2.
+- [GarrettGunnell/Godot-PSX](https://github.com/GarrettGunnell/Godot-PSX) — 199⭐ · GDScript — Shader PS1 fiel para Godot; visual serrilhado de PlayStation no Godot.
+- [ckosmic/minecraft-psx](https://github.com/ckosmic/minecraft-psx) — 106⭐ · GLSL — Shaders estilo PlayStation 1 para Minecraft; referência do visual PS1 aplicado a mundo voxel.
+- [wyvernbw/godot-psxlike](https://github.com/wyvernbw/godot-psxlike) — 92⭐ · GDShader — Shaders Godot para render fiel ao PSX; visual de PlayStation 1.
+- [jmickle66666666/PSX-Dither-Shader](https://github.com/jmickle66666666/PSX-Dither-Shader) — 82⭐ · ShaderLab — Shader de dithering estilo PSX para Unity; o pontilhado clássico do PlayStation 1 na imagem.
+- [lferreira457/threejs-psx-shader](https://github.com/lferreira457/threejs-psx-shader) — 54⭐ · JavaScript — Shader e efeitos estilo PSX para Three.js; gráfico de PS1 direto no jogo web 3D.

@@ -1,0 +1,72 @@
+# Render 3D e ecossistema (70)
+
+- [mrdoob/three.js](https://github.com/mrdoob/three.js) — 121799⭐ · JavaScript — A biblioteca 3D do navegador: WebGL/WebGPU, loaders, materiais, exemplos p/ tudo.
+- [ocornut/imgui](https://github.com/ocornut/imgui) — 77555⭐ · C++ — UI de debug/editor imediata; padrão em ferramentas de jogo.
+- [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) — 34525⭐ · TypeScript — Three.js declarativo em React; montar cena 3D como componentes.
+- [google/filament](https://github.com/google/filament) — 20922⭐ · C++ — Renderizador PBR físico do Google; referência de qualidade realista (WASM).
+- [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) — 18876⭐ · Rust — API gráfica Rust multiplataforma (base do WebGPU); render 3D de baixo nível para engine própria.
+- [bkaradzic/bgfx](https://github.com/bkaradzic/bgfx) — 17763⭐ · C++ — Biblioteca de render C++ agnóstica de API gráfica; montar engine 3D própria multiplataforma.
+- [CesiumGS/cesium](https://github.com/CesiumGS/cesium) — 16097⭐ · JavaScript — Globo 3D e mapas geoespaciais realistas no navegador.
+- [jeromeetienne/AR.js](https://github.com/jeromeetienne/AR.js) — 15761⭐ · HTML — Realidade aumentada eficiente no navegador mobile; jogo AR com marcador/câmera sem app nativo.
+- [gpujs/gpu.js](https://github.com/gpujs/gpu.js) — 15547⭐ · JavaScript — Computação acelerada por GPU em JavaScript; serve para simulação pesada (partículas, fluidos, procedural) fora da CPU.
+- [visgl/deck.gl](https://github.com/visgl/deck.gl) — 14908⭐ · TypeScript — Visualização geoespacial WebGL em camadas (mapas 3D, arcos, hexágonos).
+- [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) — 12377⭐ · TypeScript — Mapas vetoriais WebGL estilo Mapbox, base p/ jogo de mapa/mundo real.
+- [pmndrs/drei](https://github.com/pmndrs/drei) — 10302⭐ · JavaScript — Helpers prontos p/ R3F: câmera, ambiente, texto 3D, controles, loaders.
+- [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) — 10002⭐ · GDScript — Projetos de demonstração oficiais do Godot p/ estudar mecânica pronta.
+- [google/model-viewer](https://github.com/google/model-viewer) — 8442⭐ · TypeScript — Exibir modelo 3D/AR na página com um componente HTML.
+- [AR-js-org/AR.js](https://github.com/AR-js-org/AR.js) — 5999⭐ · JavaScript — Realidade aumentada na web: rastreio de imagem, marcador e localização; jogo AR sem app nativo.
+- [regl-project/regl](https://github.com/regl-project/regl) — 5613⭐ · JavaScript — WebGL funcional e enxuto p/ shader/effects na mão.
+- [gpuweb/gpuweb](https://github.com/gpuweb/gpuweb) — 5562⭐ · Bikeshed — Especificação e trabalho oficial do WebGPU; referência para render moderno no navegador.
+- [mosra/magnum](https://github.com/mosra/magnum) — 5244⭐ · C++ — Middleware gráfico C++ leve e modular para jogos; base de render multiplataforma.
+- [Orillusion/orillusion](https://github.com/Orillusion/orillusion) — 5233⭐ · TypeScript — Engine de render Web3D baseada em WebGPU para jogo 3D no navegador.
+- [mpetroff/pannellum](https://github.com/mpetroff/pannellum) — 4948⭐ · JavaScript — Visualizador de panorama 360 na web; cenário imersivo, tour virtual e fundo de visual novel.
+- [OGRECave/ogre](https://github.com/OGRECave/ogre) — 4724⭐ · C++ — Renderizador 3D C++ clássico e modular.
+- [thi-ng/umbrella](https://github.com/thi-ng/umbrella) — 3845⭐ · TypeScript — Ecossistema TypeScript de creative coding com centenas de projetos e exemplos gráficos.
+- [Tresjs/tres](https://github.com/Tresjs/tres) — 3805⭐ · Vue — Three.js declarativo com componentes Vue; montar cena 3D web em projeto Vue.
+- [gkjohnson/three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh) — 3666⭐ · JavaScript — BVH p/ raycast e colisão em malha complexa muito mais rápido.
+- [PixelsCommander/HTML-GL](https://github.com/PixelsCommander/HTML-GL) — 3508⭐ · JavaScript — Renderiza HTML/CSS em WebGL com efeitos; HUD e interface de jogo com visual rico sem perder performance.
+- [software-mansion/TypeGPU](https://github.com/software-mansion/TypeGPU) — 3397⭐ · TypeScript — Toolkit WebGPU para escrever shader em TypeScript com tipagem.
+- [threlte/threlte](https://github.com/threlte/threlte) — 3380⭐ · Svelte — Framework 3D para Svelte sobre Three.js; montar cena/jogo 3D web declarativo fora do React.
+- [greggman/twgl.js](https://github.com/greggman/twgl.js) — 3040⭐ · JavaScript — Helper WebGL enxuto; render e shader na mão sem boilerplate.
+- [xelatihy/yocto-gl](https://github.com/xelatihy/yocto-gl) — 2937⭐ · C++ — Bibliotecas C++ enxutas para gráficos fisicamente baseados orientados a dados.
+- [pissang/claygl](https://github.com/pissang/claygl) — 2868⭐ · JavaScript — Biblioteca WebGL para aplicações 3D escaláveis; render 3D web alternativo ao Three.js.
+- [hiukim/mind-ar-js](https://github.com/hiukim/mind-ar-js) — 2778⭐ · JavaScript — Realidade aumentada web com rastreamento de imagem e rosto; jogo AR no navegador.
+- [pmndrs/xr](https://github.com/pmndrs/xr) — 2637⭐ · TypeScript — VR/AR p/ react-three-fiber (controles, mãos, teleporte).
+- [NASA-AMMOS/3DTilesRendererJS](https://github.com/NASA-AMMOS/3DTilesRendererJS) — 2577⭐ · JavaScript — Streaming de cidades/terrenos 3D enormes (3D Tiles) no Three.js.
+- [yomotsu/camera-controls](https://github.com/yomotsu/camera-controls) — 2480⭐ · TypeScript — Controle de câmera para Three.js com transições suaves, além do OrbitControls.
+- [spite/THREE.MeshLine](https://github.com/spite/THREE.MeshLine) — 2350⭐ · JavaScript — Linhas grossas e bonitas em 3D (trilhas, raios, contornos).
+- [erichlof/THREE.js-PathTracing-Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer) — 2276⭐ · GLSL — Path tracing em tempo real com iluminação global sobre Three.js; render realista no navegador.
+- [Hubs-Foundation/hubs](https://github.com/Hubs-Foundation/hubs) — 2226⭐ · JavaScript — Espaços sociais 3D multiusuário no navegador (referência de mundo virtual web).
+- [gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer) — 2188⭐ · JavaScript — Path tracing na GPU para three.js; render realista de cena estática, foto de divulgação e prévia de iluminação.
+- [protectwise/troika](https://github.com/protectwise/troika) — 2017⭐ · JavaScript — Texto 3D SDF nítido e instancing p/ Three.js.
+- [lume/lume](https://github.com/lume/lume) — 1897⭐ · TypeScript — 3D acelerado por GPU escrito como HTML; cena 3D declarativa no navegador.
+- [martinlaxenaire/curtainsjs](https://github.com/martinlaxenaire/curtainsjs) — 1839⭐ · JavaScript — WebGL aplicado a elementos HTML (distorção de imagem, planos 3D).
+- [vasturiano/three-globe](https://github.com/vasturiano/three-globe) — 1671⭐ · JavaScript — Globo terrestre 3D pronto p/ Three.js (pontos, arcos, polígonos).
+- [the3deer/android-3D-model-viewer](https://github.com/the3deer/android-3D-model-viewer) — 1562⭐ · Java — App Android OpenGL para visualizar modelos 3D; referência de render 3D no Android.
+- [margelo/react-native-filament](https://github.com/margelo/react-native-filament) — 1439⭐ · C++ — Render 3D fisicamente baseado (Filament) em React Native; jogo 3D mobile com visual realista.
+- [sceneview/sceneview](https://github.com/sceneview/sceneview) — 1404⭐ · Kotlin — 3D e AR declarativos para Android/Jetpack Compose (Filament + ARCore) e multiplataforma; jogo AR/3D no celular.
+- [FarazzShaikh/THREE-CustomShaderMaterial](https://github.com/FarazzShaikh/THREE-CustomShaderMaterial) — 1381⭐ · TypeScript — Injetar shader customizado em material padrão do Three.js sem perder luz/sombra.
+- [pmndrs/triplex](https://github.com/pmndrs/triplex) — 1341⭐ · TypeScript — Workspace visual open-source para React Three Fiber; editar cena 2D/3D web visualmente.
+- [wcandillon/react-native-webgpu](https://github.com/wcandillon/react-native-webgpu) — 1303⭐ · TypeScript — WebGPU no React Native via Dawn; gráficos modernos em jogo mobile.
+- [markaren/threepp](https://github.com/markaren/threepp) — 1298⭐ · C++ — Biblioteca 3D C++ com API estilo three.js e bindings Python.
+- [De-Panther/unity-webxr-export](https://github.com/De-Panther/unity-webxr-export) — 1270⭐ · JavaScript — Desenvolver e exportar experiências WebXR usando Unity WebGL.
+- [creativelifeform/three-nebula](https://github.com/creativelifeform/three-nebula) — 1264⭐ · JavaScript — Sistema de partículas WebGL p/ Three.js (fumaça, magia, explosões).
+- [google/dawn](https://github.com/google/dawn) — 1253⭐ · C++ — Implementação nativa do WebGPU; base para render moderno em jogo desktop e web.
+- [SaschaWillems/Vulkan-glTF-PBR](https://github.com/SaschaWillems/Vulkan-glTF-PBR) — 1201⭐ · C++ — Exemplo de render PBR com Vulkan e modelo glTF; estudar iluminação física em código nativo.
+- [immersive-web/webxr-samples](https://github.com/immersive-web/webxr-samples) — 1172⭐ · HTML — Exemplos oficiais da WebXR Device API; ponto de partida para VR/AR no navegador.
+- [WilliamLiu-1997/Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite) — 912⭐ · JavaScript — Renderizador de Gaussian Splatting 3D de alta performance para Three.js, com LOD e streaming de cenas.
+- [brianpeiris/RiftSketch](https://github.com/brianpeiris/RiftSketch) — 897⭐ · JavaScript — Ambiente de live coding em VR com WebXR; prototipar cena e mecânica dentro do headset.
+- [brianzinn/react-babylonjs](https://github.com/brianzinn/react-babylonjs) — 890⭐ · TypeScript — Babylon.js dentro do React de forma declarativa; cena 3D web com componentes.
+- [jbikker/lighthouse2](https://github.com/jbikker/lighthouse2) — 879⭐ · C++ — Framework de ray tracing em tempo real; referência para render realista e estudo de luz.
+- [pmndrs/three-stdlib](https://github.com/pmndrs/three-stdlib) — 864⭐ · JavaScript — Coleção de utilitários Three.js (controles, loaders, efeitos) em TS.
+- [jnsmalm/pixi3d](https://github.com/jnsmalm/pixi3d) — 844⭐ · TypeScript — Renderizador 3D p/ PixiJS, integrando 3D em app/jogo 2D.
+- [sloemo01/diorama](https://github.com/sloemo01/diorama) — 829⭐ · JavaScript — Kit Three.js para diorama detalhado em pixel art ou toon, com paleta e contorno.
+- [playcanvas/model-viewer](https://github.com/playcanvas/model-viewer) — 714⭐ · TypeScript — Visualizador de modelo glTF e gaussian splat; conferir asset e cenário capturado antes de usar no jogo.
+- [needle-tools/needle-engine-support](https://github.com/needle-tools/needle-engine-support) — 613⭐ · JavaScript — Experiência 3D web que roda do navegador ao headset VR e AR mobile sem loja de app.
+- [Rufus31415/Simple-WebXR-Unity](https://github.com/Rufus31415/Simple-WebXR-Unity) — 612⭐ · C# — Leva WebXR para a Unity; publicar experiência VR/AR da Unity direto no navegador.
+- [playcanvas/react](https://github.com/playcanvas/react) — 556⭐ · TypeScript — Construir apps e jogos 3D PlayCanvas com React.
+- [google/xrblocks](https://github.com/google/xrblocks) — 547⭐ · TypeScript — Biblioteca WebXR + IA para prototipar experiência XR avançada rápido no navegador.
+- [Visionary-Laboratory/visionary](https://github.com/Visionary-Laboratory/visionary) — 539⭐ · Python — Plataforma de gaussian splatting acelerada por WebGPU; cenário capturado fotorrealista.
+- [doodlewind/beam](https://github.com/doodlewind/beam) — 527⭐ · TypeScript — Biblioteca expressiva de WebGPU para gráficos na web.
+- [yszhao91/cga.js](https://github.com/yszhao91/cga.js) — 473⭐ · JavaScript — Geometria computacional TypeScript p/ editor Web3D e ferramentas de malha.
+- [but0n/Ashes](https://github.com/but0n/Ashes) — 347⭐ · TypeScript — Engine 3D WebGL2 com iluminação global e ray tracing.

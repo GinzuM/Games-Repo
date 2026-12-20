@@ -1,0 +1,115 @@
+# Consoles antigos e homebrew (113)
+
+- [Swordfish90/cool-retro-term](https://github.com/Swordfish90/cool-retro-term) — 26640⭐ · QML — Simulação de terminal CRT; referência visual retrô.
+- [nostalgic-css/NES.css](https://github.com/nostalgic-css/NES.css) — 21878⭐ · SCSS — Framework CSS estilo NES p/ UI retrô de jogo/site com cara de console antigo.
+- [ruffle-rs/ruffle](https://github.com/ruffle-rs/ruffle) — 19123⭐ · Rust — Emulador Flash em Rust/WASM; jogo Flash antigo no navegador.
+- [libretro/RetroArch](https://github.com/libretro/RetroArch) — 14889⭐ · C — Frontend libretro p/ testar ROM homebrew e shaders CRT de vários consoles.
+- [LumaTeam/Luma3DS](https://github.com/LumaTeam/Luma3DS) — 6998⭐ · C — Custom firmware de Nintendo 3DS, base p/ rodar e testar homebrew no aparelho.
+- [nesbox/TIC-80](https://github.com/nesbox/TIC-80) — 6246⭐ · C — Fantasy console para criar, jogar e compartilhar joguinhos retrô com limitações 8-bit.
+- [gbdev/awesome-gbdev](https://github.com/gbdev/awesome-gbdev) — 4568⭐ · JavaScript — Lista curada de desenvolvimento Game Boy: ferramentas, docs, emuladores e ROMs open-source.
+- [mausimus/ShaderGlass](https://github.com/mausimus/ShaderGlass) — 4453⭐ · C++ — Overlay de shaders GPU estilo CRT sobre a tela; visual retrô em qualquer jogo Windows.
+- [EmulatorJS/EmulatorJS](https://github.com/EmulatorJS/EmulatorJS) — 4410⭐ · JavaScript — Frontend web do RetroArch para rodar jogo retrô/homebrew direto no navegador.
+- [pico-8/awesome-PICO-8](https://github.com/pico-8/awesome-PICO-8) — 3102⭐ — Lista curada de recursos, ferramentas e carts do console fantasia PICO-8.
+- [cc65/cc65](https://github.com/cc65/cc65) — 2725⭐ · C — Compilador C p/ NES, C64, Atari e outros 6502.
+- [giongto35/cloud-game](https://github.com/giongto35/cloud-game) — 2483⭐ · Go — Serviço de cloud gaming retrô no navegador; referência p/ streaming de emulador.
+- [gbdk-2020/gbdk-2020](https://github.com/gbdk-2020/gbdk-2020) — 2346⭐ · C — Compilador C, assembler e bibliotecas p/ criar jogo de Game Boy, NES, Master System e Game Gear.
+- [Stephane-D/SGDK](https://github.com/Stephane-D/SGDK) — 2238⭐ · C — Devkit open-source de Sega Mega Drive p/ criar jogo nativo em C.
+- [MuxaJlbl4/Awesome-PlayStation-Vita](https://github.com/MuxaJlbl4/Awesome-PlayStation-Vita) — 1897⭐ · Markdown — Lista de recursos e homebrew para PlayStation Vita.
+- [GValiente/butano](https://github.com/GValiente/butano) — 1851⭐ · C++ — Engine GBA moderna em C++ de alto nível para criar jogo que roda em emulador/hardware de Game Boy Advance.
+- [redasm-dev/redasm](https://github.com/redasm-dev/redasm) — 1848⭐ · C++ — Desassemblador open-source p/ estudar binário de console antigo e homebrew.
+- [JohnEarnest/Decker](https://github.com/JohnEarnest/Decker) — 1703⭐ · C — Sketchpad multimídia estilo HyperCard para criar joguinhos e interativos retrô.
+- [gbdev/rgbds](https://github.com/gbdev/rgbds) — 1681⭐ · C++ — Toolchain assembly oficial da comunidade p/ criar jogo de Game Boy/GBC nativo.
+- [paladin-t/fantasy](https://github.com/paladin-t/fantasy) — 1640⭐ — Lista curada de fantasy consoles/computadores disponíveis para criar jogo retrô com limites de hardware.
+- [aduros/wasm4](https://github.com/aduros/wasm4) — 1561⭐ · TypeScript — Fantasy console em WebAssembly: jogo retrô com resolução e paleta limitadas, roda no navegador.
+- [switchbrew/libnx](https://github.com/switchbrew/libnx) — 1496⭐ · C — Biblioteca oficial da comunidade para homebrew de Nintendo Switch.
+- [gbadev-org/awesome-gbadev](https://github.com/gbadev-org/awesome-gbadev) — 1372⭐ — Lista curada de recursos de desenvolvimento p/ Game Boy Advance.
+- [ps2dev/ps2sdk](https://github.com/ps2dev/ps2sdk) — 1277⭐ · C — SDK homebrew p/ PlayStation 2.
+- [drhelius/Gearboy](https://github.com/drhelius/Gearboy) — 1248⭐ · C++ — Emulador de Game Boy/Color com debugger, útil para testar e depurar homebrew.
+- [pspdev/pspsdk](https://github.com/pspdev/pspsdk) — 1228⭐ · C — SDK homebrew p/ PSP.
+- [aappleby/metroboy](https://github.com/aappleby/metroboy) — 1186⭐ · C++ — Simuladores e ferramentas em nível de porta lógica do Game Boy original.
+- [Lameguy64/PSn00bSDK](https://github.com/Lameguy64/PSn00bSDK) — 1159⭐ · C — SDK open-source p/ PlayStation 1: 3D, CD, controle, memory card.
+- [alekmaul/pvsneslib](https://github.com/alekmaul/pvsneslib) — 1144⭐ · C — Kit de desenvolvimento aberto p/ criar jogo de SNES em C.
+- [arianrhodsandlot/nostalgist](https://github.com/arianrhodsandlot/nostalgist) — 991⭐ · TypeScript — Biblioteca JS p/ rodar emuladores retrô no navegador; testar/publicar homebrew na web.
+- [devkitPro/libctru](https://github.com/devkitPro/libctru) — 980⭐ · C — Biblioteca oficial de homebrew para Nintendo 3DS (devkitPro).
+- [Gigoteur/UnicornConsole](https://github.com/Gigoteur/UnicornConsole) — 899⭐ · Lua — Console de fantasia p/ criar jogo retrô rápido em Rust/Python/Lua/Wasm.
+- [jtothebell/fake-08](https://github.com/jtothebell/fake-08) — 895⭐ · C++ — Player de PICO-8 para homebrew de console; rodar cartucho fantasy console em hardware retrô.
+- [JohnEarnest/Octo](https://github.com/JohnEarnest/Octo) — 880⭐ · JavaScript — IDE de CHIP-8 p/ criar e testar jogo retrô minimalista.
+- [gbdev/pandocs](https://github.com/gbdev/pandocs) — 813⭐ · Markdown — Referência técnica completa do Game Boy p/ programar homebrew.
+- [Zal0/ZGB](https://github.com/Zal0/ZGB) — 796⭐ · C++ — Engine de Game Boy/Color com sprites, mapas e som prontos.
+- [jonathanpeppers/dotnes](https://github.com/jonathanpeppers/dotnes) — 779⭐ · C# — .NET para o NES: escrever jogo de Nintendinho em C#.
+- [h4570/tyra](https://github.com/h4570/tyra) — 717⭐ · C++ — Engine de jogo para PlayStation 2; criar homebrew que roda no PS2/emulador.
+- [libretro/ludo](https://github.com/libretro/ludo) — 709⭐ · Go — Frontend libretro em Go; referência para montar player retrô com cores de emulação e shaders.
+- [andwn/cave-story-md](https://github.com/andwn/cave-story-md) — 674⭐ · C — Port homebrew de Cave Story p/ Mega Drive; exemplo real de código do console.
+- [KallistiOS/KallistiOS](https://github.com/KallistiOS/KallistiOS) — 663⭐ · C — SDK homebrew/pseudo-OS p/ desenvolver jogo de Sega Dreamcast.
+- [devkitPro/3ds-examples](https://github.com/devkitPro/3ds-examples) — 629⭐ · C — Exemplos oficiais de Nintendo 3DS com devkitARM, libctru, citro3d e citro2d.
+- [XboxDev/nxdk](https://github.com/XboxDev/nxdk) — 612⭐ · C — SDK open-source multiplataforma para desenvolver para o Xbox original.
+- [FreeMyXe/FreeMyXe](https://github.com/FreeMyXe/FreeMyXe) — 594⭐ · C — Patches que desbloqueiam Xbox 360 p/ rodar homebrew.
+- [command-tab/awesome-n64-development](https://github.com/command-tab/awesome-n64-development) — 592⭐ · Python — Lista curada de desenvolvimento Nintendo 64: toolchains, docs, emuladores e exemplos.
+- [DC-SWAT/DreamShell](https://github.com/DC-SWAT/DreamShell) — 572⭐ · C — Sistema operacional homebrew p/ Sega Dreamcast e NAOMI.
+- [Rangi42/tilemap-studio](https://github.com/Rangi42/tilemap-studio) — 544⭐ · C++ — Editor de tilemap para projetos Game Boy, Color, Advance, DS e SNES.
+- [devkitPro/libnds](https://github.com/devkitPro/libnds) — 536⭐ · C — Biblioteca homebrew p/ Nintendo DS.
+- [mikeakohn/java_grinder](https://github.com/mikeakohn/java_grinder) — 532⭐ · C++ — Compila bytecode Java p/ CPUs nativas antigas; caminho p/ homebrew retrô.
+- [agbrs/agb](https://github.com/agbrs/agb) — 508⭐ · Rust — Biblioteca p/ escrever jogos de Game Boy Advance em Rust.
+- [AntonioND/ucity](https://github.com/AntonioND/ucity) — 492⭐ · Assembly — City builder open-source de Game Boy Color p/ estudar jogo de gestão em hardware limitado.
+- [markmoxon/elite-source-code-commodore-64](https://github.com/markmoxon/elite-source-code-commodore-64) — 482⭐ · Assembly — Código-fonte documentado do Elite no Commodore 64; estudar 3D vetorial e mundo procedural em 8 bits.
+- [devkitPro/libogc](https://github.com/devkitPro/libogc) — 482⭐ · C — Biblioteca homebrew p/ GameCube e Wii.
+- [libretro/libretro-super](https://github.com/libretro/libretro-super) — 477⭐ · Shell — Build dos cores libretro (emuladores) p/ vários sistemas.
+- [afska/gba-remote-play](https://github.com/afska/gba-remote-play) — 469⭐ · C — Stream de jogos do Raspberry Pi p/ o GBA via cabo link; truque de hardware p/ estudar.
+- [tfdsoft/famidash](https://github.com/tfdsoft/famidash) — 412⭐ · Assembly — Geometry Dash para NES; exemplo de homebrew de ação/rítmo rodando no hardware 8 bits.
+- [dansanderson/picotool](https://github.com/dansanderson/picotool) — 408⭐ · Python — Ferramentas Python p/ manipular arquivos de jogo do PICO-8.
+- [JeffRuLz/Celeste-Classic-GBA](https://github.com/JeffRuLz/Celeste-Classic-GBA) — 405⭐ · C — Celeste Classic portado p/ Game Boy Advance; exemplo real de homebrew GBA.
+- [ArtemioUrbina/240pTestSuite](https://github.com/ArtemioUrbina/240pTestSuite) — 377⭐ · C — Suíte homebrew de testes de vídeo 240p p/ vários consoles antigos.
+- [BinBashBanana/webretro](https://github.com/BinBashBanana/webretro) — 369⭐ · GLSL — RetroArch no navegador; referência de frontend libretro web com shaders retrô.
+- [spicyjpeg/ps1-bare-metal](https://github.com/spicyjpeg/ps1-bare-metal) — 366⭐ · C — Exemplos PS1 bare-metal p/ aprender o hardware.
+- [drojaazu/megadev](https://github.com/drojaazu/megadev) — 346⭐ · C — Framework de desenvolvimento Sega Mega CD em C e assembly 68k.
+- [devkitPro/citro3d](https://github.com/devkitPro/citro3d) — 339⭐ · C — Biblioteca GPU PICA200 p/ homebrew de Nintendo 3DS.
+- [SquirrelJME/SquirrelJME](https://github.com/SquirrelJME/SquirrelJME) — 337⭐ · Java — VM Java ME 8 p/ dispositivos embarcados; jogos estilo celular antigo.
+- [SimonLarsen/tobutobugirl](https://github.com/SimonLarsen/tobutobugirl) — 308⭐ · C — Platformer homebrew de Game Boy completo p/ estudar criação p/ o console.
+- [MLXXXp/Arduboy2](https://github.com/MLXXXp/Arduboy2) — 308⭐ · C++ — Biblioteca p/ Arduboy (console portátil Arduino).
+- [OffBroadway/cubeboot](https://github.com/OffBroadway/cubeboot) — 306⭐ · C — Componentes de IPL/boot do GameCube para FlippyDrive; base de homebrew no console.
+- [Jakz/retro8](https://github.com/Jakz/retro8) — 299⭐ · C++ — Implementação do PICO-8 com backends SDL e RetroArch.
+- [gyrovorbis/sh4zam](https://github.com/gyrovorbis/sh4zam) — 286⭐ · C — Biblioteca matemática rápida p/ CPU SH4 do Dreamcast e outros alvos.
+- [KarolS/millfork](https://github.com/KarolS/millfork) — 281⭐ · Scala — Linguagem p/ micros e consoles 6502/Z80 (C64, NES e afins).
+- [vitasdk/vdpm](https://github.com/vitasdk/vdpm) — 278⭐ · Shell — SDK homebrew p/ PS Vita.
+- [RetroAchievements/RALibretro](https://github.com/RetroAchievements/RALibretro) — 276⭐ · C++ — Multi-emulador libretro p/ desenvolver conquistas retrô.
+- [drhelius/Geargrafx](https://github.com/drhelius/Geargrafx) — 270⭐ · C++ — Emulador e debugger de PC Engine/TurboGrafx p/ desenvolver homebrew.
+- [emmanuel-marty/lzsa](https://github.com/emmanuel-marty/lzsa) — 265⭐ · C — Compressor eficiente com descompressão rápida em micros de 8 bits; caber jogo em ROM pequena.
+- [dasm-assembler/dasm](https://github.com/dasm-assembler/dasm) — 265⭐ · C — Assembler p/ Atari 2600/6502.
+- [bazz1tv/snestracker](https://github.com/bazz1tv/snestracker) — 250⭐ · C++ — Software de música p/ Super Nintendo/Super Famicom.
+- [paladin-t/b8](https://github.com/paladin-t/b8) — 249⭐ — BASIC8, fantasy computer/console para criar jogo retrô em BASIC.
+- [Javanaise/mrboom-libretro](https://github.com/Javanaise/mrboom-libretro) — 233⭐ · C — Clone de Bomberman para até 8 jogadores em RetroArch/libretro; exemplo de jogo libretro.
+- [devkitPro/libgba](https://github.com/devkitPro/libgba) — 227⭐ · C — Biblioteca oficial homebrew p/ Game Boy Advance (devkitARM).
+- [drpaneas/libgodc](https://github.com/drpaneas/libgodc) — 226⭐ · C — Runtime Go para Dreamcast com gccgo e KOS; programar homebrew de Dreamcast em Go.
+- [devkitPro/citro2d](https://github.com/devkitPro/citro2d) — 219⭐ · C — Desenho 2D na GPU do Nintendo 3DS p/ homebrew.
+- [gyrovorbis/libgimbal](https://github.com/gyrovorbis/libgimbal) — 218⭐ · C — Biblioteca C17 multiplataforma mirando Dreamcast, GameCube, PSP, Vita, PC, mobile e WASM.
+- [andwn/marsdev](https://github.com/andwn/marsdev) — 214⭐ · Makefile — Toolchain multiplataforma p/ desenvolver p/ Mega Drive/32X.
+- [irmen/prog8](https://github.com/irmen/prog8) — 204⭐ · Kotlin — Linguagem e compilador de alto nível p/ máquinas 6502 como C64 e Commander X16.
+- [libretro/libretro-lutro](https://github.com/libretro/libretro-lutro) — 199⭐ · C — Framework Lua para libretro seguindo a API do LÖVE; jogo retrô que roda em frontend libretro.
+- [aoineko-fr/MSXgl](https://github.com/aoineko-fr/MSXgl) — 194⭐ · C — Biblioteca C p/ criar jogo de MSX.
+- [Konamiman/MSX2-Technical-Handbook](https://github.com/Konamiman/MSX2-Technical-Handbook) — 192⭐ — Manual técnico oficial do MSX2 em markdown p/ homebrew.
+- [gamercade-io/gamercade_console](https://github.com/gamercade-io/gamercade_console) — 187⭐ · Rust — Console fantasia neo-retrô: jogos WASM com multiplayer em rede.
+- [thisismypassport/shrinko8](https://github.com/thisismypassport/shrinko8) — 181⭐ · Lua — Ferramentas p/ carts PICO-8/Picotron: minificar, lint e converter formato.
+- [rust-console/cargo-n64](https://github.com/rust-console/cargo-n64) — 169⭐ · Rust — Ferramenta p/ fazer jogo de Nintendo 64 em Rust.
+- [EdouardBERGE/rasm](https://github.com/EdouardBERGE/rasm) — 169⭐ · C — Assembler Z80 rápido p/ homebrew de MSX, ZX Spectrum e afins.
+- [ricardoquesada/regenerator2000](https://github.com/ricardoquesada/regenerator2000) — 166⭐ · Rust — Desassemblador interativo da CPU 6502 focado em Commodore 8-bit, com debugger VICE.
+- [emmachase/Riko4](https://github.com/emmachase/Riko4) — 164⭐ · Lua — Fantasy console para desenvolvimento de jogo pixel art com limites retrô.
+- [seleb/PICO-8-Token-Optimizations](https://github.com/seleb/PICO-8-Token-Optimizations) — 160⭐ — Técnicas para economizar tokens no PICO-8 e caber mais jogo no limite do fantasy console.
+- [agn453/HI-TECH-Z80-C](https://github.com/agn453/HI-TECH-Z80-C) — 160⭐ · C — Compilador C p/ Z80/CP-M, base p/ homebrew de MSX e micros 8-bit.
+- [dreamsdk/dreamsdk](https://github.com/dreamsdk/dreamsdk) — 159⭐ · Python — Ambiente pronto p/ desenvolvimento Dreamcast no Windows.
+- [batari-Basic/batari-Basic](https://github.com/batari-Basic/batari-Basic) — 143⭐ · C — Basic p/ Atari 2600: jogo nativo sem assembly puro.
+- [clbr/neslib](https://github.com/clbr/neslib) — 138⭐ · C — Biblioteca C p/ NES (fundo, sprite, som) usada em homebrew.
+- [Scottcjn/legend-of-elya-n64](https://github.com/Scottcjn/legend-of-elya-n64) — 137⭐ · C — Jogo homebrew de N64 com libdragon; exemplo de desenvolvimento nativo.
+- [rhargreaves/mega-drive-midi-interface](https://github.com/rhargreaves/mega-drive-midi-interface) — 135⭐ · C — Controla os chips de som YM2612 e PSG do Mega Drive via MIDI.
+- [afska/piugba](https://github.com/afska/piugba) — 132⭐ · C — Simulador de Pump It Up rodando no GBA; exemplo de jogo de ritmo homebrew.
+- [ArthurReboulSalze/RetroRecomp](https://github.com/ArthurReboulSalze/RetroRecomp) — 131⭐ · Python — Recompilador estático de 33 máquinas retrô com netplay rollback; portar dump próprio para PC.
+- [gseidler/The-MSX-Red-Book](https://github.com/gseidler/The-MSX-Red-Book) — 128⭐ · Assembly — The MSX Red Book em Markdown: referência técnica p/ programar MSX.
+- [laqieer/opencartgba](https://github.com/laqieer/opencartgba) — 123⭐ · VHDL — Flashcard open-source de GBA p/ testar jogo homebrew no aparelho real.
+- [emmanuel-marty/apultra](https://github.com/emmanuel-marty/apultra) — 122⭐ · C — Compressor apLib p/ caber mais jogo em ROM de console antigo.
+- [JohnEarnest/c-octo](https://github.com/JohnEarnest/c-octo) — 121⭐ · Assembly — IDE do CHIP-8 (Octo) reescrita em C p/ criar jogo retrô minimalista.
+- [movAX13h/P8Coder](https://github.com/movAX13h/P8Coder) — 111⭐ · C# — Ferramenta p/ programar cartucho PICO-8 com editor externo.
+- [Kannagi/LMP3D](https://github.com/Kannagi/LMP3D) — 109⭐ · C — Biblioteca 3D multiplataforma p/ PS2, Dreamcast, GameCube, Wii e PSP.
+- [emmanuel-marty/salvador](https://github.com/emmanuel-marty/salvador) — 107⭐ · C — Compressor ZX0 p/ reduzir asset e caber em ROM/homebrew retrô.
+- [jonthysell/SegaController](https://github.com/jonthysell/SegaController) — 106⭐ · C++ — Biblioteca Arduino para ler controles de Mega Drive e Master System.
+- [paladin-t/gbb](https://github.com/paladin-t/gbb) — 104⭐ · C++ — Fantasy console que gera ROM compatível com Game Boy.
+- [bbbbbr/gimp-rom-bin](https://github.com/bbbbbr/gimp-rom-bin) — 103⭐ · C — Plugin do GIMP p/ ler e gravar tiles/sprites de ROM de SNES, NES, GB, GBA e Mega Drive.
+- [AerialX/PSL1GHT](https://github.com/AerialX/PSL1GHT) — 58⭐ · C — SDK open-source p/ PlayStation 3 homebrew.

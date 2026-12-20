@@ -1,0 +1,22 @@
+# Animação, tween e partículas (20)
+
+- [juliangarnier/anime](https://github.com/juliangarnier/anime) — 76205⭐ · JavaScript — Animação JS leve p/ DOM, SVG e objetos (UI e sprite).
+- [motiondivision/motion](https://github.com/motiondivision/motion) — 37038⭐ · TypeScript — Animação declarativa moderna (sucessor do Framer Motion).
+- [greensock/GSAP](https://github.com/greensock/GSAP) — 32610⭐ · JavaScript — O padrão de animação web: tween, timeline, ScrollTrigger, física de movimento.
+- [pmndrs/react-spring](https://github.com/pmndrs/react-spring) — 29402⭐ · TypeScript — Animação com física de mola p/ React/Three.
+- [liriliri/eruda](https://github.com/liriliri/eruda) — 21272⭐ · JavaScript — Console de debug no celular (ver erro sem PC).
+- [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) — 17057⭐ · JavaScript — Simulação de fluido WebGL famosa; efeito de fumaça/tinta interativo.
+- [theatre-js/theatre](https://github.com/theatre-js/theatre) — 13355⭐ · TypeScript — Editor de animação/cinemática p/ Three.js e DOM (keyframes visuais).
+- [catdad/canvas-confetti](https://github.com/catdad/canvas-confetti) — 12882⭐ · JavaScript — Confete de vitória em uma linha.
+- [tweenjs/tween.js](https://github.com/tweenjs/tween.js) — 10185⭐ · TypeScript — Tween simples e leve p/ valores/objetos em jogo.
+- [tsparticles/tsparticles](https://github.com/tsparticles/tsparticles) — 9185⭐ · TypeScript — Partículas configuráveis (fundo, confete, neve, rede).
+- [mrdoob/stats.js](https://github.com/mrdoob/stats.js) — 9164⭐ · JavaScript — Medidor de FPS/ms p/ otimizar o jogo.
+- [tengbao/vanta](https://github.com/tengbao/vanta) — 7590⭐ · JavaScript — Fundos 3D animados prontos; menu principal e tela de título com movimento sem modelar nada.
+- [drawcall/Proton](https://github.com/drawcall/Proton) — 2607⭐ · JavaScript — Engine de partículas 2D/3D p/ canvas/WebGL.
+- [georgealways/lil-gui](https://github.com/georgealways/lil-gui) — 1671⭐ · JavaScript — Painel de controles p/ ajustar parâmetro ao vivo (luz, física, shader).
+- [filippocalippo/StykAnimate-App](https://github.com/filippocalippo/StykAnimate-App) — 1671⭐ · JavaScript — App de animação de boneco de palito para Windows, Linux e navegador; rascunhar movimento e cutscene simples.
+- [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) — 1502⭐ · TypeScript — Sistema de partículas e VFX para three.js; explosão, fumaça, magia e rastro em jogo 3D web.
+- [mapbox/webgl-wind](https://github.com/mapbox/webgl-wind) — 1117⭐ · JavaScript — Partículas de vento em GPU; referência de compute em shader.
+- [LottieFiles/dotlottie-web](https://github.com/LottieFiles/dotlottie-web) — 982⭐ · TypeScript — Player Lottie/dotLottie rápido em Rust/WASM; animação vetorial leve em menu e HUD web.
+- [nudibranchrecords/hedron](https://github.com/nudibranchrecords/hedron) — 518⭐ · JavaScript — Apresentações visuais ao vivo com criações Three.js; fundos e efeitos reativos para jogo/show.
+- [HarukiExplorer/TsubuNova](https://github.com/HarukiExplorer/TsubuNova) — 180⭐ · JavaScript — Editor de VFX 3D no navegador: partículas e shaders exportáveis p/ engines.

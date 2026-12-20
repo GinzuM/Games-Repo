@@ -1,0 +1,93 @@
+# Assets, modelos e otimização (91)
+
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — 33843⭐ · Rust — Motor de modelagem 3D em Rust com CLI e servidor MCP; gerar/editar modelo 3D por código e automação.
+- [blender/blender](https://github.com/blender/blender) — 24041⭐ · C++ — Modelagem, rig, animação, sculpt e render; a fábrica de assets 3D.
+- [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) — 23461⭐ · Python — Reconstrói objeto de imagem de referência como modelo Three.js procedural pronto para animar; gerar prop 3D a partir de foto/conceito.
+- [assimp/assimp](https://github.com/assimp/assimp) — 13401⭐ · C++ — Importa 40+ formatos 3D e converte p/ o seu pipeline.
+- [alicevision/Meshroom](https://github.com/alicevision/Meshroom) — 13218⭐ · Python — Fotogrametria: foto vira modelo 3D realista.
+- [nerfstudio-project/nerfstudio](https://github.com/nerfstudio-project/nerfstudio) — 12380⭐ · Python — NeRF/gaussian splatting; cena real capturada virando 3D.
+- [playcanvas/supersplat](https://github.com/playcanvas/supersplat) — 10857⭐ · TypeScript — Editor de Gaussian Splats 3D: limpar e preparar cenário capturado/fotorrealista para usar no jogo.
+- [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) — 9580⭐ · C++ — Otimização/compressão de malha e gltfpack; render mais rápido.
+- [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) — 8096⭐ · TypeScript — Lista curada de add-ons, assets e tutoriais de Blender para pipeline 3D.
+- [google/draco](https://github.com/google/draco) — 7596⭐ · C++ — Compressão de malha 3D; modelo baixa muito mais rápido.
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 6919⭐ · Python — Gera sprite sheets 2D, mapas, frames PNG transparentes e GIFs animados a partir de prompt.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) — 6916⭐ · Python — Workflows de Blender para agentes de IA: modelagem, UV, PBR, baking, rig, animação e exportação.
+- [RodZill4/material-maker](https://github.com/RodZill4/material-maker) — 6605⭐ · GDScript — Cria material PBR procedural por nós (textura sem pintar na mão).
+- [JannisX11/blockbench](https://github.com/JannisX11/blockbench) — 6388⭐ · JavaScript — Editor low-poly/voxel no navegador; modelo estilo Minecraft/PS1 fácil.
+- [wjakob/instant-meshes](https://github.com/wjakob/instant-meshes) — 6364⭐ · C++ — Retopologia automática; transformar sculpt pesado em malha leve.
+- [lxfater/inpaint-web](https://github.com/lxfater/inpaint-web) — 6143⭐ · TypeScript — Inpainting e upscale de imagem com IA direto no navegador (WebGPU/WASM); limpar e ampliar textura/sprite sem instalar nada.
+- [cnr-isti-vclab/meshlab](https://github.com/cnr-isti-vclab/meshlab) — 5981⭐ · C++ — Processamento e limpeza de malha 3D; corrigir modelo escaneado ou importado.
+- [pmndrs/gltfjsx](https://github.com/pmndrs/gltfjsx) — 5909⭐ · JavaScript — Transforma glTF em componente React Three pronto.
+- [scenario-labs/skills](https://github.com/scenario-labs/skills) — 5268⭐ · Python — Skills para gerar imagem, vídeo, áudio e 3D com IA mantendo personagem consistente; pipeline de asset assistido por agente.
+- [f3d-app/f3d](https://github.com/f3d-app/f3d) — 5209⭐ · C++ — Visualizador 3D rápido e minimalista; conferir modelo exportado antes de importar no jogo.
+- [xiangechen/chili3d](https://github.com/xiangechen/chili3d) — 5102⭐ · TypeScript — CAD 3D no navegador com modelagem paramétrica e direta; criar props e peças para o jogo.
+- [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) — 4762⭐ · Python — Gera sprites 2D e atlas de animação limpos, com linhas de estado, limpeza de alfa e extração de frames.
+- [build123d/build123d](https://github.com/build123d/build123d) — 4203⭐ · Python — Biblioteca Python de CAD programático; gerar modelos/props 3D por código.
+- [kovacsv/Online3DViewer](https://github.com/kovacsv/Online3DViewer) — 3810⭐ · JavaScript — Visualizador de modelos 3D no navegador; conferir asset antes de importar para a engine.
+- [AcademySoftwareFoundation/openvdb](https://github.com/AcademySoftwareFoundation/openvdb) — 3601⭐ · C++ — Estrutura de dados volumétrica esparsa (fumaça, nuvem, terreno voxel) usada em produção 3D.
+- [nidorx/matcaps](https://github.com/nidorx/matcaps) — 3428⭐ · JavaScript — Biblioteca enorme de texturas matcap por cor; dar material bonito a modelo low-poly sem montar iluminação complexa.
+- [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel) — 3282⭐ · C++ — Editor voxel open-source multiplataforma.
+- [BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal) — 3178⭐ · C++ — Compressão de textura GPU (KTX2/Basis); textura leve sem perder qualidade.
+- [mkkellogg/GaussianSplats3D](https://github.com/mkkellogg/GaussianSplats3D) — 3003⭐ · JavaScript — Gaussian splatting no Three.js; cenário fotorrealista no navegador.
+- [gildor2/UEViewer](https://github.com/gildor2/UEViewer) — 2989⭐ · C++ — Visualizar e exportar assets de Unreal Engine 1-4; estudar formato e modelo de jogo.
+- [syoyo/tinygltf](https://github.com/syoyo/tinygltf) — 2565⭐ · HTML — Biblioteca pequena em C para carregar modelo glTF 2.0 em engine própria.
+- [fougue/mayo](https://github.com/fougue/mayo) — 2387⭐ · C++ — Visualizador e conversor 3D CAD; converter e inspecionar modelo de formatos de engenharia.
+- [facebookincubator/FBX2glTF](https://github.com/facebookincubator/FBX2glTF) — 2358⭐ · C++ — Converte FBX (Mixamo/Unity) p/ glTF web.
+- [Achno/gowall](https://github.com/Achno/gowall) — 2333⭐ · Go — Extrair e converter paleta de cores de imagem e upscale; padronizar cor de asset e sprite.
+- [fanvanzh/3dtiles](https://github.com/fanvanzh/3dtiles) — 2326⭐ · C++ — Ferramentas rápidas de conversão para 3D Tiles; preparar cidade/terreno grande para streaming no jogo.
+- [KhronosGroup/UnityGLTF](https://github.com/KhronosGroup/UnityGLTF) — 2256⭐ · C# — Loader glTF 2.0 em tempo de execução para Unity; importar modelo web/moderno no projeto Unity.
+- [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) — 2197⭐ · TypeScript — CLI/SDK p/ inspecionar, otimizar e converter glTF.
+- [CesiumGS/gltf-pipeline](https://github.com/CesiumGS/gltf-pipeline) — 2139⭐ · JavaScript — Ferramentas de pipeline para otimizar assets glTF antes de publicar o jogo.
+- [jkuhlmann/cgltf](https://github.com/jkuhlmann/cgltf) — 2047⭐ · C — Loader/escritor glTF 2.0 em um arquivo C99 para engine própria.
+- [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) — 2038⭐ · Python — Plugin de IA no Blender que gera imagem, 3D e material PBR na viewport; acelerar asset e textura.
+- [fogleman/sdf](https://github.com/fogleman/sdf) — 2034⭐ · Python — Geração de malha 3D por SDF (signed distance field) em Python; criar modelo procedural por fórmula.
+- [JetBrains/svg-sprite-loader](https://github.com/JetBrains/svg-sprite-loader) — 2022⭐ · JavaScript — Loader Webpack para sprite SVG; empacotar ícone e arte vetorial do jogo.
+- [svg-sprite/svg-sprite](https://github.com/svg-sprite/svg-sprite) — 1992⭐ · JavaScript — Otimiza arquivos SVG e os empacota em sprites com folhas de estilo; ícones e UI vetorial leves.
+- [WASasquatch/was-node-suite-comfyui](https://github.com/WASasquatch/was-node-suite-comfyui) — 1926⭐ · Python — Nós ComfyUI de imagem, filtro, máscara, texto e animação; gerar e tratar asset com IA.
+- [CesiumGS/obj2gltf](https://github.com/CesiumGS/obj2gltf) — 1853⭐ · JavaScript — Converte OBJ p/ glTF.
+- [xibyte/jsketcher](https://github.com/xibyte/jsketcher) — 1756⭐ · JavaScript — Modelador paramétrico 2D/3D em JavaScript puro; criar peça e objeto procedural no navegador.
+- [daavoo/pyntcloud](https://github.com/daavoo/pyntcloud) — 1507⭐ · Python — Biblioteca Python para nuvem de pontos 3D; tratar captura e cenário escaneado.
+- [atteneder/glTFast](https://github.com/atteneder/glTFast) — 1500⭐ · C# — Importação/exportação glTF eficiente para Unity; trazer modelo web/Blender para dentro da Unity.
+- [lakshaybhushan/vecto3d](https://github.com/lakshaybhushan/vecto3d) — 1496⭐ · TypeScript — Converter SVG em modelo 3D; transformar logo e ícone em objeto do jogo.
+- [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) — 1490⭐ · Python — Pipeline imagem/texto para personagem 3D texturizado, com rig e animação, rodando local; asset de personagem gerado por IA para indie.
+- [vengi-voxel/vengi](https://github.com/vengi-voxel/vengi) — 1477⭐ · C — Ferramentas voxel open-source: editor, conversor e thumbnailer.
+- [GPUOpen-Tools/compressonator](https://github.com/GPUOpen-Tools/compressonator) — 1473⭐ · C++ — Suíte da AMD para compressão e otimização de textura e modelo 3D; jogo mais leve e rápido de carregar.
+- [KhronosGroup/KTX-Software](https://github.com/KhronosGroup/KTX-Software) — 1433⭐ · C++ — Ferramentas de textura KTX2 p/ web/mobile.
+- [DreamTechAI/Direct3D-S2](https://github.com/DreamTechAI/Direct3D-S2) — 1320⭐ · Python — Modelo de geração 3D em larga escala (NeurIPS 2025); criar modelo 3D com IA para asset de jogo.
+- [odrick/free-tex-packer](https://github.com/odrick/free-tex-packer) — 1304⭐ · JavaScript — Empacota sprites em atlas (menos draw call, carregamento rápido).
+- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — 1294⭐ · Python — Skill para gerar sprite de personagem pixel art com manequins CC0 em 8 direções e montagem de sheet.
+- [KhronosGroup/glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) — 1214⭐ · TypeScript — Modelos glTF oficiais de teste (PBR, animação, morph).
+- [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) — 1181⭐ — Catálogo de milhares de modelos low-poly GLB gratuitos (CC BY 4.0) para Three.js e web.
+- [Siccity/GLTFUtility](https://github.com/Siccity/GLTFUtility) — 1112⭐ · C# — Importador glTF simples para Unity; trazer modelo web para a engine.
+- [thi-ng/geom](https://github.com/thi-ng/geom) — 1000⭐ · Clojure — Toolkit de geometria 2D/3D para Clojure/ClojureScript: formas, interseção e malha para jogo procedural web.
+- [JustinSDK/dotSCAD](https://github.com/JustinSDK/dotSCAD) — 940⭐ · OpenSCAD — Biblioteca que facilita a matemática ao modelar no OpenSCAD; props procedurais.
+- [storytold/texturecraft](https://github.com/storytold/texturecraft) — 929⭐ · Rust — Fluxo open-source de pintura de textura 3D.
+- [islandmed/SculptForge](https://github.com/islandmed/SculptForge) — 887⭐ · C++ — Escultura 3D gratuita multiplataforma com remeshing, pintura, LODs prontos para jogo e envio ao Unreal.
+- [visgl/loaders.gl](https://github.com/visgl/loaders.gl) — 866⭐ · TypeScript — Loaders de formatos grandes de visualização, incluindo 3D Tiles; carregar cenário e nuvem de pontos no jogo web.
+- [PrincessGod/objTo3d-tiles](https://github.com/PrincessGod/objTo3d-tiles) — 839⭐ · JavaScript — Converte modelo OBJ para 3D Tiles; preparar cenário grande para streaming progressivo.
+- [Nieobie/game-icon-pack](https://github.com/Nieobie/game-icon-pack) — 749⭐ · JavaScript — Pacote com mais de 800 ícones em estilo arredondado para UI/inventário de jogo.
+- [HotpotDesign/Game-Assets-And-Resources](https://github.com/HotpotDesign/Game-Assets-And-Resources) — 747⭐ — Coleção de assets e recursos gratuitos e pagos para jogo 2D, 3D, mobile, Steam e Unity.
+- [sgenoud/replicad](https://github.com/sgenoud/replicad) — 741⭐ · TypeScript — Biblioteca para construir modelos 3D por código no navegador.
+- [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) — 717⭐ — IA gratuita no Blender que retexturiza, muda estilo, esculpe ou troca apenas a região selecionada do modelo.
+- [BabylonJS/Exporters](https://github.com/BabylonJS/Exporters) — 710⭐ · Wolfram Language — Exportadores para Babylon.js e glTF; levar modelo de ferramenta 3D para o jogo web.
+- [Sunghwan0112/spritecast](https://github.com/Sunghwan0112/spritecast) — 667⭐ · Python — Plugin para gerar sprite de jogo no ângulo exato da câmera e no estilo da arte, com personagem em 8 direções.
+- [playcanvas/supersplat-viewer](https://github.com/playcanvas/supersplat-viewer) — 656⭐ · TypeScript — Visualizador rápido de Gaussian Splats; exibir cenário fotorrealista capturado no navegador.
+- [gltf-rs/gltf](https://github.com/gltf-rs/gltf) — 651⭐ · Rust — Crate Rust para carregar glTF 2.0 em engine própria.
+- [spnda/fastgltf](https://github.com/spnda/fastgltf) — 639⭐ · C++ — Biblioteca C++ moderna de glTF 2.0 focada em velocidade e correção; carregar modelo rápido no jogo nativo.
+- [microsoft/glTF-SDK](https://github.com/microsoft/glTF-SDK) — 635⭐ · C++ — SDK C++ oficial para ler/escrever glTF; pipeline de modelo 3D em ferramenta/engine própria.
+- [cpetry/NormalMap-Online](https://github.com/cpetry/NormalMap-Online) — 617⭐ · JavaScript — Gera normal map a partir de imagem, no navegador.
+- [vpenades/SharpGLTF](https://github.com/vpenades/SharpGLTF) — 605⭐ · C# — Leitor e escritor glTF para .NET; pipeline de modelo em C#.
+- [samalexander/three-csg-ts](https://github.com/samalexander/three-csg-ts) — 593⭐ · TypeScript — Biblioteca CSG para Three.js; cortar e fundir geometria 3D (porta em parede, terreno destrutível).
+- [LoHhhha/LATO.2](https://github.com/LoHhhha/LATO.2) — 590⭐ · Python — Geração de malha 3D por IA a partir de fluxo de vértices e topologia; experimentar asset gerado.
+- [DSchroer/dslcad](https://github.com/DSchroer/dslcad) — 542⭐ · Rust — Linguagem para construir modelo 3D por código; objeto e cenário paramétrico reproduzível.
+- [LucasDower/ObjToSchematic](https://github.com/LucasDower/ObjToSchematic) — 538⭐ · TypeScript — Converte modelo 3D para formatos do Minecraft; transformar cenário em construção voxel jogável.
+- [Zarbuz/FileToVox](https://github.com/Zarbuz/FileToVox) — 528⭐ · C# — Converte arquivos para o formato voxel do MagicaVoxel.
+- [jpaver/opengametools](https://github.com/jpaver/opengametools) — 431⭐ · C++ — Ferramentas C++ leves de gamedev, incluindo loader completo de cena .vox do MagicaVoxel.
+- [mifsopo1/MifBlender](https://github.com/mifsopo1/MifBlender) — 387⭐ · Python — Servidor MCP e add-on do Blender com ferramentas para modelagem, escultura, rig e animação assistidos por IA.
+- [instruktlabs/kiln](https://github.com/instruktlabs/kiln) — 376⭐ · JavaScript — Construir e revisar assets 3D procedurais com agente de código, com exportação GLB.
+- [HappyOnigiri/PixelRefiner](https://github.com/HappyOnigiri/PixelRefiner) — 305⭐ · TypeScript — Limpa pixel art gerada, detecta grade, converte paleta e otimiza sprite no navegador.
+- [mvximenko/rpg-card](https://github.com/mvximenko/rpg-card) — 276⭐ · JavaScript — Gerador de cartas de RPG estilo Magic; prototipar carta de jogo de cartas.
+- [DeerTears/GB-Studio-Community-Assets](https://github.com/DeerTears/GB-Studio-Community-Assets) — 241⭐ · Assembly — Assets originais da comunidade para GB Studio, sem exigência de atribuição.
+- [CTR-tools/CTR-tools](https://github.com/CTR-tools/CTR-tools) — 191⭐ · C# — Ferramentas para ler arquivos do Crash Team Racing (PS1); estudar formato de asset retrô.
+- [ace-dent/8x8.me](https://github.com/ace-dent/8x8.me) — 127⭐ · Lua — Padrões de preenchimento 8x8 monocromáticos para arte pixel/retrô.
+- [BrianMacIntosh/icon-machine](https://github.com/BrianMacIntosh/icon-machine) — 127⭐ · JavaScript — Gerador procedural de ícones pixel art no navegador.

@@ -1,0 +1,187 @@
+# UX/UI e design systems (185)
+
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) — 137725⭐ · TypeScript — Quadro branco virtual estilo desenho à mão para diagramas e wireframes
+- [shadcn-ui/ui](https://github.com/shadcn-ui/ui) — 131110⭐ · TypeScript — Componentes React acessíveis e customizáveis para montar sua própria biblioteca de UI
+- [ant-design/ant-design](https://github.com/ant-design/ant-design) — 100675⭐ · TypeScript — Design system e biblioteca de componentes React de nível empresarial
+- [mui/material-ui](https://github.com/mui/material-ui) — 99513⭐ · JavaScript — Biblioteca de componentes React no Material Design do Google
+- [storybookjs/storybook](https://github.com/storybookjs/storybook) — 92008⭐ · TypeScript — Workshop para construir, documentar e testar componentes de UI isolados
+- [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) — 77098⭐ · JavaScript — Kit de ícones SVG, fonte e CSS
+- [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) — 65502⭐ · CSS — Fontes com milhares de ícones para terminal e interface
+- [penpot/penpot](https://github.com/penpot/penpot) — 63648⭐ · Clojure — Plataforma de design open-source, alternativa ao Figma para times
+- [ColorlibHQ/AdminLTE](https://github.com/ColorlibHQ/AdminLTE) — 45717⭐ · Astro — Template de painel administrativo gratuito baseado em Bootstrap.
+- [saadeghi/daisyui](https://github.com/saadeghi/daisyui) — 43223⭐ · JavaScript — Biblioteca de componentes prontos para Tailwind CSS
+- [tabler/tabler](https://github.com/tabler/tabler) — 42285⭐ · TypeScript — Kit de dashboard admin em Bootstrap com milhares de ícones
+- [vuetifyjs/vuetify](https://github.com/vuetifyjs/vuetify) — 41057⭐ · TypeScript — Componentes Material Design para Vue
+- [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) — 40810⭐ · TypeScript — Sistema de componentes React para construir produtos SaaS com rapidez.
+- [mantinedev/mantine](https://github.com/mantinedev/mantine) — 32128⭐ · TypeScript — Biblioteca completa de componentes React
+- [tailwindlabs/headlessui](https://github.com/tailwindlabs/headlessui) — 28865⭐ · TypeScript — Componentes acessíveis sem estilo para Tailwind.
+- [lucide-icons/lucide](https://github.com/lucide-icons/lucide) — 26635⭐ · TypeScript — Kit de mais de 2 mil ícones SVG consistentes
+- [react-native-elements/react-native-elements](https://github.com/react-native-elements/react-native-elements) — 25871⭐ · MDX — Kit de componentes de UI multiplataforma para React Native
+- [mdbootstrap/mdb-ui-kit](https://github.com/mdbootstrap/mdb-ui-kit) — 24221⭐ · SCSS — Kit de UI Bootstrap 5 com Material Design
+- [tailwindlabs/heroicons](https://github.com/tailwindlabs/heroicons) — 23968⭐ · JavaScript — Conjunto de ícones SVG gratuitos de alta qualidade para interfaces.
+- [tabler/tabler-icons](https://github.com/tabler/tabler-icons) — 23085⭐ · JavaScript — Milhares de ícones SVG livres.
+- [mitesh77/Best-Flutter-UI-Templates](https://github.com/mitesh77/Best-Flutter-UI-Templates) — 22865⭐ · Dart — Templates de telas Flutter gratuitos para reaproveitar
+- [vueComponent/ant-design-vue](https://github.com/vueComponent/ant-design-vue) — 21759⭐ · Vue — Componentes Ant Design para Vue
+- [radix-ui/primitives](https://github.com/radix-ui/primitives) — 19847⭐ · TypeScript — Primitivas acessíveis para construir design systems
+- [sweetalert2/sweetalert2](https://github.com/sweetalert2/sweetalert2) — 18106⭐ · JavaScript — Alertas e diálogos bonitos e acessíveis.
+- [material-components/material-components-android](https://github.com/material-components/material-components-android) — 17515⭐ · Java — Componentes oficiais Material Design para Android nativo
+- [material-components/material-components-web](https://github.com/material-components/material-components-web) — 17017⭐ · TypeScript — Componentes Material Design para web.
+- [thomaspark/bootswatch](https://github.com/thomaspark/bootswatch) — 14750⭐ · JavaScript — Temas prontos e gratuitos para Bootstrap
+- [callstack/react-native-paper](https://github.com/callstack/react-native-paper) — 14519⭐ · TypeScript — Componentes Material Design para React Native
+- [danilowoz/react-content-loader](https://github.com/danilowoz/react-content-loader) — 13999⭐ · TypeScript — Skeleton loading em SVG para React.
+- [lokesh/color-thief](https://github.com/lokesh/color-thief) — 13681⭐ · TypeScript — Extrai a paleta de cores dominante de uma imagem com JavaScript.
+- [segmentio/evergreen](https://github.com/segmentio/evergreen) — 12429⭐ · JavaScript — Framework de UI React da Segment
+- [creativetimofficial/ui](https://github.com/creativetimofficial/ui) — 12190⭐ · TypeScript — Componentes e blocos de UI open source reutilizáveis
+- [ant-design/ant-design-mobile](https://github.com/ant-design/ant-design-mobile) — 12139⭐ · TypeScript — Blocos de UI essenciais para apps web mobile no padrão Ant Design.
+- [mui/base-ui](https://github.com/mui/base-ui) — 11692⭐ · TypeScript — Componentes sem estilo e acessíveis para design systems
+- [jdan/98.css](https://github.com/jdan/98.css) — 11675⭐ · CSS — Design system para recriar interfaces retrô estilo Windows 98
+- [material-components/material-web](https://github.com/material-components/material-web) — 11559⭐ · SCSS — Web Components oficiais do Material Design
+- [cosscom/ui](https://github.com/cosscom/ui) — 11360⭐ · TypeScript — Design system oficial do Cal.com, componentes React reutilizáveis.
+- [unovue/shadcn-vue](https://github.com/unovue/shadcn-vue) — 10923⭐ · TypeScript — Port do shadcn/ui para Vue, componentes copiáveis e customizáveis
+- [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) — 10854⭐ · TypeScript — Design system React com milhares de tokens.
+- [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) — 10687⭐ · C# — Componentes Material Design para Blazor com pouco JavaScript
+- [wix/react-native-calendars](https://github.com/wix/react-native-calendars) — 10331⭐ · TypeScript — Componentes de calendário prontos para React Native
+- [jgraph/drawio](https://github.com/jgraph/drawio) — 9976⭐ · JavaScript — Editor de diagramas no navegador (draw.io)
+- [vuematerial/vue-material](https://github.com/vuematerial/vue-material) — 9807⭐ · Vue — Componentes Material Design para Vue.
+- [hediet/vscode-drawio](https://github.com/hediet/vscode-drawio) — 9519⭐ · TypeScript — Editor de diagramas Draw.io no VS Code.
+- [huntabyte/shadcn-svelte](https://github.com/huntabyte/shadcn-svelte) — 9296⭐ · TypeScript — shadcn/ui adaptado para Svelte.
+- [NG-ZORRO/ng-zorro-antd](https://github.com/NG-ZORRO/ng-zorro-antd) — 9200⭐ · TypeScript — Componentes Angular baseados no Ant Design
+- [vercel-labs/ui](https://github.com/vercel-labs/ui) — 9171⭐ · TypeScript — Comportamentos de interface para agentes e apps.
+- [radix-ui/themes](https://github.com/radix-ui/themes) — 8940⭐ · TypeScript — Biblioteca de componentes acessível e rápida de desenvolver, da equipe Radix.
+- [givanz/VvvebJs](https://github.com/givanz/VvvebJs) — 8754⭐ · JavaScript — Construtor de páginas arrastar-e-soltar em JavaScript puro
+- [ariakit/ariakit](https://github.com/ariakit/ariakit) — 8694⭐ · TypeScript — Componentes acessíveis prontos para apps web
+- [twbs/icons](https://github.com/twbs/icons) — 8200⭐ · Astro — Biblioteca oficial de ícones SVG do Bootstrap
+- [unovue/reka-ui](https://github.com/unovue/reka-ui) — 7014⭐ · TypeScript — Componentes acessíveis para design systems Vue.
+- [mermaid-js/mermaid-live-editor](https://github.com/mermaid-js/mermaid-live-editor) — 6955⭐ · TypeScript — Editor online para criar e compartilhar diagramas Mermaid
+- [nordtheme/nord](https://github.com/nordtheme/nord) — 6928⭐ · SCSS — Paleta de cores ártica azulada para temas e interfaces
+- [kristopolous/BOOTSTRA.386](https://github.com/kristopolous/BOOTSTRA.386) — 6880⭐ · HTML — Tema Bootstrap retrô estilo DOS dos anos 80
+- [ant-design/ant-design-landing](https://github.com/ant-design/ant-design-landing) — 6545⭐ · JavaScript — Páginas de landing do design system Ant Design
+- [iconify/iconify](https://github.com/iconify/iconify) — 6453⭐ · TypeScript — Framework universal de ícones: mais de 200 conjuntos e 300 mil ícones com uma sintaxe.
+- [sadmann7/tablecn](https://github.com/sadmann7/tablecn) — 6405⭐ · TypeScript — Tabelas de dados avançadas com shadcn/ui, filtro e paginação
+- [ant-design-blazor/ant-design-blazor](https://github.com/ant-design-blazor/ant-design-blazor) — 6181⭐ · C# — Componentes Ant Design para Blazor/.NET
+- [ekmas/neobrutalism-components](https://github.com/ekmas/neobrutalism-components) — 5704⭐ · TypeScript — Componentes Tailwind em estilo neobrutalista
+- [argyleink/open-props](https://github.com/argyleink/open-props) — 5633⭐ · HTML — Propriedades CSS prontas (cores, sombras, tamanhos) para design consistente.
+- [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) — 5431⭐ · TypeScript — Componentes animados React/Tailwind/shadcn instaláveis
+- [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) — 5370⭐ · JavaScript — Extrai o design system completo de qualquer site
+- [unovue/inspira-ui](https://github.com/unovue/inspira-ui) — 5148⭐ · Vue — Componentes bonitos para Vue e Nuxt inspirados em shadcn/ui.
+- [dotnetcore/BootstrapBlazor](https://github.com/dotnetcore/BootstrapBlazor) — 4990⭐ · C# — Componentes Bootstrap para Blazor nível empresarial
+- [ant-design/pro-components](https://github.com/ant-design/pro-components) — 4872⭐ · TypeScript — Componentes avançados Ant Design para painéis e formulários complexos.
+- [microsoft/fluentui-blazor](https://github.com/microsoft/fluentui-blazor) — 4870⭐ · C# — Componentes Fluent UI da Microsoft para Blazor
+- [iconoir-icons/iconoir](https://github.com/iconoir-icons/iconoir) — 4755⭐ · TypeScript — Mais de 1.300 ícones SVG gratuitos para várias plataformas
+- [ant-design/ant-motion](https://github.com/ant-design/ant-motion) — 4643⭐ · JavaScript — Especificação e componentes de animação do Ant Design
+- [tailwindlabs/tailwindcss-forms](https://github.com/tailwindlabs/tailwindcss-forms) — 4555⭐ · HTML — Reset bonito de formulários para Tailwind.
+- [radzenhq/radzen-blazor](https://github.com/radzenhq/radzen-blazor) — 4400⭐ · C# — Biblioteca grande de componentes Blazor.
+- [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) — 4340⭐ · TypeScript — Extrai o design system de qualquer site em tokens e temas
+- [melt-ui/melt-ui](https://github.com/melt-ui/melt-ui) — 4194⭐ · TypeScript — Componentes headless acessíveis para Svelte
+- [mantinedev/ui.mantine.dev](https://github.com/mantinedev/ui.mantine.dev) — 3980⭐ · TypeScript — Site e componentes prontos da biblioteca Mantine para copiar e adaptar.
+- [FortAwesome/react-fontawesome](https://github.com/FortAwesome/react-fontawesome) — 3741⭐ · TypeScript — Componente React oficial para os ícones Font Awesome.
+- [huntabyte/bits-ui](https://github.com/huntabyte/bits-ui) — 3718⭐ · TypeScript — Componentes headless para Svelte.
+- [salesforce-ux/design-system](https://github.com/salesforce-ux/design-system) — 3700⭐ · JavaScript — Design system Lightning da Salesforce
+- [hperrin/svelte-material-ui](https://github.com/hperrin/svelte-material-ui) — 3443⭐ · SCSS — Componentes Material UI para Svelte.
+- [thedevdojo/pines](https://github.com/thedevdojo/pines) — 3438⭐ · HTML — Componentes de interface para Alpine.js e Tailwind
+- [ant-design/ant-design-mobile-rn](https://github.com/ant-design/ant-design-mobile-rn) — 3342⭐ · TypeScript — Ant Design Mobile para React Native
+- [premieroctet/openchakra](https://github.com/premieroctet/openchakra) — 3024⭐ · TypeScript — Editor visual e gerador de código React com Chakra UI
+- [fangpenlin/avataaars-generator](https://github.com/fangpenlin/avataaars-generator) — 2993⭐ · TypeScript — Gerador de avatares estilo avataaars
+- [horizon-ui/horizon-ui-chakra](https://github.com/horizon-ui/horizon-ui-chakra) — 2915⭐ · JavaScript — Template de dashboard admin Chakra UI + React
+- [nank1ro/flutter-shadcn-ui](https://github.com/nank1ro/flutter-shadcn-ui) — 2868⭐ · Dart — shadcn/ui portado para Flutter.
+- [SamProf/MatBlazor](https://github.com/SamProf/MatBlazor) — 2841⭐ · HTML — Componentes Material Design para Blazor
+- [PrideChung/FontAwesomeKit](https://github.com/PrideChung/FontAwesomeKit) — 2795⭐ · Objective-C — Fontes de ícones para iOS
+- [shadcn-labs/form-builder](https://github.com/shadcn-labs/form-builder) — 2713⭐ · TypeScript — Construtor visual de formulários com validação Zod
+- [kevinchappell/formBuilder](https://github.com/kevinchappell/formBuilder) — 2709⭐ · JavaScript — Construtor visual de formulários arrastar e soltar.
+- [sainnhe/gruvbox-material](https://github.com/sainnhe/gruvbox-material) — 2677⭐ · Vim Script — Paleta de cores Gruvbox Material para temas
+- [elevenlabs/ui](https://github.com/elevenlabs/ui) — 2516⭐ · TypeScript — Componentes sobre shadcn/ui para agentes multimodais
+- [FortAwesome/vue-fontawesome](https://github.com/FortAwesome/vue-fontawesome) — 2397⭐ · JavaScript — Componente oficial do Font Awesome para Vue
+- [alxpez/vuegg](https://github.com/alxpez/vuegg) — 2324⭐ · JavaScript — Editor visual arrastar-e-soltar que gera mockup e código Vue
+- [zanwei/design-dna](https://github.com/zanwei/design-dna) — 2287⭐ · JavaScript — Extrai tokens e estilo de UIs de referência
+- [code-mc/material-icon-lib](https://github.com/code-mc/material-icon-lib) — 2246⭐ · Java — Biblioteca com mais de 2000 ícones Material vetoriais
+- [design-tokens/community-group](https://github.com/design-tokens/community-group) — 2209⭐ · HTML — Especificação oficial de design tokens
+- [dai-shi/excalidraw-animate](https://github.com/dai-shi/excalidraw-animate) — 2133⭐ · TypeScript — Anima desenhos do Excalidraw para apresentações e tutoriais.
+- [styled-icons/styled-icons](https://github.com/styled-icons/styled-icons) — 2094⭐ · JavaScript — Pacotes de ícones populares como styled-components
+- [riccardoperra/codeimage](https://github.com/riccardoperra/codeimage) — 2094⭐ · TypeScript — Ferramenta para criar imagens bonitas de trechos de código
+- [ekmas/cs16.css](https://github.com/ekmas/cs16.css) — 2033⭐ · CSS — CSS que imita a interface clássica do Counter-Strike 1.6
+- [flatlogic/awesome-bootstrap-checkbox](https://github.com/flatlogic/awesome-bootstrap-checkbox) — 2016⭐ · CSS — Checkboxes e radios estilizados em CSS puro, compatível com Bootstrap.
+- [storybookjs/design-system](https://github.com/storybookjs/design-system) — 2014⭐ · TypeScript — Design system usado pelo próprio Storybook
+- [salesforce-ux/theo](https://github.com/salesforce-ux/theo) — 1989⭐ · JavaScript — Transforma design tokens em formatos para CSS, iOS, Android e mais.
+- [multiavatar/Multiavatar](https://github.com/multiavatar/Multiavatar) — 1985⭐ · JavaScript — Gerador de avatares multiculturais em JavaScript
+- [irsyadadl/intentui](https://github.com/irsyadadl/intentui) — 1981⭐ · TypeScript — Componentes React acessíveis com React Aria + Tailwind
+- [MahApps/MahApps.Metro.IconPacks](https://github.com/MahApps/MahApps.Metro.IconPacks) — 1967⭐ · C# — Pacotes de ícones para WPF e UWP
+- [kobaltedev/kobalte](https://github.com/kobaltedev/kobalte) — 1937⭐ · TypeScript — Componentes acessíveis para SolidJS
+- [figma/plugin-samples](https://github.com/figma/plugin-samples) — 1875⭐ · TypeScript — Exemplos oficiais de plugins para o Figma
+- [kuma-ui/kuma-ui](https://github.com/kuma-ui/kuma-ui) — 1863⭐ · TypeScript — Biblioteca de componentes headless utility-first sem runtime
+- [chakra-ui/chakra-ui-vue](https://github.com/chakra-ui/chakra-ui-vue) — 1843⭐ · JavaScript — Componentes Chakra UI acessíveis para Vue
+- [salimi-my/shadcn-ui-sidebar](https://github.com/salimi-my/shadcn-ui-sidebar) — 1797⭐ · TypeScript — Sidebar retrátil responsiva pronta com shadcn/ui
+- [rgossiaux/svelte-headlessui](https://github.com/rgossiaux/svelte-headlessui) — 1788⭐ · Svelte — Headless UI portado para Svelte.
+- [proksh/atomize](https://github.com/proksh/atomize) — 1760⭐ · JavaScript — Design system React baseado em styled-components
+- [saas-js/saas-ui](https://github.com/saas-js/saas-ui) — 1658⭐ · TypeScript — Biblioteca de componentes React para startups baseada em Chakra UI.
+- [jenil/bulmaswatch](https://github.com/jenil/bulmaswatch) — 1641⭐ · HTML — Temas prontos para Bulma
+- [tokens-studio/figma-plugin](https://github.com/tokens-studio/figma-plugin) — 1640⭐ · TypeScript — Design tokens gerenciados dentro do Figma.
+- [matyunya/smelte](https://github.com/matyunya/smelte) — 1543⭐ · Svelte — Componentes Material para Svelte + Tailwind
+- [FortAwesome/angular-fontawesome](https://github.com/FortAwesome/angular-fontawesome) — 1534⭐ · TypeScript — Componente oficial do Font Awesome para Angular
+- [lmsqueezy/wedges](https://github.com/lmsqueezy/wedges) — 1529⭐ · TypeScript — Biblioteca React com Radix e Tailwind, pronta para produção
+- [07akioni/xicons](https://github.com/07akioni/xicons) — 1494⭐ · JavaScript — Ícones SVG de vários pacotes p/ Vue e React
+- [zalog/placeholder-loading](https://github.com/zalog/placeholder-loading) — 1481⭐ · HTML — Animação de carregamento skeleton só com CSS
+- [robsontenorio/mary](https://github.com/robsontenorio/mary) — 1480⭐ · PHP — Componentes de UI Livewire com daisyUI e Tailwind
+- [ikun-svelte/ikun-ui](https://github.com/ikun-svelte/ikun-ui) — 1470⭐ · TypeScript — Biblioteca de UI Svelte baseada em UnoCSS
+- [uixmat/onborda](https://github.com/uixmat/onborda) — 1419⭐ · TypeScript — Tour guiado e onboarding animado para Next.js
+- [anl331/goey-toast](https://github.com/anl331/goey-toast) — 1344⭐ · TypeScript — Componente toast animado e morphing para React
+- [storybookjs/react-native](https://github.com/storybookjs/react-native) — 1334⭐ · TypeScript — Storybook para desenvolver e documentar componentes React Native isolados.
+- [masastack/MASA.Blazor](https://github.com/masastack/MASA.Blazor) — 1330⭐ · C# — Componentes Blazor Material Design
+- [creativetimofficial/vuetify-material-dashboard](https://github.com/creativetimofficial/vuetify-material-dashboard) — 1320⭐ · Vue — Dashboard admin Material Design com Vuetify
+- [draftbit/avatar-generator](https://github.com/draftbit/avatar-generator) — 1316⭐ · JavaScript — Gerador de avatares ilustrados Personas para perfis e placeholders.
+- [surveyjs/survey-creator](https://github.com/surveyjs/survey-creator) — 1287⭐ · TypeScript — Construtor visual de formulários e pesquisas.
+- [excalidraw/excalidraw-libraries](https://github.com/excalidraw/excalidraw-libraries) — 1281⭐ · JavaScript — Bibliotecas de elementos prontos para o Excalidraw
+- [icflorescu/mantine-datatable](https://github.com/icflorescu/mantine-datatable) — 1262⭐ · TypeScript — Tabela de dados completa para aplicações Mantine
+- [zaydek/heroicons.dev](https://github.com/zaydek/heroicons.dev) — 1234⭐ · TypeScript — Visualizador e busca dos Heroicons.
+- [ClickerMonkey/dayspan-vuetify](https://github.com/ClickerMonkey/dayspan-vuetify) — 1180⭐ · Vue — Componentes de calendário e agenda para Vuetify
+- [anubra266/choc-ui](https://github.com/anubra266/choc-ui) — 1165⭐ · TypeScript — Componentes prontos de alto nível sobre Chakra UI
+- [aws-amplify/amplify-ui](https://github.com/aws-amplify/amplify-ui) — 1144⭐ · TypeScript — Componentes acessíveis e temáveis da AWS Amplify
+- [lukasoppermann/design-tokens](https://github.com/lukasoppermann/design-tokens) — 1132⭐ · TypeScript — Plugin Figma para exportar design tokens em JSON
+- [yuanqing/create-figma-plugin](https://github.com/yuanqing/create-figma-plugin) — 1124⭐ · TypeScript — Toolkit completo para criar plugins e widgets do Figma
+- [ant-design/ant-design-icons](https://github.com/ant-design/ant-design-icons) — 1110⭐ · TypeScript — Ícones SVG oficiais do Ant Design
+- [daisyui/react-daisyui](https://github.com/daisyui/react-daisyui) — 1090⭐ · TypeScript — Componentes daisyUI em React
+- [bluzky/salad_ui](https://github.com/bluzky/salad_ui) — 1058⭐ · Elixir — Componentes Phoenix LiveView inspirados no shadcn
+- [gethopp/figma-mcp-bridge](https://github.com/gethopp/figma-mcp-bridge) — 1049⭐ · TypeScript — Plugin Figma + servidor MCP p/ contornar limites da API
+- [ed-asriyan/lottie-converter](https://github.com/ed-asriyan/lottie-converter) — 1044⭐ · C++ — Converter animações Lottie para GIF/PNG/WEBP/WEBM
+- [davidtheclark/react-aria-modal](https://github.com/davidtheclark/react-aria-modal) — 1033⭐ · JavaScript — Modal React acessível seguindo o padrão WAI-ARIA
+- [ChrisAbdo/MotionVariants](https://github.com/ChrisAbdo/MotionVariants) — 996⭐ · TypeScript — Coleção de variantes de animação Framer Motion prontas para usar.
+- [Experience-Monks/nice-color-palettes](https://github.com/Experience-Monks/nice-color-palettes) — 983⭐ · JavaScript — Paletas de cores bonitas em JSON prontas para usar
+- [excalidraw/mermaid-to-excalidraw](https://github.com/excalidraw/mermaid-to-excalidraw) — 928⭐ · TypeScript — Converte diagramas Mermaid em desenhos Excalidraw editáveis
+- [bidyut10/opensourceui](https://github.com/bidyut10/opensourceui) — 921⭐ · TypeScript — Componentes React/Next prontos p/ produção c/ Tailwind
+- [shadcnspace/shadcnspace](https://github.com/shadcnspace/shadcnspace) — 915⭐ · TypeScript — Blocos, templates e layouts prontos com shadcn/ui
+- [phenixdigital/phoenix_storybook](https://github.com/phenixdigital/phoenix_storybook) — 887⭐ · Elixir — Storybook plugável para componentes Phoenix LiveView.
+- [AMoreaux/Sketch-Icons](https://github.com/AMoreaux/Sketch-Icons) — 872⭐ · JavaScript — Gera biblioteca de ícones dinâmica a partir de arquivos de design.
+- [mikaelvesavuori/figmagic](https://github.com/mikaelvesavuori/figmagic) — 861⭐ · TypeScript — Gera design tokens e componentes React a partir de documentos Figma.
+- [Ogeon/palette](https://github.com/Ogeon/palette) — 841⭐ · Rust — Biblioteca Rust de cor, conversão e cálculo linear de cores
+- [jiffyclub/palettable](https://github.com/jiffyclub/palettable) — 820⭐ · Python — Paletas de cores para Python
+- [heygrady/scss-blend-modes](https://github.com/heygrady/scss-blend-modes) — 812⭐ · CSS — Funções de mistura de cores em Sass e SCSS
+- [micah5/PSone.css](https://github.com/micah5/PSone.css) — 809⭐ · CSS — Framework CSS estilo PS1 inspirado no NES.css
+- [yocontra/windows_98.css](https://github.com/yocontra/windows_98.css) — 789⭐ · CSS — Estilos CSS retrô Windows 98 para sites e jogos nostálgicos.
+- [starwind-ui/starwind-ui](https://github.com/starwind-ui/starwind-ui) — 781⭐ · TypeScript — Componentes Tailwind acessíveis p/ Astro, React, Vue e Svelte
+- [Invex-Games/MaterialUI](https://github.com/Invex-Games/MaterialUI) — 769⭐ · C# — Kit de interface Material Design para Unity
+- [w3c/aria](https://github.com/w3c/aria) — 762⭐ · HTML — Especificação oficial de acessibilidade ARIA.
+- [thomas-lowry/figma-plugin-ds](https://github.com/thomas-lowry/figma-plugin-ds) — 752⭐ · SCSS — Design system leve para plugins do Figma
+- [swordev/suid](https://github.com/swordev/suid) — 748⭐ · TypeScript — Port do Material-UI para SolidJS
+- [chramos/react-native-skeleton-placeholder](https://github.com/chramos/react-native-skeleton-placeholder) — 735⭐ · TypeScript — Skeleton loading fácil para React Native
+- [blazorblueprintui/ui](https://github.com/blazorblueprintui/ui) — 718⭐ · C# — Primitivas acessíveis e componentes estilo shadcn para Blazor
+- [lxsmnsyc/terracotta](https://github.com/lxsmnsyc/terracotta) — 710⭐ · TypeScript — Componentes headless acessíveis para SolidJS
+- [99designs/colorific](https://github.com/99designs/colorific) — 701⭐ · Python — Detecção automática de paleta de cores de imagens
+- [qwikifiers/qwik-ui](https://github.com/qwikifiers/qwik-ui) — 695⭐ · TypeScript — Biblioteca de componentes headless e estilizados para Qwik.
+- [ant-design/ant-design-colors](https://github.com/ant-design/ant-design-colors) — 691⭐ · TypeScript — Calculadora de paletas de cores do Ant Design
+- [UX-and-I/storybook-design-token](https://github.com/UX-and-I/storybook-design-token) — 685⭐ · TypeScript — Documenta design tokens dentro do Storybook
+- [primer/prism](https://github.com/primer/prism) — 685⭐ · TypeScript — Ferramenta para paletas de cores coesas e acessíveis
+- [una-ui/una-ui](https://github.com/una-ui/una-ui) — 680⭐ · Vue — Framework UI atômico para Nuxt baseado no motor UnoCSS.
+- [onu-ui/onu-ui](https://github.com/onu-ui/onu-ui) — 669⭐ · TypeScript — Biblioteca de interface leve baseada em UnoCSS
+- [quickdrawjs/quickdraw](https://github.com/quickdrawjs/quickdraw) — 664⭐ · JavaScript — SDK de quadro branco infinito, alternativa aberta ao tldraw
+- [geoffgraham/animate.scss](https://github.com/geoffgraham/animate.scss) — 652⭐ · SCSS — Mixins Sass de animações estilo Animate.css
+- [asabaylus/react-command-palette](https://github.com/asabaylus/react-command-palette) — 644⭐ · JavaScript — Paleta de comandos acessível para React
+- [CityPulso/PulsoIcon-Package](https://github.com/CityPulso/PulsoIcon-Package) — 641⭐ · TypeScript — Ícones Lucide animados prontos para React
+- [driesvints/blade-heroicons](https://github.com/driesvints/blade-heroicons) — 640⭐ · PHP — Heroicons em views Blade do Laravel.
+- [laurentpayot/minidenticons](https://github.com/laurentpayot/minidenticons) — 624⭐ · JavaScript — Gerador leve de avatares identicon pixelados em SVG.
+- [ng-icons/ng-icons](https://github.com/ng-icons/ng-icons) — 612⭐ · TypeScript — Biblioteca de ícones para Angular
+- [CKGrafico/papanasi](https://github.com/CKGrafico/papanasi) — 601⭐ · TypeScript — Componentes UI que funcionam em Angular, React, Vue, Svelte e Web Components.
+- [xiaoluoboding/vue-command-palette](https://github.com/xiaoluoboding/vue-command-palette) — 588⭐ · Vue — Paleta de comandos sem estilo para Vue.
+- [AlexBSoft/win95.css](https://github.com/AlexBSoft/win95.css) — 588⭐ · HTML — Tema Windows 95/98 responsivo sobre Bootstrap
+- [koumoul-dev/vuetify-jsonschema-form](https://github.com/koumoul-dev/vuetify-jsonschema-form) — 579⭐ · Vue — Gera formulários Vuetify a partir de JSON Schema
+- [tuchk4/storybook-readme](https://github.com/tuchk4/storybook-readme) — 540⭐ · JavaScript — Addon Storybook que renderiza README em estilo GitHub.
+- [penpot/penpot-mcp](https://github.com/penpot/penpot-mcp) — 539⭐ · TypeScript — Servidor MCP oficial do Penpot.
+- [destefanis/design-lint](https://github.com/destefanis/design-lint) — 522⭐ · TypeScript — Plugin do Figma que aponta problemas de design
