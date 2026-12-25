@@ -8,7 +8,7 @@ São **2.827 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 1. **Comece pelas stacks** em [`catalogo/repertorio-completo.md`](catalogo/repertorio-completo.md): são 22 receitas prontas por objetivo (jogo web 2D/3D, PS1/low-poly, pixel art, RPG em Python, console antigo/homebrew, backend seguro, mapas, Pix, frontend, UX/UI, interface gráfica, DevOps, plataforma pronta, jogo de luta estilo MUGEN e mais).
 2. **Precisa de uma peça específica?** Abra a categoria dela na tabela abaixo, ou busque em [`catalogo/repositorios.json`](catalogo/repositorios.json) (dados estruturados: nome, link, estrelas, linguagem, categoria e pra que serve, em português).
-3. **Quer inspiração de mecânica?** [`referencias/jogos-de-referencia.md`](referencias/jogos-de-referencia.md) analisa como foram feitos Project P.I.T.T., Messenger, Hop.Earth, Witch Hat Atelier em Rust, os clássicos MUGEN e jogos de navegador como Krunker, GeoFS e Eaglercraft. [`referencias/itch-io.md`](referencias/itch-io.md) traz os jogos mais votados, as ferramentas por tipo e as mecânicas mais recomendadas do itch.io.
+3. **Quer inspiração de mecânica?** [`referencias/jogos-de-referencia.md`](referencias/jogos-de-referencia.md) analisa como foram feitos Project P.I.T.T., Messenger, Hop.Earth, Witch Hat Atelier em Rust, os clássicos MUGEN e jogos de navegador como Krunker, GeoFS e Eaglercraft. [`referencias/itch-io.md`](referencias/itch-io.md) traz os jogos mais votados, as ferramentas por tipo e as mecânicas mais recomendadas do itch.io. [`referencias/forager.md`](referencias/forager.md) é a referência técnica e de design do Forager, jogo favorito do Ginzu: idle que não fica idle, comprar terra como conteúdo, automação como recompensa e juice em tudo.
 
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
@@ -67,6 +67,7 @@ catalogo/
 referencias/
   jogos-de-referencia.md   <- como os jogos de referência foram feitos
   itch-io.md               <- jogos, ferramentas e mecânicas do itch.io
+  forager.md               <- referência técnica e de design do Forager
 ```
 
 Mantido pelo Ginzu com o Labubu. Contagem e categorias conferidas em 20/12/2026.
