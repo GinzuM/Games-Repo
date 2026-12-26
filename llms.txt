@@ -10,6 +10,9 @@
 - [Jogos de referência](referencias/jogos-de-referencia.md): como foram feitos P.I.T.T., Messenger, Hop.Earth, Witch Hat, MUGEN, Krunker, GeoFS, Eaglercraft
 - [itch.io](referencias/itch-io.md): jogos mais votados, ferramentas por tipo, mecânicas recomendadas, publicação
 - [Forager](referencias/forager.md): referência técnica e de design do jogo favorito do Ginzu — idle ativo, comprar terra, automação, juice
+- [Megabonk](referencias/megabonk.md): Vampire Survivors em 3D — movimento como mecânica, upgrade com raridade, quests como desbloqueio
+- [Cookie Clicker](referencias/cookie-clicker.md): o pai do idle — curva de preço +15%, prestige, golden cookies, números gigantes
+- [Hydroneer](referencias/hydroneer.md): mineração física e automação movida a água — trabalho braçal que vira fábrica
 
 ## Categorias
 - [Backend, hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md): 398 repositórios

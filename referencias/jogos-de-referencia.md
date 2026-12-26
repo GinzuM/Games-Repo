@@ -78,3 +78,12 @@ Fonte indicada pelo Ginzu em 20/12/2026: o perfil Weboteca Descobertas Digitais 
 
 ### Lição comum
 Quase tudo aqui vence por fricção zero: abrir o link e já estar jogando ou resolvendo. Sem instalar, sem conta, sem tutorial longo. É o padrão que os nossos jogos e sites devem mirar.
+
+## 8. Referências dedicadas (arquivo próprio)
+
+Jogos que o Ginzu pediu como referência técnica e de design, cada um com análise completa no seu arquivo:
+
+- **Forager** — [`forager.md`](forager.md): idle que não fica idle, comprar terra como conteúdo, automação como recompensa, juice em tudo. Jogo favorito do Ginzu.
+- **Megabonk** — [`megabonk.md`](megabonk.md): Vampire Survivors em 3D, movimento como mecânica principal, upgrade aleatório com raridade, 240 quests como sistema de desbloqueio.
+- **Cookie Clicker** — [`cookie-clicker.md`](cookie-clicker.md): o pai do idle/incremental, curva de preço +15%, prestige que converte progresso, golden cookies, números com nome.
+- **Hydroneer** — [`hydroneer.md`](hydroneer.md): mineração física sem inventário, trabalho braçal que vira fábrica movida a água, pressão e qualidade como puzzle de infraestrutura.

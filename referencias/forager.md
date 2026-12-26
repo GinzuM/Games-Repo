@@ -52,3 +52,9 @@ Forager (HopFrog, Mariano Cavallero, GameMaker Studio, 2019) é um idle que voc�
 - Combate e IA simples; dungeons rasas.
 - Som repetitivo em massa pode irritar; variar pitch e limitar simultâneos.
 - Loading/soft-lock em menus nas versões de console: testar telas pesadas no aparelho real.
+
+## Fontes
+
+- Entrevista com o criador (Game Developer): https://www.gamedeveloper.com/design/when-grinding-is-fun-i-forager-i-s-compelling-approach-to-idle-game-design
+- GameMaker Awards 2020: https://gamemaker.io/en/blog/forager-wins-best-game-award
+- Visão geral: https://www.wikiwand.com/en/articles/Forager_(video_game)
