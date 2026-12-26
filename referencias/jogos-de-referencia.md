@@ -88,3 +88,5 @@ Jogos que o Ginzu pediu como referência técnica e de design, cada um com anál
 - **Cookie Clicker** — [`cookie-clicker.md`](cookie-clicker.md): o pai do idle/incremental, curva de preço +15%, prestige que converte progresso, golden cookies, números com nome.
 - **Hydroneer** — [`hydroneer.md`](hydroneer.md): mineração física sem inventário, trabalho braçal que vira fábrica movida a água, pressão e qualidade como puzzle de infraestrutura.
 - **Vampire Survivors** — [`vampire-survivors.md`](vampire-survivors.md): o pai do bullet heaven, um verbo só (mover), escolha de 3 pausando o jogo, evolução arma+passiva, relógio de 30 min e meta em camadas.
+- **Slay the Spire** — [`slay-the-spire.md`](slay-the-spire.md): o pai do roguelike deckbuilder, intenção do inimigo visível com número exato, mapa de nós como aposta, relíquias, remover carta como compra mais forte, ascensões e balanceamento por dados.
+- **Inscryption** — [`inscryption.md`](inscryption.md): deckbuilder de horror, sacrifício como custo, sigilos como ícone combinável, anfitrião com personalidade, três atos que reescrevem a regra, found footage e ARG.
