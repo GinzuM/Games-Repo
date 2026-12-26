@@ -14,6 +14,7 @@
 - [Cookie Clicker](referencias/cookie-clicker.md): o pai do idle — curva de preço +15%, prestige, golden cookies, números gigantes
 - [Hydroneer](referencias/hydroneer.md): mineração física e automação movida a água — trabalho braçal que vira fábrica
 - [Vampire Survivors](referencias/vampire-survivors.md): o pai do bullet heaven — um verbo só, escolha de 3, evolução arma+passiva, meta em camadas, nasceu em Phaser no navegador
+- [Sites de ferramentas: iLovePDF e Convertio](ferramentas/sites-de-ferramentas-ilovepdf-convertio.md): uma página por tarefa, SEO programático, fluxo de 3 passos, freemium pelo custo, API/B2B e conversão no navegador com WASM
 
 ## Categorias
 - [Backend, hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md): 398 repositórios

@@ -9,6 +9,7 @@ São **2.827 repositórios verificados em 29 categorias**, mais jogos e sites de
 1. **Comece pelas stacks** em [`catalogo/repertorio-completo.md`](catalogo/repertorio-completo.md): são 22 receitas prontas por objetivo (jogo web 2D/3D, PS1/low-poly, pixel art, RPG em Python, console antigo/homebrew, backend seguro, mapas, Pix, frontend, UX/UI, interface gráfica, DevOps, plataforma pronta, jogo de luta estilo MUGEN e mais).
 2. **Precisa de uma peça específica?** Abra a categoria dela na tabela abaixo, ou busque em [`catalogo/repositorios.json`](catalogo/repositorios.json) (dados estruturados: nome, link, estrelas, linguagem, categoria e pra que serve, em português).
 3. **Quer inspiração de mecânica?** [`referencias/jogos-de-referencia.md`](referencias/jogos-de-referencia.md) analisa como foram feitos Project P.I.T.T., Messenger, Hop.Earth, Witch Hat Atelier em Rust, os clássicos MUGEN e jogos de navegador como Krunker, GeoFS e Eaglercraft. [`referencias/itch-io.md`](referencias/itch-io.md) traz os jogos mais votados, as ferramentas por tipo e as mecânicas mais recomendadas do itch.io. [`referencias/forager.md`](referencias/forager.md) é a referência técnica e de design do Forager, jogo favorito do Ginzu: idle que não fica idle, comprar terra como conteúdo, automação como recompensa e juice em tudo. No mesmo padrão: [`referencias/megabonk.md`](referencias/megabonk.md) (Vampire Survivors em 3D, movimento como mecânica, quests como desbloqueio), [`referencias/cookie-clicker.md`](referencias/cookie-clicker.md) (o pai do idle: curva de preço, prestige, golden cookies), [`referencias/hydroneer.md`](referencias/hydroneer.md) (mineração física e automação movida a água) e [`referencias/vampire-survivors.md`](referencias/vampire-survivors.md) (o pai do bullet heaven: um verbo só, evolução arma+passiva, meta em camadas).
+4. **Quer fazer site de ferramenta utilitária?** [`ferramentas/sites-de-ferramentas-ilovepdf-convertio.md`](ferramentas/sites-de-ferramentas-ilovepdf-convertio.md) analisa iLovePDF e Convertio: uma página por tarefa, SEO programático, fluxo de 3 passos, freemium pelo custo e a brecha de processar no navegador com WASM.
 
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
@@ -72,6 +73,8 @@ referencias/
   cookie-clicker.md        <- o pai do idle: preço, prestige, golden cookies
   hydroneer.md             <- mineração física e automação a água
   vampire-survivors.md     <- bullet heaven: auto-ataque, evolução, meta
+ferramentas/
+  sites-de-ferramentas-ilovepdf-convertio.md  <- iLovePDF/Convertio: SEO, UX, freemium
 ```
 
 Mantido pelo Ginzu com o Labubu. Contagem e categorias conferidas em 20/12/2026.
