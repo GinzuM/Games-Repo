@@ -13,6 +13,7 @@
 - [Megabonk](referencias/megabonk.md): Vampire Survivors em 3D — movimento como mecânica, upgrade com raridade, quests como desbloqueio
 - [Cookie Clicker](referencias/cookie-clicker.md): o pai do idle — curva de preço +15%, prestige, golden cookies, números gigantes
 - [Hydroneer](referencias/hydroneer.md): mineração física e automação movida a água — trabalho braçal que vira fábrica
+- [Vampire Survivors](referencias/vampire-survivors.md): o pai do bullet heaven — um verbo só, escolha de 3, evolução arma+passiva, meta em camadas, nasceu em Phaser no navegador
 
 ## Categorias
 - [Backend, hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md): 398 repositórios

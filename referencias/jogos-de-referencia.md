@@ -87,3 +87,4 @@ Jogos que o Ginzu pediu como referência técnica e de design, cada um com anál
 - **Megabonk** — [`megabonk.md`](megabonk.md): Vampire Survivors em 3D, movimento como mecânica principal, upgrade aleatório com raridade, 240 quests como sistema de desbloqueio.
 - **Cookie Clicker** — [`cookie-clicker.md`](cookie-clicker.md): o pai do idle/incremental, curva de preço +15%, prestige que converte progresso, golden cookies, números com nome.
 - **Hydroneer** — [`hydroneer.md`](hydroneer.md): mineração física sem inventário, trabalho braçal que vira fábrica movida a água, pressão e qualidade como puzzle de infraestrutura.
+- **Vampire Survivors** — [`vampire-survivors.md`](vampire-survivors.md): o pai do bullet heaven, um verbo só (mover), escolha de 3 pausando o jogo, evolução arma+passiva, relógio de 30 min e meta em camadas.
