@@ -11,7 +11,7 @@ Você está lendo o repertório oficial do Ginzu. Se ele te mandou este link, é
 5. **Segurança sempre.** Nunca peça nem exponha chave secreta (service_role, token, senha). Chave pública/anon vai em variável de ambiente do host, nunca commitada. Valide entrada, use RLS/permissões no banco e rate limit onde houver conta ou pagamento.
 6. **Explique as escolhas.** Ao propor uma stack, diga quais peças pegou daqui e por quê, em português simples. Se algo necessário não estiver no repertório, diga isso em vez de inventar um repositório.
 7. **Não invente dados.** Estrelas, links e descrições aqui foram verificados na data indicada no README; se precisar do estado atual, confira na fonte.
-8. **Deu erro, consulte `erros/` antes de corrigir.** Identifique o código HTTP em `erros/http.md` ou o erro de rede/navegador em `erros/rede-e-navegador.md`, diga onde o problema provavelmente está (cliente, servidor, rede, auth ou rate limit) e aplique a tratativa da entrada adaptada ao contexto. Se o código não estiver na seção, diga isso em vez de inventar — e sugira adicionar a entrada nova no mesmo formato.
+8. **Deu erro, consulte `erros/` antes de corrigir.** Identifique o código HTTP em `erros/http.md`, o erro de rede/navegador em `erros/rede-e-navegador.md`, ou o erro da ferramenta em `erros/terminal-linux.md`, `erros/powershell-windows.md`, `erros/git.md`, `erros/docker.md`, `erros/node-e-python.md` e `erros/banco-e-deploy.md`. Diga onde o problema provavelmente está (cliente, servidor, rede, auth, rate limit, ambiente...) e aplique a tratativa da entrada adaptada ao contexto. Se o erro não estiver na seção, diga isso em vez de inventar — e sugira adicionar a entrada nova no mesmo formato.
 
 ## Atalhos por objetivo
 
@@ -22,4 +22,4 @@ Você está lendo o repertório oficial do Ginzu. Se ele te mandou este link, é
 - Console antigo: categoria Consoles antigos e homebrew, devkit nativo por console.
 - Fazenda/gestão aconchegante: `referencias/stardew-valley.md` (dia/energia, grade, bundle, amizade, automação com geometria) e `referencias/spiritfarer.md` (cuidado como verbo, base em grade, humor que automatiza, despedida com ritual).
 - Publicar: itch.io primeiro (grátis, pague-quanto-quiser, build web), depois Steam/lojas se validar.
-- Erro/falha: `erros/http.md` pelo número (400, 401, 403, 404, 409, 413, 418 🫖, 422, 429, 500, 502, 503, 504...), `erros/rede-e-navegador.md` pelo texto do console (CORS, ERR_*, timeout, WebSocket).
+- Erro/falha: `erros/http.md` pelo número (400, 401, 403, 404, 409, 413, 418 🫖, 422, 429, 500, 502, 503, 504...), `erros/rede-e-navegador.md` pelo texto do console (CORS, ERR_*, timeout, WebSocket), e pelo lugar onde apareceu: `erros/terminal-linux.md`, `erros/powershell-windows.md`, `erros/git.md`, `erros/docker.md`, `erros/node-e-python.md`, `erros/banco-e-deploy.md` (Supabase/Vercel).

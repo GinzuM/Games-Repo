@@ -5,8 +5,9 @@ Deu erro? Não chuta. Busca o código aqui, entende **onde** o problema provavel
 ## Como buscar
 
 1. **Viu um número (400, 404, 500...)?** É código HTTP. Abra [`http.md`](http.md) e use Ctrl+F / buscar na página pelo número, ex.: `429`. Cada código tem entrada própria com âncora, então dá pra linkar direto: `http.md#429--too-many-requests-muitas-requisições`.
-2. **Viu um texto estranho no console** (`ERR_CONNECTION_REFUSED`, erro de CORS, `Failed to fetch`, WebSocket fechando)? Abra [`rede-e-navegador.md`](rede-e-navegador.md) e busque pelo texto.
-3. **Não sabe nem o código?** Abra o DevTools do navegador (F12) → aba **Network/Rede** → repete a ação → clica na requisição vermelha. O status aparece ali. No console, erro de JavaScript com `fetch` quase sempre é CORS ou rede, não HTTP.
+2. **Viu um texto estranho no console do navegador** (`ERR_CONNECTION_REFUSED`, erro de CORS, `Failed to fetch`, WebSocket fechando)? Abra [`rede-e-navegador.md`](rede-e-navegador.md) e busque pelo texto.
+3. **Erro no terminal ou na ferramenta?** Vá pelo lugar onde ele apareceu: [`terminal-linux.md`](terminal-linux.md), [`powershell-windows.md`](powershell-windows.md), [`git.md`](git.md), [`docker.md`](docker.md), [`node-e-python.md`](node-e-python.md) ou [`banco-e-deploy.md`](banco-e-deploy.md) (Postgres/Supabase e Vercel). Busque pelo texto exato do erro.
+4. **Não sabe nem o código?** Abra o DevTools do navegador (F12) → aba **Network/Rede** → repete a ação → clica na requisição vermelha. O status aparece ali. No console, erro de JavaScript com `fetch` quase sempre é CORS ou rede, não HTTP.
 
 ## Como ler cada entrada
 
@@ -32,6 +33,12 @@ Exceção famosa: **418 I'm a teapot** 🫖 — não é erro de verdade, é piad
 
 - [`http.md`](http.md) — códigos HTTP comuns (2xx que confundem, 3xx, 4xx, 5xx e o 418), buscáveis por número.
 - [`rede-e-navegador.md`](rede-e-navegador.md) — erros que não são HTTP mas aparecem junto: CORS, `ERR_*` do Chrome, timeout, mixed content e códigos de fechamento de WebSocket.
+- [`terminal-linux.md`](terminal-linux.md) — exit codes, permission denied, command not found, porta em uso, disco cheio, zumbi, sinais, sudo, PATH, CRLF, `+x`.
+- [`powershell-windows.md`](powershell-windows.md) — execution policy, cmdlet não reconhecido, caminho longo, arquivo em uso, porta em uso, variáveis de ambiente e a sintaxe que morde quem vem do bash.
+- [`git.md`](git.md) — merge conflict, detached HEAD, push rejeitado, autenticação, CRLF, arquivo grande e `.gitignore` que não pega.
+- [`docker.md`](docker.md) — daemon parado, porta alocada, container saindo, volume/permissão, imagem não encontrada, buildx faltando e compose recusando variável vazia.
+- [`node-e-python.md`](node-e-python.md) — MODULE_NOT_FOUND, npm ERESOLVE, versão de Node (nvm), ModuleNotFoundError, pip/venv, indentação e encoding.
+- [`banco-e-deploy.md`](banco-e-deploy.md) — Postgres/Supabase (senha/DSN, RLS, conexão recusada, pool esgotado) e Vercel (build falhou, env var faltando, timeout de função, limite de uso).
 
 ## Pra IA consultando isto
 

@@ -23,6 +23,12 @@
 - [Códigos de erro](erros/README.md): seção reservada pra consultar falha por código — como buscar e como ler cada entrada
 - [Códigos HTTP](erros/http.md): 2xx/3xx que confundem, 4xx, 5xx e o 418 I'm a teapot, buscáveis por número, com onde está o erro e tratativa quase pronta
 - [Erros de rede e navegador](erros/rede-e-navegador.md): CORS, Failed to fetch, ERR_CONNECTION_REFUSED, ERR_NAME_NOT_RESOLVED, timeout, mixed content e códigos de fechamento de WebSocket
+- [Erros de terminal Linux](erros/terminal-linux.md): exit codes, permission denied, command not found, EADDRINUSE, disco cheio, processo zumbi, sinais, sudo, PATH, CRLF vs LF, +x
+- [Erros de PowerShell e Windows](erros/powershell-windows.md): execution policy, cmdlet não reconhecido, caminho longo, arquivo em uso, porta em uso (netstat), variáveis de ambiente, sintaxe vs bash
+- [Erros de Git](erros/git.md): merge conflict, detached HEAD, push rejeitado non-fast-forward, autenticação, CRLF, arquivo grande, .gitignore não pegando
+- [Erros de Docker](erros/docker.md): daemon não rodando, porta já alocada, container saindo com exit code, volume/permissão, imagem não encontrada, buildx faltando, compose recusando variável vazia
+- [Erros de Node e Python](erros/node-e-python.md): MODULE_NOT_FOUND, npm ERESOLVE, versão errada de Node (nvm), ModuleNotFoundError, pip/venv, IndentationError, encoding
+- [Erros de banco e deploy](erros/banco-e-deploy.md): Postgres/Supabase (senha/DSN, RLS negando, conexão recusada, pool esgotado) e Vercel (build falhou, env var faltando, timeout de função, limite de uso)
 
 ## Categorias
 - [Backend, hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md): 398 repositórios
