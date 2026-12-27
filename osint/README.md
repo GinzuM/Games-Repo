@@ -15,6 +15,7 @@ OSINT é juntar informação que **já é pública** — registro de domínio, c
 - [`ip-e-rede.md`](ip-e-rede.md) — investigar um IP suspeito: IPinfo CLI, AbuseIPDB, Shodan, Censys, VirusTotal, urlscan.io, whois/RDAP. É o arquivo do dia a dia de quem cuida de rede/ISP e lê log.
 - [`dominios-e-sites.md`](dominios-e-sites.md) — investigar um domínio/site: WHOIS/RDAP, DNS, crt.sh (certificados), DNSDumpster, Wayback Machine.
 - [`usuarios-e-vazamentos.md`](usuarios-e-vazamentos.md) — checar **o seu** e-mail/senha e o domínio da sua empresa em vazamentos: Have I Been Pwned e afins, com os limites éticos bem marcados.
+- [`sites-e-ferramentas-online.md`](sites-e-ferramentas-online.md) — catálogo amplo de sites **online e grátis** por pergunta de partida ("tenho um IP", "tenho um domínio", "tenho uma foto", "tenho um CNPJ"...), com limite do grátis, o que cada um não prova e marcação blue × red autorizado.
 
 ## Fluxo rápido: "esse IP no log é problema?"
 

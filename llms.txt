@@ -38,6 +38,7 @@
 - [OSINT de IP e rede](osint/ip-e-rede.md): IPinfo CLI (scoop/brew/PPA), AbuseIPDB, Shodan, Censys, VirusTotal, urlscan.io, whois/RDAP; geolocalização de IP é aproximada, CGNAT/provedor regional desloca a coordenada e bloquear IP compartilhado pode derrubar inocente
 - [OSINT de domínios e sites](osint/dominios-e-sites.md): WHOIS/RDAP, DNS (A/MX/SPF/DKIM/DMARC), crt.sh pra certificado e subdomínio esquecido, DNSDumpster, Wayback Machine, fluxo anti-phishing
 - [Usuários e vazamentos](osint/usuarios-e-vazamentos.md): Have I Been Pwned e Pwned Passwords só pro seu e-mail/senha/domínio da empresa, com limites éticos claros
+- [Sites e ferramentas OSINT online e grátis](osint/sites-e-ferramentas-online.md): catálogo por pergunta de partida (IP, ASN/BGP, domínio, certificado/TLS, link suspeito, e-mail, arquivo/hash, foto/EXIF, localização/mapa/satélite, avião/navio, username, vazamento, CNPJ, histórico de site, CyberChef/dork), limite do grátis, o que não prova, blue × red autorizado
 
 ## Categorias
 - [Backend, hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md): 398 repositórios
