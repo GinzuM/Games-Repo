@@ -1,0 +1,172 @@
+# Stardew Valley — referência técnica e de design
+
+> Referência pedida pelo Ginzu em 2026-12-27 ("documentar bem com tudo que achar sobre mecânicas"). Análise a partir de fontes públicas (entrevistas do Eric Barone, wiki e análises de sistemas); nada aqui é cópia de arte, texto ou assets do jogo. É a referência-mãe do visual que o Reino Minado adotou em 27/12/2026: grade reta, verde quente, cerquinha de madeira, terra sob construção, camponês de chapéu de palha.
+
+## O jogo em uma frase
+
+Stardew Valley (ConcernedApe, Eric Barone solo, 2016) é o simulador de fazenda e vida no interior que pegou a fórmula de Harvest Moon e tirou o relógio da garganta: você herda uma fazenda, planta, cria animal, pesca, minera, faz amizade com a cidade e restaura o Centro Comunitário — sem prazo, sem game over, no seu ritmo, mas com um dia tão bem desenhado que "só mais um dia" vira madrugada.
+
+## Pilar de design
+
+- **Sem pressa, mas com relógio**: diferente dos Harvest Moon antigos, que podiam acabar depois de dois anos, Stardew é aberto — Barone quis que ninguém se sentisse apressado. A pressão não vem de um fim, vem do dia: energia e hora limitadas transformam cada dia numa decisão de alocação ("hoje eu planto, pesco ou desço a mina?").
+- **Sistemas que se alimentam**: nenhum sistema sozinho é genial — agricultura é simples, combate é básico, pesca é um minigame. O gênio é a integração: pescar rende peixe pra cozinhar, cozinhar dá buff pra minerar, minerar dá minério pra melhorar ferramenta, ferramenta melhor expande a fazenda. Tudo que você faz destrava ou barateia outra coisa.
+- **Progresso que aposenta trabalho manual**: regar na mão → sprinkler; andar a pé → cavalo, carrinho de mina, obelisco; colher um por um → Junimo Hut. A recompensa do grind é parar de fazer o grind — mesma lição do Hydroneer e do Forager.
+- **Metas em camadas, sempre uma visível**: bundle do Centro, coração do vizinho, nível da habilidade, andar da mina, festival da estação. Nunca falta um "só mais um", e quase toda meta é escolhida pelo jogador, não imposta.
+- **Aconchego como sistema**: cor quente, música calma, NPC com rotina e aniversário, chuva que rega a plantação. O jogo vende pertencimento a um lugar, não vitória.
+
+## O relógio: dia, estação, ano
+
+- **Dia de 20 horas**: acorda às 6h, desmaia às 2h. O relógio anda em passos de 10 minutos; 1 minuto de jogo ≈ 0,7 segundo real, então o dia cheio dura uns 14 minutos reais (18 na Skull Cavern, onde o tempo anda mais devagar). É a unidade perfeita de sessão: um dia cabe num intervalo, e dormir salva e processa o mundo.
+- **Estação de 28 dias, ano de 112**: primavera, verão, outono e inverno mudam plantação, peixe, coleta, festival e visual. A estação é um prazo suave: semente de 12 dias plantada no dia 24 morre na virada. Planejar o calendário é metade do jogo.
+- **Dormir é o motor**: venda da caixa de remessa, crescimento, produto de animal, carta no correio, nível de habilidade e recompensa de bundle só acontecem na transição da noite. Dormir cedo demais desperdiça dia; dormir depois da meia-noite corta a energia do dia seguinte (uns 75% acordando se dormir à 1h, 50% perto das 2h).
+- **Clima e sorte diária**: chuva rega tudo e muda peixe; sorte do dia (TV) afeta drop, baú de pesca e escada na mina. Variável barata que muda o plano do dia sem punir.
+
+## Energia: o segundo relógio
+
+- Começa com **270 de energia**; ferramenta gasta por uso (base 2, menos 0,1 por nível da habilidade; arremesso de pesca custa 8). Comer restaura; cozinhar existe pra isso e pros buffs, não pra lucrar — Barone desenhou a culinária deliberadamente não-lucrativa, pagando em bônus de exploração.
+- Zerar energia = exaustão (anda devagar, ferramenta lenta); insistir até -15 = desmaio e perda de dinheiro. **Stardrop** aumenta o teto permanentemente em +34 (são 7 no jogo): a única forma de a barra crescer, então cada um é um troféu.
+- Lição: dois recursos de tempo (hora e energia) criam decisões diferentes — hora limita distância e loja aberta, energia limita trabalho. Comida vira ponte entre os dois.
+
+## Grade de tiles e posicionamento
+
+- Tudo mora numa grade reta horizontal/vertical, vista de cima com leve inclinação: tile arado, plantação, cerca, caminho, máquina, prédio com pegada fixa. É a grade que o Reino Minado copiou na direção A — legível, planejável, e bonita com terra marrom sob construção e cerca de madeira na fronteira.
+- **Posicionamento é decisão**: sprinkler cobre geometria fixa (ver abaixo), espantalho protege raio, colmeia precisa de flor por perto, máquina perto da plantação economiza passo. Layout da fazenda é um quebra-cabeça que o jogador redesenha o jogo inteiro.
+- **Tipos de fazenda** mudam a grade inicial (padrão, rio, floresta, colina, selva, praia, Meadowlands, Four Corners pra co-op): cada mapa favorece uma habilidade. Escolha inicial barata que muda a run inteira — igual a personagem de deckbuilder.
+
+## Agricultura
+
+- **Ciclo**: arar → plantar semente da estação → regar todo dia (chuva e sprinkler substituem) → colher depois de X noites; cultura que rebrota (morango, mirtilo, cranberry) paga várias colheitas por plantio. Morre na virada de estação se não for da nova.
+- **Qualidade**: rolada na colheita, não no plantio. Normal/prata/ouro/irídio multiplicam o preço por 1× / 1,25× / 1,5× / 2×. A chance de ouro é `0,2 × (nível/10) + 0,2 × fertilizante × (nível+2)/12 + 0,01`, prata é o dobro disso (teto 75%), irídio só com fertilizante deluxe, que também garante prata como piso. Curva rasa de propósito: no nível 10 sem fertilizante o multiplicador médio é ~1,19×; com deluxe, ~1,67×.
+- **Fertilizante** é escolha por tile: qualidade (prata/ouro), velocidade (Speed-Gro corta dias da fase) ou retenção de água. Um por tile, aplicado antes de brotar (qualidade) — decisão de planejamento, não de reflexo.
+- **Sprinkler aposenta o regador**: básico (Agricultura 2) rega os 4 vizinhos ortogonais, qualidade (6) os 8 ao redor, irídio (9) o bloco 5×5 de 24 tiles. A progressão triplica a cobertura duas vezes e é o que decide o tamanho de fazenda que um jogador aguenta. Bico de pressão expande cada um em um anel.
+- **Corvo e espantalho**: sem espantalho, corvos comem plantação (chance cresce com o tamanho do campo); espantalho cobre 249 tiles. Defesa passiva com geometria — primo do quartel protegendo a fazenda no Reino Minado.
+- **Árvore frutífera**: 28 dias pra crescer, precisa dos 8 tiles ao redor livres, produz 1 fruta/dia na estação dela (estufa ignora estação). Investimento lento que pede planejamento de espaço desde cedo.
+
+## Pecuária
+
+- Galinheiro e celeiro em 3 tamanhos; animal comprado na Marnie, precisa de feno (capim cortado ou comprado) e carinho diário. Galinha 800g bota ovo diário; vaca 1.500g dá leite diário; cabra a cada 2 dias; ovelha lã a cada 3 (2 com amizade alta, diário com profissão Shepherd); porco 16.000g fuça trufa fora de casa (nunca no inverno); coelho dá lã e chance de pé de coelho.
+- **Amizade (0–1000, 5 corações) e humor (0–255)** decidem produto: acariciar +15/dia, capim fresco zera o humor no máximo, humor baixo pode pular o produto da manhã. Amizade alta libera ovo/leite grande e qualidade ouro/irídio. Cuidar bem paga em número, não só em fofura.
+- **Automação tardia**: alimentador automático no prédio deluxe, coletor automático (Auto-Grabber) recolhe produto sozinho. De novo: o prêmio é aposentar a rotina.
+- Pet (gato/cachorro/tartaruga) é amizade pura: acariciar todo dia, sem produto — presença como recompensa.
+
+## Pesca: o minigame que virou referência
+
+- Arremessa, espera morder, e abre a barra vertical: segurar sobe a faixa verde, soltar desce, com inércia; peixe dentro da faixa enche o medidor, fora esvazia. Cada peixe tem dificuldade (5 a 110) e comportamento de movimento (suave, misto, afundador, flutuante, dardo).
+- **A barra cresce com o nível**: canal de 568px, faixa de 96px no nível 0, +8px por nível, 176px no nível 10; isca, anzol de cortiça e comida empurram até metade do canal. Dificuldade que diminui porque você ficou melhor no sistema, não só na mão.
+- **Perfect** (peixe nunca sai da faixa): XP ×2,4 e sobe prata→ouro, ouro→irídio. **Baú de tesouro** aparece em ~15% das pescarias: manter a faixa sobre ele coleta, mas perder o peixe perde o baú — risco opcional dentro do minigame.
+- Distância da margem melhora qualidade; estação, clima, hora e local mudam o cardápio de peixes; lendários são chefes de pesca com nível mínimo. Armadilha de caranguejo (crab pot) é a versão passiva: isca hoje, coleta amanhã.
+
+## Mineração e combate
+
+- **Minas de 120 andares** em estratos (terra, gelo, lava), elevador a cada 5 andares como checkpoint, escada escondida quebrando pedra. Andar 100 dá Stardrop, 120 dá a Skull Key. Depois: Skull Cavern sem fundo (poço que cai vários andares, irídio, perigo real) e Volcano Dungeon na Ilha Gengibre.
+- **Picareta por tier** decide quantas pancadas cada pedra aguenta: cobre, aço, ouro, irídio — o upgrade de ferramenta é sentido na mão, não só no número.
+- **Combate simples e legível**: espada/clava/adaga com ataque especial, anel, bota, comida de buff. Monstro dropa essência, item de bundle e loot raro. Não é o coração do jogo; é o tempero que faz a mina ser aventura e não planilha.
+- Desmaiar na mina custa itens e dinheiro; voltar é sempre possível. Punição presente, nunca destruidora.
+
+## Coleta e forrageamento
+
+- Item de chão por estação (raiz-forte, uva, amora, azevinho...), cogumelo, concha na praia, fruta de arbusto em semana certa. Coleta sobe de nível cortando árvore também; profissão Botanist faz tudo sair irídio, Gatherer dobra a chance.
+- **Árvore e madeira**: machado por tier, toco de madeira dura (hardwood) como gargalo clássico, torneira (tapper) em árvore produz xarope/resina/alcatrão com timer — renda passiva de posicionamento.
+- Coleta é a renda do dia 1 e o enchimento de bundle: o sistema que ensina o mapa andando.
+
+## Amizade, presentes e eventos
+
+- **Coração = 250 pontos**, escala de 10 (14 pro cônjuge). Conversar +20/dia, até 2 presentes por semana, gosto em 5 faixas (ama/gosta/neutro/não gosta/odeia: +80/+45/+20/−20/−40), **aniversário multiplica presente por 8**. Decai 2 pontos/dia sem conversar (até o teto do coração atual).
+- **Evento de coração**: cena roteirizada em limiares (2, 4, 6, 8, 10 corações), com escolha de diálogo que soma ou tira ponto. Amizade paga em receita, presente no correio, ajuda na fazenda e história — não só em número.
+- **Rotina de NPC**: cada morador tem horário, lugar por dia da semana, estação e clima. A cidade parece viva porque é uma tabela de horários bem escrita. Festival no calendário (12 por ano) quebra a rotina com minigame e loja especial.
+- Casamento e filho são opcionais e quase sem mecânica pesada: presença e ajuda ocasional. O jogo não pune quem ignora a cidade inteira.
+
+## Centro Comunitário vs Joja: a meta-mestra
+
+- **Bundles**: 30 pacotes em 6 salas (coleta, despensa, aquário, caldeira, quadro de avisos, cofre), cada um pedindo um conjunto de itens de sistemas diferentes. Completar sala restaura infraestrutura da cidade: ponte da pedreira, estufa, carrinhos de mina, ônibus pro deserto. É uma lista de compras que obriga a jogar todos os sistemas um pouco — o tutorial disfarçado de objetivo.
+- **Joja**: pagar dinheiro em vez de coletar. Mesmas recompensas, sem bundle, ao custo de virar o vilão corporativo da história. A escolha é moral e de estilo de jogo: coletar com calma ou farmar dinheiro e comprar o atalho.
+- Depois do Centro vem o **Missing Bundle** e a Ilha Gengibre (1.5), e a avaliação do avô no ano 3 como "nota" opcional. Sempre há uma próxima camada, nenhuma obrigatória.
+
+## Habilidades e profissões
+
+- **5 habilidades** (Agricultura, Mineração, Coleta, Pesca, Combate), nível 0–10, mesma curva de XP pra todas: 100, 380, 770, 1.300, 2.150, 3.300, 4.800, 6.900, 10.000, 15.000. Nível sobe na hora, mas receita e profissão só destravam ao dormir — a noite é a tela de level-up.
+- **Profissão no 5 e no 10**: escolha binária que ramifica (Tiller → Artisan +40% em produto artesanal, ou Agriculturist +10% velocidade de crescimento; Fisher → Angler; Miner → Prospector...). 30 profissões, 10 ativas por save. Dá pra trocar pagando 10.000g na Estátua da Incerteza: compromisso com saída cara, não prisão.
+- Cada nível também barateia a ferramenta da habilidade (−0,1 de energia por nível) e destrava receita no ritmo certo: espantalho no 1, sprinkler no 2, jarra de conserva no 4, sprinkler de qualidade no 6, barril no 8, sprinkler de irídio no 9. A árvore de desbloqueio é a curva de automação.
+- **Mastery (1.6)**: depois das 5 no 10, uma barra única de XP enche e destrava um poder grande por habilidade (foice de irídio, slot de trinket...). Meta de fim de jogo sem inflar número.
+
+## Crafting, cozinha e máquinas
+
+- Receita destrava por nível, amizade, TV (Queen of Sauce) e loja. Crafting é instantâneo e em qualquer lugar: fricção zero pra cerca, caminho, baú, máquina.
+- **Máquina reprecifica o insumo**: barril transforma fruta em vinho a 3× o preço base (vegetal vira suco a 2,25×), jarra de conserva paga 2× + 50g (melhor que barril pra insumo barato, pior pra caro), prensa de queijo, maionese, tear, fornalha, cristalizador que copia gema. A qualidade do insumo some na máquina — regra silenciosa que decide o que vender cru e o que processar.
+- Máquina roda em relógio próprio (minutos de máquina por hora), então vinho leva ~6,25 dias e envelhecer no porão (cask) multiplica de novo com tempo. Tempo vira ingrediente.
+- **Cozinha**: receita com buff temporário (velocidade, sorte, pesca, mineração). Comer é preparação pra expedição, não fonte de renda.
+
+## Economia e preços
+
+- Preço base por item, qualidade e profissão multiplicam por cima; venda na caixa à noite ou direto na loja. Semente é o investimento, estação é o prazo, máquina é a alavanca.
+- **Gargalos desenhados**: madeira dura, bateria, pé de coelho, irídio no começo. Cada gargalo aponta pra um sistema que o jogador ainda não explorou.
+- Loja com horário e dia fechado, carrinho viajante sexta/domingo com item raro e preço abusivo, Joja mais cara que Pierre. Economia com fricção social, não só tabela.
+- Dinheiro compra prédio, upgrade de casa/ferramenta, animal e atalho Joja — mas não compra coração, bundle (fora o cofre) nem nível. As moedas do jogo não se convertem todas entre si, e é isso que mantém todos os sistemas vivos.
+
+## Multiplayer e co-op
+
+- Co-op online e tela dividida local: até 8 jogadores no PC desde a 1.6 (4 nos consoles, exceto Switch 2). Cada um tem cabana, inventário, energia e amizade próprios; fazenda, dinheiro e Centro são compartilhados.
+- Profissão de um vale pra venda de todos (o jogo usa o melhor bônus entre os online), então especializar papéis funciona: um planta com Artisan, outro minera, outro pesca.
+- O dia só vira quando todos dormem; festival e evento sincronizam. Co-op é o mesmo jogo com mais mãos — a energia por jogador vira o recurso que escala.
+
+## Mods: SMAPI e content packs
+
+- Sem suporte oficial a mod no jogo base, a comunidade criou o **SMAPI** (Stardew Modding API, do Pathoschild): loader que injeta mods C# com API, reescreve mod pra compatibilidade entre plataformas, captura erro sem derrubar o jogo, avisa update e desativa mod incompatível antes de dar problema.
+- **Content pack** é o outro formato: JSON + imagem carregado por um framework (o principal é o Content Patcher), sem código. Dá pra trocar sprite, mapa, diálogo, item, NPC e até vila inteira (Stardew Valley Expanded, Ridgeside Village) só com dado. É a lição MUGEN de novo: conteúdo como dado editável vira ecossistema.
+- Mod é só no PC (Windows, macOS, Linux, Steam Deck); console e mobile ficam de fora. Em multiplayer, mod que muda o mundo compartilhado precisa estar em todos; mod só de tela é individual.
+
+## Como foi feito
+
+- **Eric Barone sozinho por ~5 anos**: código, pixel art (Paint.NET), música e som (Reason), diálogo e design. Começou pra melhorar como programador depois de não conseguir emprego na indústria; inspirou-se em Harvest Moon corrigindo o que frustrava nele.
+- **C# com XNA, depois MonoGame** (migração em 2021 pra longevidade). Engine leve, grade de tiles, dados em tabela: cultura, item, preço, loja e clima são arquivos de dados — a 1.6 moveu o resto do comportamento hardcoded pra dado, que é o que permite mod e balanceamento fino.
+- Atualizações gratuitas por anos (1.1 a 1.6) adicionando ilha, multiplayer, mapas, eventos e sistemas, sem DLC paga. O jogo virou plataforma porque o autor tratou update como conteúdo, não como produto.
+- Pixel art legível em tamanho pequeno, paleta quente por estação, silhueta clara de personagem e construção. O charme é cor e consistência, não detalhe — exatamente o alvo do Reino Minado.
+
+## O que o Reino Minado já pegou (27/12/2026)
+
+- Grade reta horizontal/vertical sem diagonal, verde quente de fazenda.
+- Cerquinha de madeira na fronteira do território descoberto.
+- Terra marrom sob construção, prédio com pegada legível no tile.
+- Camponês de chapéu de palha, soldado de elmo com pluma, sprites redesenhados em pixel art simples.
+- Interface de pedra, madeira e ouro (direção A) no mesmo espírito: material quente, botão levantado, custo em pílula.
+
+## O que mais dá pra pegar pros jogos do Ginzu
+
+- **Dia como unidade de sessão**: no Reino Minado, a run já é a sessão; em jogo futuro (BuddyPoke, fazendinha), dia de ~14 min com dormir processando o mundo é o molde pronto.
+- **Energia + hora como dois relógios**: limita trabalho e distância separadamente; comida/buff faz a ponte. Serve pra qualquer jogo de rotina.
+- **Bundle como meta que obriga variedade**: pacote pedindo item de sistemas diferentes é o melhor tutorial disfarçado que existe. No Reino Minado, conquista/pacote pedindo tesouro + construção + covil faria o mesmo.
+- **Qualidade com multiplicador simples** (1 / 1,25 / 1,5 / 2) e rolagem na colheita: emoção barata em qualquer coleta, sem inventar sistema novo.
+- **Automação com geometria** (sprinkler 4/8/24): cobertura fixa legível no tile transforma upgrade em decisão de layout. Vale pra torre, fazenda, moinho e área de efeito do Reino Minado.
+- **Máquina que reprecifica** (vinho 3×, conserva 2×+50): fórmula fixa por máquina cria conta de cabeça interessante sem mercado dinâmico.
+- **Amizade com gosto, aniversário ×8 e evento em limiar**: molde completo pra NPC do BuddyPoke ou de qualquer jogo social — presente certo vale mais que presente caro.
+- **Profissão binária no 5 e no 10, com respec caro**: especialização legível, compromisso sem prisão. É a Pesquisa do Reino Minado em miniatura.
+- **Content pack como dado**: item, NPC e mapa em JSON editável é o caminho de modding mais barato pra jogo web — comunidade cria sem tocar no código.
+- **Sem game over, com avaliação opcional**: nota do avô em vez de derrota. Pra jogo aconchegante, medir sem punir retém mais.
+
+## Cuidados (o que as críticas apontam)
+
+- **Começo lento e repetitivo**: regar na mão todo dia cansa antes do primeiro sprinkler; quem não conhece o jogo pode largar na primeira estação.
+- **Wiki-dependência**: gosto de presente, bundle de estação e peixe lendário são quase impossíveis sem consultar fora; o jogo esconde informação que ele mesmo exige.
+- **Economia quebra no fim**: vinho de fruta antiga e porco de trufa geram dinheiro infinito e esvaziam os outros sistemas — o snowball que o Reino Minado está tentando evitar com teto e saturação.
+- **Combate raso** pra quem vem de action RPG; a mina é tempero, não prato.
+- **Multiplayer com fricção**: todos precisam dormir juntos, e mod de mundo exige instalação igual em todo mundo.
+
+## Relação com as outras referências
+
+- **Forager**: nasceu inspirado em Stardew (e Zelda e Minecraft); pegou comprar terra e automação e tirou o relógio.
+- **Spiritfarer**: a Thunder Lotus cita Stardew entre as inspirações de gestão aconchegante; trocou fazenda por barco e colheita por despedida.
+- **Hydroneer**: a mesma escada de aposentar trabalho manual, em primeira pessoa e com física.
+- **Reino Minado**: grade, cerca, terra sob construção e paleta vieram daqui; a economia apertada é a correção do fim de jogo quebrado daqui.
+
+## Fontes
+
+- Desenvolvimento solo, MonoGame e filosofia sem pressa: https://www.syfy.com/syfy-wire/stardew-valley-anniversary-creator-playtime-mod-updates
+- Relógio, estações, bundles e festivais em números: https://teemo.dev/game-design/stardew-valley/systems/calendar-festivals-bundles-and-quests-reference/
+- Agricultura, qualidade, fertilizante, sprinkler e máquinas: https://teemo.dev/game-design/stardew-valley/systems/farming-system/
+- Regras de crescimento e rolagem de qualidade: https://teemo.dev/game-design/stardew-valley/systems/crop-growth-and-harvest-rules/
+- Habilidades, profissões e mastery: https://teemo.dev/game-design/stardew-valley/systems/skills-professions-and-mastery/
+- Progressão, XP e portões estruturais: https://teemo.dev/game-design/stardew-valley/systems/progression-systems/
+- Pesca: barra, perfect e baú: https://playerecho.com/stardew-valley/fishing-guide
+- Pecuária, amizade e humor animal: https://gamegeeks.net/games/stardew-valley/wiki/animals/
+- Amizade, presente e coração: https://stardewtool.com/guides/stardew-valley-beginners-guide
+- SMAPI e content packs: https://modreview.net/stardew-valley-mods/

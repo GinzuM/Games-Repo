@@ -20,5 +20,6 @@ Você está lendo o repertório oficial do Ginzu. Se ele te mandou este link, é
 - Mundo com mapa real: OpenStreetMap + Cesium/MapLibre + tiles de elevação (ver Hop.Earth e GeoFS nas referências).
 - Jogo de luta personalizado: Ikemen GO, personagem como pacote de arquivos estilo MUGEN.
 - Console antigo: categoria Consoles antigos e homebrew, devkit nativo por console.
+- Fazenda/gestão aconchegante: `referencias/stardew-valley.md` (dia/energia, grade, bundle, amizade, automação com geometria) e `referencias/spiritfarer.md` (cuidado como verbo, base em grade, humor que automatiza, despedida com ritual).
 - Publicar: itch.io primeiro (grátis, pague-quanto-quiser, build web), depois Steam/lojas se validar.
 - Erro/falha: `erros/http.md` pelo número (400, 401, 403, 404, 409, 413, 418 🫖, 422, 429, 500, 502, 503, 504...), `erros/rede-e-navegador.md` pelo texto do console (CORS, ERR_*, timeout, WebSocket).
