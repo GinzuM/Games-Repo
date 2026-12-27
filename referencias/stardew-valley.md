@@ -122,6 +122,73 @@ Stardew Valley (ConcernedApe, Eric Barone solo, 2016) é o simulador de fazenda 
 - Atualizações gratuitas por anos (1.1 a 1.6) adicionando ilha, multiplayer, mapas, eventos e sistemas, sem DLC paga. O jogo virou plataforma porque o autor tratou update como conteúdo, não como produto.
 - Pixel art legível em tamanho pequeno, paleta quente por estação, silhueta clara de personagem e construção. O charme é cor e consistência, não detalhe — exatamente o alvo do Reino Minado.
 
+## Design visual e estética: como os sprites são feitos
+
+Pedido do Ginzu em 2026-12-27: "coloca sobre os designs tbm tipo estética como são feitos os sprites e modelos de tudo". Esta seção é o manual visual do Stardew — o porquê de ele ser legível num tile minúsculo e continuar bonito em tela grande.
+
+### Uma pessoa, uma ferramenta simples, muitas revisões
+
+- **Eric Barone desenhou tudo sozinho**, aprendendo pixel art durante os ~4,5 anos de desenvolvimento. Ele conta que refez quase toda a arte várias vezes conforme melhorava — os retratos dos NPCs passaram por 6 ou 7 iterações antes da versão final, incluindo uma fase desenhada à mão e escaneada que foi descartada inteira. A lição não é talento nato: é **redesenhar o mesmo sprite até ele ficar legível**.
+- **Ferramenta: Paint.NET**, um editor gratuito que nem é feito pra pixel art. Nas palavras dele, é o programa com que ele faz toda a arte dos jogos dele e não pretende trocar. Ou seja: o visual não vem do software, vem da disciplina de tamanho, paleta e contorno abaixo. Aseprite/Pyxel Edit ajudam (onion skin, tilemap), mas não são o segredo.
+- **Inspiração declarada**: Harvest Moon (principalmente Back to Nature) e o interior do Pacífico Noroeste onde ele cresceu — tons de terra, verde quente, madeira. O jogo parece "natural" porque a paleta foi tirada de um lugar real, não de uma tabela de cores genérica.
+
+### A unidade de tudo: tile 16×16, zoom 4×
+
+- O mundo inteiro deriva de **um tile de 16×16 pixels de origem**, desenhado na tela a 64px: upscale fixo de **4× sem filtro** (nearest neighbor). Um pixel de origem vira sempre um bloco duro de 4×4 na tela — nada de borrão, nada de meio-pixel.
+- Tamanhos que derivam do tile:
+  - **Personagem no mapa: 16×32** (um tile de largura, dois de altura). Cabeça grande, corpo curto: só carrega cor de cabelo, cor de roupa e postura. Quem conta a emoção é o retrato.
+  - **Retrato de diálogo: 64×64 por expressão**, folha de 2 colunas; as 6 primeiras expressões são fixas (neutro, feliz, triste, especial, envergonhado, bravo) e o resto é livre. É 16× o orçamento de pixels do rostinho no mapa — por isso a conversa tem rosto e o mapa tem silhueta.
+  - **Item/ícone: 16×16** numa folha compartilhada (springobjects), indexado por número. **Plantação: 16×32** em tiras horizontais de estágios de crescimento. **Máquina/artesanato: 16×32** (Craftables). **Animal pequeno: 16×16**, vaca/cavalo 32×32. **Chapéu: 20×20** por direção (um pouco maior que a cabeça pra sobrepor).
+  - **Prédio é múltiplo do tile**: galinheiro 6×3 tiles, celeiro 7×4. Nada tem tamanho "quebrado" — tudo encaixa na grade que o jogador planeja.
+- **Folha de NPC**: 4 frames por linha, primeiras 16 posições = movimento genérico (4 direções × 4 frames: baixo, direita, cima, esquerda), depois vêm frames especiais do personagem. Roupa de inverno/praia é outra folha inteira trocada por condição — desde a 1.6 isso é dado (lista de aparências com condição), não código.
+- Regra prática que sai daqui: **defina um tamanho-base e derive tudo dele**. Misturar resolução (personagem 16px com UI desenhada em alta) é o erro clássico que faz jogo pixel art parecer remendo.
+
+### Paleta, contorno e hierarquia visual
+
+- **Contorno escuro só no que é interativo**: personagem, monstro, animal, máquina e objeto coletável têm keyline escura (marrom/azul bem escuro, não preto puro). Chão, grama decorativa e entulho **não têm contorno** e usam cor de baixo contraste. Resultado: o olho separa "coisa que eu posso usar" de "cenário" sem nenhum marcador, seta ou brilho de hover. É a regra visual mais importante do jogo.
+- **Cor saturada = importância**: máquina e baú têm cor de destaque contra chão apagado; minério é pontinho brilhante em caverna cinza; monstro é a coisa mais saturada da tela. Plantação pronta muda **forma e cor** no último estágio (trigo fica dourado, abóbora fica laranja) pra continuar legível no escurecer e com zoom afastado.
+- **Personagem se lê pela paleta**: cada morador tem cor que entrega a personalidade antes do diálogo (moletom azul caído, rosa e loiro brilhante, preto com franja no olho). Em 16×32 não cabe detalhe: cabe **uma silhueta + duas cores-assinatura**.
+- **Monstro abaixo do limiar do medo**: slime é oval colorido com dois olhinhos, junimo é frutinha com perna. O visual assustador de verdade (povo das sombras, múmia) só aparece fundo na mina, onde o jogador escolheu estar. O mesmo estilo carrega casamento e andar 100 da Skull Cavern.
+- **Sombreamento simples e consistente**: poucos tons por objeto (base, sombra, luz), sombra sempre do mesmo lado, sem gradiente. Em tamanho pequeno, gradiente vira sujeira; bloco de cor vira forma.
+
+### Estação é troca de paleta, não geometria nova
+
+- Mapa externo referencia **tilesheet por estação** (spring_, summer_, fall_, winter_): na virada, o motor troca a folha e os índices dos tiles ficam no lugar. Cerca, caminho, penhasco e prédio são os mesmos tiles nas mesmas posições — muda a "chapa de cor" que eles amostram. O vale parece outro quatro vezes por ano a custo de conteúdo quase zero.
+- As quatro paletas se distinguem numa miniatura: primavera verde pastel e rosa, verão verde e azul saturados, outono laranja e marrom, inverno azul e branco dessaturados. Inverno também apaga coleta e capim do mapa: mudança visual e mecânica caem no mesmo dia.
+- **Hora do dia é uma segunda camada de cor**: um véu de cor ambiente sobre o mundo (depois dos sprites, antes do HUD) que vai de neutro de manhã pra laranja no entardecer e azul profundo à noite, com **luzes pontuais furando o véu** (lanterna, janela acesa, tocha do jogador). Escurecer também é sazonal (20h primavera/verão, 19h outono, 18h inverno).
+- Camadas de desenho do mapa: Back (chão/água), Buildings, Paths, sprites ordenados pelo Y (é assim que você passa atrás da copa da árvore sem depth buffer), Front e AlwaysFront (folhagem por cima). Iluminação compõe depois, HUD por último.
+
+### Animação: poucos frames, timing caprichado
+
+- Animação curta e desenhada à mão, quase tudo em **4 frames**: andar 4 por direção, golpe de ferramenta 4 por direção, galinha bicando em idle de 2 frames, árvore tremendo em loop de 3 no impacto. Nada é interpolado nem tweenado — em upscale 4×, movimento de meio-pixel tremeria.
+- O truque é **timing, não quantidade**: o frame de impacto fica um tick a mais que os vizinhos, e é isso que faz a picaretada "pousar". Água, fumaça de chaminé, grama balançando e brilho de item coletável são loops curtos do mesmo tipo.
+- **Partícula é racionada e desenhada**: gotinha azul do regador, estrelinha branca no golpe, nuvenzinha de poeira no tile arado, brilho no item de coleta. Cada uma é um spritezinho em arco fixo com fade, nunca um sistema simulado. Estado importante vira efeito visual: minhoca se mexendo marca tile cavável, poça e splash de chuva dizem "hoje não precisa regar" sem o HUD escrever nada.
+
+### Interface: moldura de madeira e fonte sprite
+
+- Todo painel usa a mesma **moldura nine-slice de madeira com miolo de pergaminho** (a direção A do Reino Minado bebeu daqui): loja, baú, menu e conversa têm a mesma cara, canto chanfrado em degrau, sem canto arredondado nem gradiente. Slot de inventário é grade quadrada estrita.
+- **Fonte é sprite font própria** (bitmap guardada nos arquivos do jogo, sem fonte comercial por trás; o logo também é pixel art desenhada, não uma fonte). Texto em marrom-ameixa escuro sobre pergaminho, com sombra dura. UI escala separada do mundo (UI Scale ≠ Zoom Level), então afastar a câmera não encolhe o relógio.
+- HUD mínimo e nos cantos: cartão de estação/clima/dia/relógio/ouro no topo direito, hotbar de 12 slots embaixo, barra de energia que fica vermelha e treme abaixo de ~20% — cor e movimento comunicando sem número nem aviso. O jogo esconde número de propósito (sorte do dia vira frase da TV).
+
+### Mod de textura: Content Patcher
+
+- Como quase tudo é folha indexada, trocar o visual é trocar imagem: **Content Patcher** (sobre o SMAPI) carrega um content pack com `manifest.json` + `content.json` + pasta `assets`, sem código. Ações principais: **Load** (substitui o asset inteiro), **EditImage** (cola sua imagem sobre toda ou parte de uma folha — retrato, sprite, móvel, plantação, tilesheet — com FromArea/ToArea), **EditData** e **EditMap**, tudo com condição e token (retrato diferente por estação, por exemplo).
+- O fluxo do modder de sprite: exportar a folha original no tamanho exato, redesenhar no mesmo tamanho (16×32, 64×64, 16×16), entregar PNG com transparência apontando pro mesmo nome de asset (`Characters/Abigail`, `Portraits/Abigail`). Nada do arquivo do jogo é sobrescrito: tirou a pasta do pack, o visual volta.
+- Lição de arquitetura: **arte como folha indexada + dado** é o que permite a comunidade redesenhar o jogo inteiro (retrato anime, fazenda gótica, estação refeita) sem tocar no código. É o mesmo princípio do content pack citado na seção de mods, aplicado à estética.
+
+### Regras práticas pra pegar (sprite legível em tile pequeno)
+
+1. **Um tamanho-base manda em tudo**: tile 16 (ou o tile do seu jogo), personagem 1×2 tiles, ícone 1 tile, retrato 4× o ícone. Upscale inteiro sem filtro.
+2. **Silhueta primeiro, detalhe depois**: se não lê em preto sólido no tamanho real, não lê com cor. Teste o sprite no tamanho que ele aparece no celular, não ampliado no editor.
+3. **2–3 cores por objeto** (base, sombra, destaque) + contorno escuro só no interativo. Chão e decoração sem contorno e dessaturados.
+4. **Uma cor-assinatura por personagem/tipo**: camponês palha, soldado elmo, inimigo por cor de nível — o Reino Minado já faz isso; Stardew prova que funciona com 34 moradores.
+5. **Estado muda forma + cor** (pronto pra colher, covil prestes a atacar, veio recarregado): legível no escuro, longe e de relance.
+6. **Bioma/estação = troca de paleta na mesma geometria**: redesenhar a folha de cor é barato; redesenhar o mapa não é.
+7. **Véu de cor por hora/clima + luz pontual** por cima dos sprites e embaixo do HUD: atmosfera sem redesenhar nada.
+8. **Animação de 2–4 frames com frame de impacto segurado** e partícula desenhada em arco fixo: juice barato que não pesa no celular.
+9. **UI de um material só** (madeira/pergaminho, pedra/ouro) em nine-slice, fonte pixel em tamanho inteiro, HUD que comunica por cor e movimento antes de número.
+10. **Redesenhar é o processo**: a primeira versão do sprite é rascunho. O Stardew que o mundo conhece é a terceira ou quarta versão da mesma arte.
+
 ## O que o Reino Minado já pegou (27/12/2026)
 
 - Grade reta horizontal/vertical sem diagonal, verde quente de fazenda.
@@ -170,3 +237,10 @@ Stardew Valley (ConcernedApe, Eric Barone solo, 2016) é o simulador de fazenda 
 - Pecuária, amizade e humor animal: https://gamegeeks.net/games/stardew-valley/wiki/animals/
 - Amizade, presente e coração: https://stardewtool.com/guides/stardew-valley-beginners-guide
 - SMAPI e content packs: https://modreview.net/stardew-valley-mods/
+- Design visual, tamanhos, paleta sazonal, contorno, animação e camadas: https://teemo.dev/game-design/stardew-valley/systems/visual-style-and-art-direction/
+- Interface, moldura nine-slice, fonte sprite e HUD: https://teemo.dev/game-design/stardew-valley/systems/ui-ux-design/
+- Tamanhos de folha (16×32, 64×64, 16×16) e fluxo de sprite customizado: https://stardewvalleysprinkler.com/post/how-to-create-custom-sprites-for-stardew-valley-a-comprehensive-guide
+- Paint.NET como ferramenta de toda a arte (palavra do Barone): https://www.polygon.com/24099974/concernedape-stardew-valley-eric-barone-sherpa-trucker-jacket-buckwheat-pillow/
+- Arte refeita várias vezes, retratos em 6–7 iterações: https://www.pcgamer.com/see-what-stardew-valley-looked-like-four-years-before-it-was-finished/
+- Content Patcher: Load/EditImage/EditData/EditMap e estrutura do pack: https://contentpatcher.com/guide/
+- Mapas, camadas e tilesheet na wiki de modding: https://wiki.stardewvalley.net/mediawiki/index.php?title=Modding:Maps&oldid=174017

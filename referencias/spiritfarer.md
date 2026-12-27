@@ -99,6 +99,59 @@ A lição: minigame bom é gesto de 5–15 segundos com ponto certo, erro sem pu
 - Música como sistema emocional: tema por espírito, instrumento na conversa, silêncio e arranjo na despedida. Indicado a Excelência em Áudio no IGF junto do Grande Prêmio Seumas McNally.
 - **Co-op local**: segundo jogador é Daffodil, o gato, na mesma tela (Remote Play Together no Steam). Companhia sem complexidade de rede — o gato ajuda nas tarefas e pode ser abraçado também.
 
+## Design visual e estética: como a animação é feita
+
+Pedido do Ginzu em 2026-12-27: "coloca sobre os designs tbm tipo estética como são feitos os sprites e modelos de tudo". Se o Stardew é a referência de pixel art legível, o Spiritfarer é a referência oposta e complementar: **desenho animado pintado à mão**, onde o visual carrega a emoção que o sistema não escreve.
+
+### Direção de arte: Ghibli encontra animação ocidental clássica
+
+- A Thunder Lotus nasceu de gente de animação 2D (Jotun e Sundered já eram desenhados à mão). A diretora de arte **Jo-Annie Gauthier** buscou um estilo simples mas não simplório, "suave pros olhos, com um toque de nostalgia melancólica": cruzamento de animação japonesa clássica (Studio Ghibli, principalmente A Viagem de Chihiro) com animação ocidental clássica, com um tempero próprio — caprichoso, clássico e mundano ao mesmo tempo.
+- **Paleta quente contra tema frio**: jogo sobre morte pintado de âmbar, rosa de entardecer, azul brilhante e pastel. A cor faz o trabalho emocional antes de qualquer texto: é um jogo sobre morrer que parece pôr do sol. Contra o Sundered (escuro), o Spiritfarer clareou a paleta de propósito pra ficar aconchegante.
+- **Cenário pintado, não tile**: fundo em camadas com textura de aquarela/pincelada visível sobre cor chapada, céu enorme, água refletindo, ilhas com identidade própria (vila de inspiração asiática, cidadezinha com ar parisiense, caverna de mineração escura). Nada de grade no cenário — a grade só existe onde o jogador constrói (o convés).
+
+### Personagem: silhueta animal + flor + cor-assinatura
+
+- Cada espírito tem **forma animal que entrega a personalidade** antes da primeira fala: Gwen a cerva elegante e quieta, Atul o sapo expansivo e alegre, Alice a ouriço meiga e reservada. Antes de entrar no barco eles são figuras retangulares sem rosto; ao serem acolhidos, ganham a forma animal — a transformação visual é o "agora você é alguém pra mim".
+- Além do animal, cada espírito é associado a uma **flor**, no simbólico e no visual, e a uma **paleta própria** que colore roupa, casa e objetos dele. Dá pra reconhecer quem é quem de longe, no convés cheio, só por silhueta e cor — o mesmo princípio do morador do Stardew em 16×32, executado em desenho grande.
+- **Stella** foi desenhada pra ser lida em movimento: chapéu grande em forma de estrela, cachecol que voa atrás em todo pulo (animação secundária constante), silhueta pequena e ágil contra espíritos grandes. **Daffodil**, o gato, é o alívio cômico animado: planar vira balão esvaziando com som de balão.
+- O equilíbrio que a equipe persegue no design de personagem, nas palavras do diretor criativo: simplicidade, estilo, personalidade e impacto emocional ao mesmo tempo — sem um comer o outro.
+
+### Animação: quadro a quadro + cut-out, no Toon Boom Harmony
+
+- Pipeline: **Photoshop** pra arte e **Toon Boom Harmony** pra animação, misturando **frame a frame** (desenho novo a cada quadro, nos momentos expressivos) com **cut-out** (peças recortadas movidas por rig, no movimento repetitivo). É a mistura que permite abraço desenhado com carinho e andar econômico no mesmo jogo.
+- **Stella tem ~100 animações**: umas 25 de plataforma (contando transições) e o resto é minigame, expressão de diálogo e animação sob medida pra momento específico. Cada espírito tem o conjunto básico (andar, interagir, comer, dormir, abraçar) **com movimento individualizado** — o mesmo verbo, executado com a personalidade de cada um. O abraço é o exemplo máximo: Atul aperta como urso, Stanley se joga, Alice se apoia.
+- **Animação cancelável**: na maioria das ações, assim que a leitura foi comunicada, o jogador pode interromper e agir. Expressividade sem tirar o controle — beleza que não vira espera. Como sprite 2D não mistura proceduralmente igual a 3D, a equipe desenha **transições** só onde a troca de clipe ficaria feia e onde o clipe importa.
+- **Animação secundária em tudo**: cabelo, roupa, cachecol e acessório continuam se movendo depois que o corpo para (follow-through), com antecipação antes do gesto grande. É o que faz o desenho parecer vivo em vez de boneco deslizando.
+- Integração com a **Unity**: nos primeiros jogos da Thunder Lotus, plugin TK2D empacotava os frames em sprite sheets; no Spiritfarer o sistema é próprio, mas o princípio é o mesmo — exportar imagem do Harmony e empacotar em **folhas grandes de sprite**, exportando junto dados de **ordem de profundidade (z) das camadas** e **pontos de encaixe** (attach points) pra mão/objeto casarem. Foi o primeiro jogo do estúdio com **artista técnico dedicado** (David Bergamin), cuidando de iluminação e efeitos dinâmicos direto no motor.
+
+### Luz, atmosfera e o barco-diorama
+
+- **Iluminação é o sistema de clima emocional**: amanhecer, meio-dia dourado, entardecer âmbar/rosa, noite violeta, eclipse, tempestade. A equipe trata luz e equilíbrio de cor como o que faz o jogador querer ficar naquele lugar — e como relógio: é a luz que conta a passagem do tempo na vastidão do mar, onde não há referência de distância.
+- **Natureza crível, resto fantástico**: água, névoa, chuva, vento, nascer e pôr do sol são desenhados pra parecer memória de lugar real; o sobrenatural fica no barco, nos espíritos e no Everdoor. Misturar mundano (regar, cozinhar, pescar) com fantasia ancora o sonho.
+- **O barco é um diorama em corte**: cada prédio é uma casinha de boneca sem teto e sem a quarta parede, então a estação de produção se lê de relance — matéria-prima de um lado, máquina no meio, produto do outro. **A sala é o menu**: não abre tela de crafting, você entra no cômodo. Conforme o jogador empilha andares, a silhueta do barco cresce contra o céu e vira a tela de status do progresso.
+- **Parallax suave** em céu, mar e ilhas distantes cria profundidade sem 3D; partículas (pétala, vaga-lume, cometa, água-viva) são o juice atmosférico, sempre a serviço do clima, nunca de número.
+
+### Interface mínima: fita, bolha e mapa de papel
+
+- HUD quase inexistente durante o jogo: o barco é a tela de status. O que aparece são **fitas** no canto — pedido novo em fita dourada/verde-azulada com medalhão de "!", coleta acumulando em fitas na borda esquerda (glims, item ×2) sem pausar nem cobrir o centro. Notificação que não rouba a cena.
+- **Diálogo em bolha de papel creme**, uma linha por vez, com aba de avançar. No Everdoor, o mesmo componente ganha **dourado** nos detalhes — a cor do sagrado no jogo — e só essa troca de cor diz que a conversa é de outra natureza. Nenhuma tela especial de despedida: o ritual é o cenário, não a UI.
+- **Mapa é carta náutica de pergaminho**: costa em linha pontilhada, região não navegada sob nuvem cinza de aquarela, destino brilhando como farol dourado, barco como bandeirinha. A informação é desenhada no papel em vez de listada em painel — subtração como design de interface.
+
+### O que pegar sem tentar copiar o orçamento
+
+O Spiritfarer custou uma equipe de animadores profissionais por anos; o Reino Minado e o BuddyPoke rodam no celular do Ginzu. O que transfere não é a quantidade de desenho, é o princípio:
+
+1. **Silhueta + uma cor-assinatura + um símbolo por personagem** (animal, flor, chapéu): reconhecimento instantâneo em qualquer tamanho, inclusive pixel pequeno.
+2. **Idle vivo barato**: respiração de 2 frames ou escala sutil (sobe-desce 1px), piscada ocasional, acessório com atraso (cachecol, pluma do elmo, chapéu). Personagem parado que respira parece vivo; parado duro parece ícone.
+3. **Um gesto-assinatura animado com capricho** (abraço lá; comemorar, acenar, bater ferramenta aqui) vale mais que dez animações medianas. Invista frame onde o jogador sente, economize onde ele só passa.
+4. **Animação cancelável e transição só onde importa**: nunca travar o jogador numa animação bonita; cortar seco no resto.
+5. **Luz como camada de cor sobre tudo**: véu âmbar no entardecer, violeta à noite, brilho pontual em janela/lanterna — atmosfera de jogo pintado com um retângulo translúcido e gradiente, sem redesenhar sprite.
+6. **Parallax de 2–3 camadas** (céu, longe, perto) em tela de menu, mapa ou fundo de fase: profundidade de diorama com custo quase zero.
+7. **Sala é o menu**: mostrar a estação/prédio em corte com matéria-prima e produto visíveis dispensa painel — no Reino Minado, o bottom sheet com sprite grande já caminha pra isso.
+8. **UI em fita que não pausa**: aviso no canto, coleta acumulando na borda, diálogo em bolha de papel. Número só aparece quando muda.
+9. **Paleta quente pro tema pesado** (e vice-versa): contraste entre cor e assunto é o que faz o aconchego do Spiritfarer — e pode fazer o Reino Minado parecer fazenda mesmo com dragão.
+10. **Juice suave, não explosivo**: partícula lenta (pétala, poeira dourada, brilho), squash leve, som macio. Nem todo jogo pede o "plin plin" do Forager; gesto de cuidado pede outro ritmo.
+
 ## O que aproveitar nos jogos do Ginzu
 
 - **Cuidado como verbo central**: em jogo aconchegante ou social (BuddyPoke), abraço, comida favorita e casa decorada valem mais que +10% de qualquer coisa. Gesto simples com animação boa vira a marca do jogo.
@@ -137,3 +190,6 @@ A lição: minigame bom é gesto de 5–15 segundos com ponto certo, erro sem pu
 - Minigames, automação via humor e demolir devolvendo tudo: https://www.switchbladegaming.com/cozy-games/spiritfarer-guide/
 - Página oficial (Farewell Edition, co-op Daffodil, duração): https://thunderlotus.itch.io/spiritfarer
 - Análise acadêmica do luto e do Everdoor: https://d-nb.info/133022342X/34
+- Direção de arte, Ghibli + animação ocidental, paleta quente: https://www.cgameawards.ca/canadian-game-awards-spotlight-interview-with-spiritfarers-nicolas-guerin.html
+- Design de personagem, equilíbrio simplicidade/estilo/personalidade/emoção: https://www.gamespew.com/2021/09/spiritfarer-interview/
+- UI em fitas, sala-diorama como menu e mapa de pergaminho (estudo de telas): https://playcraft.space/gallery/spiritfarer-farewell-edition/loom-room-new-request/ e https://playcraft.space/gallery/spiritfarer-farewell-edition/world-chart-crosshair-reading/
