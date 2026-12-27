@@ -15,6 +15,8 @@ São **2.827 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 6. **Precisa investigar um IP, domínio ou vazamento?** [`osint/`](osint/README.md) é a seção de OSINT defensivo: [`osint/ip-e-rede.md`](osint/ip-e-rede.md) (IPinfo CLI, AbuseIPDB, Shodan, Censys, VirusTotal, urlscan.io, whois/RDAP — com o aviso de que geolocalização de IP é aproximada e CGNAT embaralha tudo), [`osint/dominios-e-sites.md`](osint/dominios-e-sites.md) (WHOIS, DNS, crt.sh, Wayback) [`osint/usuarios-e-vazamentos.md`](osint/usuarios-e-vazamentos.md) (Have I Been Pwned, só pro seu e-mail/domínio) e [`osint/sites-e-ferramentas-online.md`](osint/sites-e-ferramentas-online.md) (catálogo de sites online e grátis por pergunta: IP, ASN/BGP, domínio, link, arquivo, foto, localização, username, CNPJ, histórico). Só fonte pública e sistema próprio/autorizado, nada de doxxing.
 
+7. **Quer aprender pentest, defesa e ethical hacking?** [`seguranca/`](seguranca/README.md) é a seção red+blue: [`seguranca/pentest-ferramentas.md`](seguranca/pentest-ferramentas.md) (Kali, Nmap, Burp, ZAP, Metasploit, sqlmap, Nuclei, BloodHound — por fase, com comando em lab e defesa correspondente), [`seguranca/defesa-blue-team.md`](seguranca/defesa-blue-team.md) (Wazuh, Zeek, Suricata, Sigma, YARA, MITRE ATT&CK, hardening, log, mini-SOC), [`seguranca/labs-e-treino.md`](seguranca/labs-e-treino.md) (DVWA, Juice Shop, WebGoat, TryHackMe, Hack The Box, PortSwigger Academy — o que é grátis) e [`seguranca/osint-pessoas.md`](seguranca/osint-pessoas.md) (auditar a própria exposição, Sherlock/Maigret/EXIF, limites LGPD). Regra de ouro: só lab próprio ou alvo com autorização escrita.
+
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
 ## Preferências do Ginzu (resumo)
@@ -104,6 +106,12 @@ osint/
   dominios-e-sites.md      <- WHOIS/RDAP, DNS, crt.sh, DNSDumpster, Wayback
   usuarios-e-vazamentos.md <- Have I Been Pwned, só o seu e-mail/domínio
   sites-e-ferramentas-online.md <- catálogo online grátis por pergunta, blue/red autorizado
+seguranca/
+  README.md                <- red+blue juntos, regra de ouro, trilha de estudo, Artex
+  pentest-ferramentas.md   <- Kali, Nmap, Burp, ZAP, Metasploit, sqlmap, Nuclei, AD
+  defesa-blue-team.md      <- Wazuh, Zeek, Suricata, Sigma, YARA, ATT&CK, mini-SOC
+  labs-e-treino.md         <- DVWA, Juice Shop, WebGoat, THM, HTB, PortSwigger, CTF
+  osint-pessoas.md         <- própria exposição, Sherlock/Maigret, EXIF, LGPD
 ```
 
 Mantido pelo Ginzu com o Labubu. Contagem e categorias conferidas em 20/12/2026.
