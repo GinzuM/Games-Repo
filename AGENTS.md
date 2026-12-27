@@ -21,5 +21,8 @@ Você está lendo o repertório oficial do Ginzu. Se ele te mandou este link, é
 - Jogo de luta personalizado: Ikemen GO, personagem como pacote de arquivos estilo MUGEN.
 - Console antigo: categoria Consoles antigos e homebrew, devkit nativo por console.
 - Fazenda/gestão aconchegante: `referencias/stardew-valley.md` (dia/energia, grade, bundle, amizade, automação com geometria) e `referencias/spiritfarer.md` (cuidado como verbo, base em grade, humor que automatiza, despedida com ritual).
+- Mundo aberto/exploração: `referencias/skyrim.md` (leveling por uso, constelação de perk, Radiant, facção, mod) e `referencias/minecraft.md` (voxel, redstone, seed, dimensão, escada de abertura).
+- Dificuldade justa/morte com aposta: `referencias/serie-souls.md` (stamina, fogueira, atalho, item lore, questline sem marcador) e `referencias/elden-ring.md` (exploração por vista, farol visual, Ashes).
+- Design visual, narrativa, missões e mundo: toda referência individual em `referencias/` tem seção de design/estética (como sprites/modelos são feitos) e seção "Narrativa, missões e mundo" (história, construção de narrativa, de missões e de mundo) — consulte antes de desenhar sprite, quest ou lore.
 - Publicar: itch.io primeiro (grátis, pague-quanto-quiser, build web), depois Steam/lojas se validar.
 - Erro/falha: `erros/http.md` pelo número (400, 401, 403, 404, 409, 413, 418 🫖, 422, 429, 500, 502, 503, 504...), `erros/rede-e-navegador.md` pelo texto do console (CORS, ERR_*, timeout, WebSocket), e pelo lugar onde apareceu: `erros/terminal-linux.md`, `erros/powershell-windows.md`, `erros/git.md`, `erros/docker.md`, `erros/node-e-python.md`, `erros/banco-e-deploy.md` (Supabase/Vercel).

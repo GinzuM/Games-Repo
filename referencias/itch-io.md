@@ -108,6 +108,103 @@ Pesquisa feita em 20/12/2026 a partir das listagens oficiais do itch.io (top rat
 5. **Comunidade como conteúdo**: mods (FNF), fangames (HoloCure) e editor de mapas seguram jogo por anos.
 6. **Lançar pequeno no itch.io para testar**: protótipo gratuito mede a ideia; se pegar, expandir para Steam/itch pago, como Celeste, Baba e Buckshot fizeram.
 
+## Design visual e estética: padrões dos mais votados (adicionado em 2026-12-27)
+
+Agrupado por padrão, porque a lista é longa. A regra que atravessa tudo: **limitação declarada vira estilo** — tamanho de sprite, número de cores e resolução são escolhidos antes do primeiro desenho, igual ao tile 16 do Stardew.
+
+### 1. Console de fantasia e paleta fechada (Celeste Classic, bitsy, GB Studio)
+- **Celeste Classic** roda nas regras do PICO-8: tela 128×128, paleta fixa de 16 cores, folha de sprites 128×128 com sprites de 8×8. Madeline lê em ~7×7 pixels e a cor do cabelo diz se o dash está disponível — estado pintado no personagem, sem HUD.
+- **bitsy**: sala de 16×16 tiles de 8×8 e **3 cores por sala** (fundo, tile, sprite). Trocar de sala troca a paleta inteira: floresta verde, caverna escura, deserto bege, a custo zero.
+- **GB Studio/Game Boy**: tela 160×144, tile 8×8, 4 tons por tile (no modo cor, até 8 paletas de 4 cores por cena; fundo com no máximo 192 tiles únicos no modo monocromático). Desenhar pensando em reutilizar tile é a estética.
+- **Pra pegar:** no Reino Minado e em jogo web novo, fechar paleta e tamanho-base antes de desenhar; cor de estado (dash, covil prestes a atacar, veio pronto) mora no sprite.
+
+### 2. Pixel legível no meio da multidão (Vampire Survivors, HoloCure, Dragonsweeper, Backpack Hero)
+- Sprite pequeno, silhueta grossa, cor saturada contra chão apagado; número de dano e gema de XP são a verdadeira interface. Em bullet heaven, quem não lê em 0,2s morre — legibilidade é balanceamento.
+- **Dragonsweeper** e **Backpack Hero** provam o primo em grade: ícone de célula única, forma+cor dizendo tipo e perigo, igual ao número colorido do Reino Minado. Grade legível dispensa legenda durante a partida (legenda mora no Como Jogar).
+
+### 3. PS1/analog horror barato (Buckshot Roulette, Baldi, FAITH, Burger & Frights, Voices of the Void, Fears to Fathom, IMSCARED, The Backrooms 1998)
+- Pacote visual: modelo low-poly, textura pequena sem filtro, render em baixa resolução ampliado com nearest, snap de vértice, dither/posterização e luz dura ou escuridão. No Godot dá pra montar com SubViewport baixo + shader de snap + dither Bayer (receita nas fontes); o efeito importa menos que a consistência.
+- **UI diegética**: em Buckshot, vida é desfibrilador, regra é termo assinado, item é objeto na mesa; em Voices of the Void e Home Safety Hotline, a tela do computador/telefone *é* a interface. Menos HUD flutuante = mais imersão com menos arte.
+- **Baldi** é a versão cômica: escola anos 90 propositalmente feia, personagem 2D recortado em mundo 3D tosco. Feio de propósito só funciona se for feio consistente.
+
+### 4. Low-poly pixelado acolhedor (A Short Hike, Celeste 64, Muck)
+- **A Short Hike** não é sprite desenhado: é 3D simples renderizado numa textura de baixa resolução e ampliado com point sampling (nearest), com opção de tamanho do pixel no menu e UI em resolução cheia por cima — charme retrô sem texto borrado. Superfície é massa de cor calma, sem textura ruidosa, senão o pixel baixo vira chiado ao mover a câmera. Modelo pintado por atlas de cor: arrastar o UV pra cima do quadradinho da cor, sem unwrap caprichado — primo do atlas 16×16 do Messenger.
+- Paleta muda com altitude/bioma (praia, floresta, neve) e a protagonista tem cor de contraste (vermelho/marinho) contra qualquer fundo.
+- **Pra pegar:** jogo 3D web do Ginzu pode renderizar baixo de propósito pra ganhar estilo e performance no celular, desde que textura seja calma e UI fique nítida por cima.
+
+### 5. Cartoon Flash de contorno grosso (Friday Night Funkin', Among Us)
+- Linha preta grossa, cor primária chapada, pose exagerada que lê num piscar. FNF é desenhado quadro a quadro em Adobe Animate/Flash e exportado como spritesheet + XML (formato Sparrow) ou atlas de símbolos; modder usa o mesmo pipeline, por isso a comunidade produz semana inteira nova.
+- **Among Us**: uma silhueta-cápsula (corpo feijão + viseira + mochila), sombra dura de dois tons e cor como identidade — o jogador é "o vermelho", não um rosto. Mesma lógica de cor-assinatura do BuddyPoke e do Messenger.
+
+### 6. Ícone que é regra (Baba Is You, Sort the Court!, We Become What We Behold, Slice & Dice)
+- **Baba Is You**: sprite 24×24, **três frames de wobble desenhados à mão em tudo** (a tela inteira "respira"), e cor morando num arquivo de paleta 7×5 — o sprite é máscara branca/cinza e a fase decide a cor. Palavra é objeto com o mesmo desenho dos bichos.
+- **Sort the Court!**: um trono, um visitante por vez, três contadores; a cidade crescendo atrás do arco é o gráfico de progresso. **We Become What We Behold**: um botão de foto e a manchete como interface.
+
+### 7. Visual novel e interface que é o mundo (DDLC, Our Life, Butterfly Soup, Slay the Princess, A Date with Death, Blooming Panic, last seen online)
+- Retrato grande por expressão + fundo pintado + caixa de texto: custo é texto e arte 2D, por isso VN domina o topo gratuito.
+- Interface diegética vende imersão de graça: chat de servidor (Blooming Panic), desktop de estranho (last seen online), telefone de trabalho (Home Safety Hotline). Quando a interface quebra (DDLC), o terror nasce da quebra do contrato visual.
+
+### 8. RPG Maker e grade 48 (Fear & Hunger, Project Kat e a cena de terror)
+- Padrão MV/MZ: frame de personagem 48×48, folha 3×4 (3 passos × 4 direções, ordem baixo/esquerda/direita/cima), retrato 144×144. Todo mundo desenhando no mesmo molde = asset de um serve no jogo do outro, igual ao MUGEN.
+- Terror de RPG Maker vence com mapa pequeno, escuro e som, não com sprite caro.
+
+### 9. Capa, miniatura e GIF (a estética que vende)
+- Capa 630×500 legível em miniatura, GIF mostrando o gancho em movimento e primeiro screenshot explicando a mecânica (detalhe na seção de publicação abaixo). No itch.io, a página é a primeira tela do jogo: se a miniatura não lê, o jogo não existe.
+
+## Narrativa, missões e mundo: padrões dos mais votados (adicionado em 2026-12-27)
+
+Spoiler avisado onde tem final. O padrão geral: **história curta, contada pelo sistema** — diálogo em nó fixo, texto de item, nome de fase, rotina que quebra. Quase ninguém no topo usa cutscene cara.
+
+### 1. Uma montanha, um problema interno (Celeste, A Short Hike)
+- **Celeste** (o completo; o Classic é o protótipo sem essa história): Madeline sobe a montanha pra provar algo pra si mesma e encontra a própria ansiedade personificada (Badeline). Spoiler: o power-up mais importante, o segundo dash, vem de se reconciliar com ela, não de baú. História em diálogo com retrato em ponto fixo (fogueira, teleférico), cartão-postal entre capítulos e cenário que conta (cidade abandonada, resort decadente, memorial). Missão = capítulo/altitude; recompensa = movimento novo e morango opcional que o próprio jogo diz que não serve pra nada além de torta.
+- **A Short Hike**: Claire sobe o Hawk Peak porque só lá tem sinal de celular pra uma ligação importante. Spoiler: a ligação é da mãe, que fez uma cirurgia e mandou a filha pra longe pra não preocupar. Missão principal é subir (7 penas douradas bastam pela rota normal); o resto é favorzinho pra visitante do parque — castelo de areia, item perdido, corrida — pagando em pena, moeda, ferramenta ou só cena fofa. Mundo pequeno e denso, placa apontando pro topo, sem marcador de quest.
+- **Lição:** objetivo físico único e visível (topo da montanha) + desvio opcional com recompensa de mobilidade. Serve pra qualquer jogo de exploração do Ginzu.
+
+### 2. Rotina que entorta (Buckshot Roulette, Voices of the Void, Home Safety Hotline, FAITH, Fears to Fathom)
+- **Buckshot Roulette**: você acorda no banheiro de uma balada, assina um termo de responsabilidade e joga roleta russa de escopeta contra o Dealer em três rodadas. Spoiler: ganhar = mala de dinheiro e ir embora de carro; perder a última = acordar num além branco de espinhos, e o termo anterior assinado "God" sugere que o Dealer já ganhou de Deus. Lore é migalha: nome no papel, fala curta entre rodadas, item na mesa. Missão é sobreviver à rodada; recompensa é dinheiro calculado pelo seu desempenho — e o modo Double or Nothing transforma final em ganância opcional.
+- **Voices of the Void**: Dr. Kel sozinho num observatório nas montanhas suíças captando sinal do espaço por 45+ dias de jogo; tarefa diária por e-mail, vender sinal por ponto, comer, dormir, consertar antena. O terror é evento roteirizado por dia quebrando a rotina (queda de energia, visitante, coisa na floresta) enquanto o trabalho continua. Mundo reage com reputação e consequência, não com diálogo.
+- **Lição:** trabalho mundano repetido com relógio cria o "normal" que o evento estranho quebra; missão diária simples (entregar X, captar Y) sustenta semanas de narrativa.
+
+### 3. Sem enredo, com tema (Baba Is You, Vampire Survivors, Among Us, Muck)
+- **Baba Is You** não tem plot: nome de mundo e título de fase são a única voz (do lago pastoral até áreas chamadas ABC, Meta e Center — a viagem vai do concreto ao abstrato). Spoiler: há final cedo (A Way Out?) e um jogo escondido onde a própria fase vira objeto no mapa. Missão = reescrever a regra; recompensa = flor que abre portão no mapa.
+- **Vampire Survivors**: premissa de uma frase (Itália rural, 2021, Bisconte Draculó espalhou fome e monstro; a família Belpaese foi caçar) e nenhum vampiro no jogo base — a piada é o lore. História é opcional e colecionável: textinho de fase, relíquia, descrição de personagem. Missão = sobreviver ao relógio e desbloquear; mundo é arena que se repete.
+- **Among Us**: lore mínimo (tripulação, impostor, nave/base), narrativa 100% emergente da partida — a história é quem mentiu na reunião. Tarefa chata de propósito espalha o grupo e cria oportunidade pro impostor; missão e sabotagem são relógios opostos.
+- **Lição:** tema forte com nome bom dispensa enredo; se o sistema gera história (mentira, build quebrada, regra reescrita), invista no sistema e em migalha de lore colecionável.
+
+### 4. Decisão binária com memória (Sort the Court!, Slay the Princess, visual novels)
+- **Sort the Court!**: rei/rainha responde sim ou não a visitante no trono; população, felicidade e ouro reagem, personagem volta depois lembrando da sua decisão. Spoiler: a meta é crescer até o Council of Crowns notar sua cidade; aceitar ou recusar muda a rota (e recusar abre rota posterior com a conselheira). Missão é o pedido do dia; mundo é a cidade crescendo atrás do arco e facções vizinhas (reino do oceano, reino das plantas) disputando um pântano na sua frente.
+- **VN em geral** (Our Life, Butterfly Soup, A Date with Death, Blooming Panic): missão é escolha de diálogo e rota; recompensa é cena, final e personagem customizável. **DDLC** subverte: poema montado escolhendo palavra agrada uma garota, até o jogo quebrar o contrato — spoiler: personagem morre, o jogo "reinicia" corrompido e uma personagem consciente do código mexe nos arquivos do jogo. A interface era a história o tempo todo.
+- **Lição:** escolha barata com consequência lembrada (personagem volta, cidade muda, arquivo some) vale mais que árvore de diálogo gigante sem memória.
+
+### 5. Dungeon que é o mundo (Fear & Hunger, Project Kat, Dragonsweeper)
+- **Fear & Hunger**: quatro personagens jogáveis descem às masmorras atrás de Le'garde, líder mercenário preso pelo reino; deuses antigos e novos moram lá embaixo, sobre a cidade dos deuses. Spoiler: são dez finais (A–E e finais S por personagem no difícil), incluindo nascimento de um deus novo e ascensão ao trono da divindade. Narrativa minimalista: diálogo opcional, livro legível e ordem dos eventos dependendo do jogador. Missão é descer e sair vivo com fome, sanidade e membro do corpo como recurso; mundo reage com consequência permanente.
+- **Dragonsweeper** é o primo leve: Campo Minado virando roguelike, missão é deduzir a grade e descer de nível — primo direto do Reino Minado, onde a "história" é a run e o tesouro.
+- **Lição:** um lugar só, fundo e cheio de camada (prisão sobre cidade sobre coração de deus), sustenta lore sem mapa-múndi; final múltiplo por escolha/companhia, não por menu.
+
+### 6. Palco, semana e rival (Friday Night Funkin', Baldi)
+- **FNF**: Boyfriend quer namorar Girlfriend; a família dela (pai ex-rockstar, mãe ex-popstar) e meio mundo desafiam pra batalha de rap. Cada semana é um oponente/cenário (Halloween, shopping de Natal, dating sim pixel, zona militar) com três músicas; história em cutscene curta e diálogo cômico, lore espalhado por personagem convidado do Newgrounds. Missão = acertar a seta; recompensa = próxima semana e música nova.
+- **Baldi**: buscar os 7 cadernos que o amigo esqueceu na escola; a terceira pergunta de matemática é impossível de propósito, Baldi passa a caçar você e cada caderno acelera a caçada. Spoiler: coletar tudo vira fuga pelas saídas que somem; errar tudo abre final secreto meta. Missão simples e contável (7 cadernos) com perseguidor de regra clara.
+- **Lição:** estrutura de "semana/fase = rival novo com tema" e "colete N com perseguidor" são moldes de missão prontos pra jogo web curto e pra minigame do BuddyPoke.
+
+### Fontes desta seção
+- PICO-8 (128×128, 16 cores, sprite 8×8) — https://en.wikipedia.org/wiki/PICO-8
+- bitsy (sala 16×16, tile 8×8, 3 cores) — https://dinogame.gg/blog/bitsy-tutorial-tiny-games/
+- GB Studio (160×144, tile 8×8, 4 cores, limite de tiles) — https://www.gbstudio.dev/docs/assets/backgrounds/
+- A Short Hike: render baixo com point sampling, UI nítida, atlas de cor — https://pixeldango.com/posts/a-short-hike-art-style.html/ e https://funsmith.world/game-art/popular-blender-games/ ; história da Claire e penas — https://software.wikisort.org/game/en/Video_game/A_Short_Hike
+- Receita PS1 no Godot (snap, dither, baixa resolução) — https://dev.to/tommy91dev/how-to-get-the-ps1-look-in-godot-4-vertex-snapping-affine-warping-dither-57mo
+- FNF: desenho em Flash/Animate e spritesheet Sparrow — https://funkincrew.github.io/funkin-modding-docs/03-custom-characters/03-01-character-assets.html ; história por semana — https://fridaynightfunkin.wiki.gg/wiki/Timeline
+- Among Us: silhueta, cor-identidade e narrativa emergente — https://designbycurio.com/learn/among-us-2018 e https://game8.co/articles/latest/among-us-gameplay-and-story
+- Baba Is You: sprite 24×24, wobble de 3 frames, paleta 7×5 — https://teemo.dev/game-design/baba-is-you/systems/art-direction-and-visual-language/ ; sem plot, nome de mundo/fase como voz — http://teemo.dev/game-design/baba-is-you/systems/narrative-theme-and-worldbuilding/
+- RPG Maker MV/MZ: frame 48×48, folha 3×4, retrato 144×144 — https://spriteai.io/blog/rpg-maker-character-sheet-format
+- Celeste: montanha, Badeline e segundo dash — https://teemo.dev/game-design/celeste/systems/narrative-theme-and-worldbuilding/
+- Buckshot Roulette: termo, Dealer, finais — https://primagames.com/gaming/buckshot-roulette-lore-explained e https://primagames.com/gaming/all-buckshot-roulette-endings-explained
+- Voices of the Void: rotina, 45+ dias, eventos — https://horrorgamestoplay.com/games/voices-of-the-void?on=pc
+- Vampire Survivors: premissa, sem vampiro, lore colecionável — https://teemo.dev/game-design/vampire-survivors/systems/narrative-theme-and-worldbuilding/
+- Sort the Court!: sim/não, contadores, Council of Crowns — https://sortthecourt.io/ e https://sortthecourtguide.com/endings/
+- DDLC: poema por palavra, quebra de quarta parede e arquivos — https://www.nymgamer.com/?p=17258
+- Fear & Hunger: Le'garde, deuses, dez finais — https://en.wikipedia.org/wiki/Fear_%26_Hunger
+- Baldi: 7 cadernos, pergunta impossível, saídas — https://Fanlore.org/wiki/Baldi%27s_Basics
+
 ---
 
 # Ferramentas de desenvolvimento de jogos no itch.io — as mais populares e bem avaliadas
@@ -255,6 +352,14 @@ No itch.io, Unity e GameMaker aparecem mais como alvo de assets, templates e fer
 - Narrativa: Twine pra prototipar, Ink ou Yarn Spinner pra produzir, Dialogic se for Godot, Ren'Py se for visual novel.
 - Gerador como atalho de conteúdo: Watabou pra mapa e dungeon, pixeldudesmaker pra personagem, ChipTone pra SFX.
 - O itch.io premia fricção zero e preço baixo: quase tudo do topo é grátis, pague-o-que-quiser ou custa menos de US$ 20.
+
+## Design visual das ferramentas e assets (adicionado em 2026-12-27)
+
+- **Tamanho-base manda no asset:** pack top-down vende em 16×16 (LimeZu, Sprout Lands) ou 32×32 (Cainos) porque é o tile que engine e jogador já esperam; misturar resolução no mesmo jogo é o erro que faz pixel art parecer remendo. Autotile (o tile que se conecta sozinho com o vizinho, ex. conjunto de 47 tiles) é o que separa tileset usável de folha bonita.
+- **UI em nine-slice:** painel que estica sem deformar canto (Kenney UI, packs de RPG) é o mesmo truque da moldura de madeira do Stardew; fonte pixel só fica nítida em tamanho múltiplo do desenho original (m3x6/m5x7 pedem múltiplo de 16).
+- **3D retrô por limitação de ferramenta:** picoCAD 2 (low-poly com textura desenhada dentro), Crocotile 3D (cena montada com tile 2D no espaço), Blockbench (modelo blocado com pintura pixel) e MagicaVoxel (cubo voxel + paleta) entregam PS1/low-poly porque a ferramenta proíbe detalhe — igual ao PICO-8 proibir cor.
+- **Gerador é worldbuilding:** Watabou gera cidade, vila, dungeon e taverna com nome e layout coerentes — serve como mapa, lore e missão (quem mora onde, qual rua liga o quê) antes de existir jogo. Gerador de personagem (pixeldudesmaker, goblin) resolve variação de NPC por combinação de peça/cor, o mesmo princípio do avatar do BuddyPoke.
+- **Ferramenta de narrativa é estrutura de missão:** Twine prototipa ramo, Ink/Yarn Spinner produzem diálogo com variável e condição, Dialogic/Dialogue Manager põem retrato e escolha dentro do Godot, Ren'Py entrega VN completa. Escolher a ferramenta é escolher como a missão ramifica e o que o jogo lembra da escolha.
 
 ---
 
