@@ -18,6 +18,9 @@
 - [Inscryption](referencias/inscryption.md): deckbuilder de horror do Daniel Mullins — sacrifício como custo, sigilos como ícone, anfitrião que joga com você, três atos que reescrevem a regra, found footage e ARG
 - [Sites de ferramentas: iLovePDF e Convertio](ferramentas/sites-de-ferramentas-ilovepdf-convertio.md): uma página por tarefa, SEO programático, fluxo de 3 passos, freemium pelo custo, API/B2B e conversão no navegador com WASM
 - [Coddy](ferramentas/coddy.md): o Duolingo de programação — lição curta com código no navegador, streak/XP/energia, IA tutora socrática, conteúdo grátis vendendo ritmo
+- [Códigos de erro](erros/README.md): seção reservada pra consultar falha por código — como buscar e como ler cada entrada
+- [Códigos HTTP](erros/http.md): 2xx/3xx que confundem, 4xx, 5xx e o 418 I'm a teapot, buscáveis por número, com onde está o erro e tratativa quase pronta
+- [Erros de rede e navegador](erros/rede-e-navegador.md): CORS, Failed to fetch, ERR_CONNECTION_REFUSED, ERR_NAME_NOT_RESOLVED, timeout, mixed content e códigos de fechamento de WebSocket
 
 ## Categorias
 - [Backend, hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md): 398 repositórios
