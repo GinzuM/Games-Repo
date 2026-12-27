@@ -13,6 +13,8 @@ São **2.827 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 5. **Deu erro?** [`erros/`](erros/README.md) é a seção reservada de códigos de erro: busque o número HTTP em [`erros/http.md`](erros/http.md) (incluindo o lendário **418 I'm a teapot** 🫖), o texto do console em [`erros/rede-e-navegador.md`](erros/rede-e-navegador.md) (CORS, `ERR_CONNECTION_REFUSED`, timeout, WebSocket), ou o erro da ferramenta em [`terminal-linux.md`](erros/terminal-linux.md), [`powershell-windows.md`](erros/powershell-windows.md), [`git.md`](erros/git.md), [`docker.md`](erros/docker.md), [`node-e-python.md`](erros/node-e-python.md) e [`banco-e-deploy.md`](erros/banco-e-deploy.md) (Supabase/Vercel). Cada entrada diz o que é, onde o erro provavelmente está e a tratativa quase pronta.
 
+6. **Precisa investigar um IP, domínio ou vazamento?** [`osint/`](osint/README.md) é a seção de OSINT defensivo: [`osint/ip-e-rede.md`](osint/ip-e-rede.md) (IPinfo CLI, AbuseIPDB, Shodan, Censys, VirusTotal, urlscan.io, whois/RDAP — com o aviso de que geolocalização de IP é aproximada e CGNAT embaralha tudo), [`osint/dominios-e-sites.md`](osint/dominios-e-sites.md) (WHOIS, DNS, crt.sh, Wayback) e [`osint/usuarios-e-vazamentos.md`](osint/usuarios-e-vazamentos.md) (Have I Been Pwned, só pro seu e-mail/domínio). Só fonte pública e sistema próprio/autorizado, nada de doxxing.
+
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
 ## Preferências do Ginzu (resumo)
@@ -96,6 +98,11 @@ erros/
   docker.md                <- daemon, porta alocada, container saindo, buildx
   node-e-python.md         <- MODULE_NOT_FOUND, ERESOLVE, venv, encoding
   banco-e-deploy.md        <- Supabase (RLS, DSN, pool) e Vercel (build, env)
+osint/
+  README.md                <- OSINT defensivo: regras, limites e fluxo rápido
+  ip-e-rede.md             <- IPinfo, AbuseIPDB, Shodan, Censys, VirusTotal, urlscan
+  dominios-e-sites.md      <- WHOIS/RDAP, DNS, crt.sh, DNSDumpster, Wayback
+  usuarios-e-vazamentos.md <- Have I Been Pwned, só o seu e-mail/domínio
 ```
 
 Mantido pelo Ginzu com o Labubu. Contagem e categorias conferidas em 20/12/2026.

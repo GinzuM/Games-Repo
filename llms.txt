@@ -34,6 +34,10 @@
 - [Erros de Docker](erros/docker.md): daemon não rodando, porta já alocada, container saindo com exit code, volume/permissão, imagem não encontrada, buildx faltando, compose recusando variável vazia
 - [Erros de Node e Python](erros/node-e-python.md): MODULE_NOT_FOUND, npm ERESOLVE, versão errada de Node (nvm), ModuleNotFoundError, pip/venv, IndentationError, encoding
 - [Erros de banco e deploy](erros/banco-e-deploy.md): Postgres/Supabase (senha/DSN, RLS negando, conexão recusada, pool esgotado) e Vercel (build falhou, env var faltando, timeout de função, limite de uso)
+- [OSINT defensivo](osint/README.md): inteligência de fonte aberta só pra sistema próprio/autorizado — regras, limites (nada de doxxing) e fluxo rápido pra IP suspeito
+- [OSINT de IP e rede](osint/ip-e-rede.md): IPinfo CLI (scoop/brew/PPA), AbuseIPDB, Shodan, Censys, VirusTotal, urlscan.io, whois/RDAP; geolocalização de IP é aproximada, CGNAT/provedor regional desloca a coordenada e bloquear IP compartilhado pode derrubar inocente
+- [OSINT de domínios e sites](osint/dominios-e-sites.md): WHOIS/RDAP, DNS (A/MX/SPF/DKIM/DMARC), crt.sh pra certificado e subdomínio esquecido, DNSDumpster, Wayback Machine, fluxo anti-phishing
+- [Usuários e vazamentos](osint/usuarios-e-vazamentos.md): Have I Been Pwned e Pwned Passwords só pro seu e-mail/senha/domínio da empresa, com limites éticos claros
 
 ## Categorias
 - [Backend, hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md): 398 repositórios
