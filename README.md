@@ -17,6 +17,8 @@ São **2.827 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 7. **Quer aprender pentest, defesa e ethical hacking?** [`seguranca/`](seguranca/README.md) é a seção red+blue: [`seguranca/pentest-ferramentas.md`](seguranca/pentest-ferramentas.md) (Kali, AutoTor, Nmap, Burp, ZAP, Metasploit, sqlmap, Nuclei, BloodHound — por fase, com comando em lab e defesa correspondente), [`seguranca/defesa-blue-team.md`](seguranca/defesa-blue-team.md) (Wazuh, Zeek, Suricata, Sigma, YARA, MITRE ATT&CK, hardening, log, mini-SOC), [`seguranca/labs-e-treino.md`](seguranca/labs-e-treino.md) (DVWA, Juice Shop, WebGoat, TryHackMe, Hack The Box, PortSwigger Academy — o que é grátis) e [`seguranca/osint-pessoas.md`](seguranca/osint-pessoas.md) (auditar a própria exposição, Sherlock/Maigret/EXIF, limites LGPD). Regra de ouro: só lab próprio ou alvo com autorização escrita.
 
+8. **Jogo engasgando ou querendo nascer rápido?** [`tecnicas/otimizacao.md`](tecnicas/otimizacao.md) documenta Frustum Culling, Occlusion Culling e LOD (do reel do @canalspawayz) e as técnicas irmãs pra web/celular: object pooling, sprite atlas, batching/instancing, cache de tile, particionamento espacial, chunk/streaming, mipmap, compressão de textura, draw calls, partículas, DPR cap, lógica fixa com interpolação e medição de FPS de verdade — com aplicação no Reino Minado (meta 70–75 fps), BuddyPoke e mini-me/Room.
+
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
 ## Preferências do Ginzu (resumo)
@@ -106,6 +108,9 @@ osint/
   dominios-e-sites.md      <- WHOIS/RDAP, DNS, crt.sh, DNSDumpster, Wayback
   usuarios-e-vazamentos.md <- Have I Been Pwned, só o seu e-mail/domínio
   sites-e-ferramentas-online.md <- catálogo online grátis por pergunta, blue/red autorizado
+tecnicas/
+  README.md                <- técnicas de construção: o mecanismo por trás do jogo
+  otimizacao.md            <- frustum/occlusion culling, LOD, pooling, atlas, instancing, FPS
 seguranca/
   README.md                <- red+blue juntos, regra de ouro, trilha de estudo, Artex
   pentest-ferramentas.md   <- Kali, Nmap, Burp, ZAP, Metasploit, sqlmap, Nuclei, AD
