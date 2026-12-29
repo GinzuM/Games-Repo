@@ -19,7 +19,9 @@ São **2.827 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 8. **Quer estudar (programação, redes, idioma, faculdade)?** [`estudos/`](estudos/README.md) é a seção de sites de estudo em geral, com subdivisão por área: [`estudos/programacao.md`](estudos/programacao.md) (freeCodeCamp, CS50, Exercism, LeetCode, Odin, MDN), [`estudos/redes-e-ti.md`](estudos/redes-e-ti.md) (NetAcad, Professor Messer, NIC.br, Linux Foundation), [`estudos/idiomas.md`](estudos/idiomas.md) (Duolingo, Anki), [`estudos/matematica-e-ciencias.md`](estudos/matematica-e-ciencias.md) (Khan Academy), [`estudos/faculdade-aberta.md`](estudos/faculdade-aberta.md) (Coursera, edX, MIT OCW, FGV, Bradesco, Sebrae, DIO — conteúdo grátis × certificado grátis) e [`estudos/tecnicas-de-estudo.md`](estudos/tecnicas-de-estudo.md) (repetição espaçada, prática ativa, Pomodoro).
 
-9. **Jogo engasgando ou querendo nascer rápido?** [`tecnicas/otimizacao.md`](tecnicas/otimizacao.md) documenta Frustum Culling, Occlusion Culling e LOD (do reel do @canalspawayz) e as técnicas irmãs pra web/celular: object pooling, sprite atlas, batching/instancing, cache de tile, particionamento espacial, chunk/streaming, mipmap, compressão de textura, draw calls, partículas, DPR cap, lógica fixa com interpolação e medição de FPS de verdade — com aplicação no Reino Minado (meta 70–75 fps), BuddyPoke e mini-me/Room.
+9. **Quer volume 3D em pixel sem ser 3D de verdade?** [`tecnicas/sprite-stacking.md`](tecnicas/sprite-stacking.md) documenta o sprite stacking (falso 3D 2.5D): fatias 2D empilhadas 1px acima com squash pro pitch 3/4, fatias vindas de MagicaVoxel/Aseprite/4 vistas, loop em canvas, pré-render em cache pra câmera fixa, ply2d (MIT, zero WebGL) e aplicação no Reino Minado.
+
+10. **Jogo engasgando ou querendo nascer rápido?** [`tecnicas/otimizacao.md`](tecnicas/otimizacao.md) documenta Frustum Culling, Occlusion Culling e LOD (do reel do @canalspawayz) e as técnicas irmãs pra web/celular: object pooling, sprite atlas, batching/instancing, cache de tile, particionamento espacial, chunk/streaming, mipmap, compressão de textura, draw calls, partículas, DPR cap, lógica fixa com interpolação e medição de FPS de verdade — com aplicação no Reino Minado (meta 70–75 fps), BuddyPoke e mini-me/Room.
 
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
@@ -113,6 +115,7 @@ osint/
 tecnicas/
   README.md                <- técnicas de construção: o mecanismo por trás do jogo
   otimizacao.md            <- frustum/occlusion culling, LOD, pooling, atlas, instancing, FPS
+  sprite-stacking.md       <- falso 3D 2.5D: fatias 2D empilhadas, squash, cache, ply2d
 estudos/
   README.md                <- sites de estudo em geral, por objetivo
   programacao.md           <- freeCodeCamp, CS50, Exercism, LeetCode, Odin, MDN, Kaggle

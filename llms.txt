@@ -54,6 +54,7 @@
 - [Técnicas de estudo](estudos/tecnicas-de-estudo.md): repetição espaçada/Anki, prática ativa, intercalar, Pomodoro, projeto junto, armadilhas
 - [Técnicas](tecnicas/README.md): seção de técnicas de construção de jogo — o mecanismo por trás do bonito e do rápido
 - [Otimização de jogo](tecnicas/otimizacao.md): Frustum Culling, Occlusion Culling e LOD explicados a fundo (Unity/Unreal/Godot/Three.js/web, custo e armadilha) e as irmãs pra web/celular — object pooling, sprite atlas, batching/instancing, dirty rectangles/cache de tile, particionamento espacial, chunk/streaming, mipmap, compressão de textura, draw calls, partículas, DPR cap, lógica fixa com interpolação, medir FPS de verdade; aplicação no Reino Minado (70–75 fps), BuddyPoke e mini-me/Room
+- [Sprite stacking](tecnicas/sprite-stacking.md): falso 3D 2.5D em pixel — fatias 2D horizontais empilhadas 1px acima, squash 0,62–0,75 pro pitch 3/4, sombreamento por altura, sombra no chão; fatias de MagicaVoxel .vox, Aseprite em camadas, 4 vistas ortográficas ou slice sheet; loop em canvas com nearest-neighbor, pré-render em cache pra câmera fixa (protege FPS), onde brilha/quebra (rotação, objeto fino, custo por fatia); ply2d MIT zero WebGL e explicação em português do rpgstudio.ai; aplicação no Reino Minado
 
 ## Categorias
 - [Backend, hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md): 398 repositórios
