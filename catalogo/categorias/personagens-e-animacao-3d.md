@@ -1,5 +1,6 @@
-# Personagens e animação 3D (24)
+# Personagens e animação 3D (25)
 
+- [Mesh2Motion/mesh2motion-app](https://github.com/Mesh2Motion/mesh2motion-app) — 4026⭐ · TypeScript — Mixamo aberto no navegador sem conta: encaixa esqueleto (humano/animal) e exporta GLB animado; ver ferramentas/repos-3d-do-reel.md.
 - [vrm-c/UniVRM](https://github.com/vrm-c/UniVRM) — 3453⭐ · C# — Implementação do formato VRM (avatar 3D) para Unity; importar personagem estilo VTuber/anime.
 - [jeeliz/jeelizFaceFilter](https://github.com/jeeliz/jeelizFaceFilter) — 2961⭐ · JavaScript — Detecção e tracking de rosto em tempo real no navegador; jogo controlado por expressão facial e filtro AR.
 - [shinshin86/mesh-avatar-studio](https://github.com/shinshin86/mesh-avatar-studio) — 2731⭐ · TypeScript — Transforma uma ilustração em avatar 2D animado por malha, com editor local; personagem 2D articulado a partir de desenho.

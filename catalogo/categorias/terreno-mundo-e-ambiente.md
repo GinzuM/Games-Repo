@@ -1,4 +1,4 @@
-# Terreno, mundo e ambiente (37)
+# Terreno, mundo e ambiente (39)
 
 - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — 69810⭐ · JavaScript — Globo 3D fotorrealista no navegador; referência para jogo de mapa/mundo aberto em escala planetária.
 - [openlayers/openlayers](https://github.com/openlayers/openlayers) — 12715⭐ · JavaScript — Mapas web completos (tiles, vetor, projeções).
@@ -7,6 +7,8 @@
 - [visgl/react-map-gl](https://github.com/visgl/react-map-gl) — 8516⭐ · TypeScript — Wrapper React para Mapbox GL; base para jogo que usa mapa real como cenário.
 - [s-macke/VoxelSpace](https://github.com/s-macke/VoxelSpace) — 6865⭐ · C — Algoritmo clássico de render de terreno voxel estilo Comanche em poucas linhas; base p/ voo sobre paisagem simples.
 - [shuding/cobe](https://github.com/shuding/cobe) — 6147⭐ · TypeScript — Globo WebGL de só 5KB; tela de seleção de região/mapa-múndi leve para jogo web.
+- [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) — 5764⭐ · C++ — Terreno editável grande no Godot 4 (esculpir, pintar, plantar, clipmap/LOD); só Godot, ver ferramentas/repos-3d-do-reel.md.
+- [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel) — 4589⭐ · C++ — Voxel Tools: mundo voxel cavável/destrutível no Godot 4 (bloco ou suave, caverna e túnel); só Godot, ver ferramentas/repos-3d-do-reel.md.
 - [vasturiano/globe.gl](https://github.com/vasturiano/globe.gl) — 3272⭐ · HTML — Globo 3D interativo pronto (pontos, arcos, calor).
 - [BlueMap-Minecraft/BlueMap](https://github.com/BlueMap-Minecraft/BlueMap) — 2891⭐ · Java — Gera modelos 3D de mundos Minecraft e exibe em visualizador web; referência de mapa/mundo voxel.
 - [cartesiancs/map3d](https://github.com/cartesiancs/map3d) — 2737⭐ · TypeScript — Gera mapa 3D de cidade com prédios e ruas em react-three-fiber; cenário urbano a partir de dados reais.

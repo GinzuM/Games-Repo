@@ -25,6 +25,7 @@
 - [Elden Ring](referencias/elden-ring.md): soulslike de mundo aberto — Torrent, Sites of Grace e Stakes of Marika, mapa e exploração guiada por vista, Legacy Dungeons, Ashes of War, Spirit Ashes, crafting, builds; design visual (Erdtree como farol, paleta dourada, silhueta de chefes) e narrativa/missões/mundo (Shattering, 6 finais, questlines que mudam o mundo)
 - [Sites de ferramentas: iLovePDF e Convertio](ferramentas/sites-de-ferramentas-ilovepdf-convertio.md): uma página por tarefa, SEO programático, fluxo de 3 passos, freemium pelo custo, API/B2B e conversão no navegador com WASM
 - [Coddy](ferramentas/coddy.md): o Duolingo de programação — lição curta com código no navegador, streak/XP/energia, IA tutora socrática, conteúdo grátis vendendo ritmo
+- [Repos 3D do reel](ferramentas/repos-3d-do-reel.md): os "10 repositórios grátis pra jogos profissionais" 3D verificados — Jolt Physics (MIT, Horizon/Death Stranding 2, Godot 4.4+/WASM), Terrain3D (MIT, só Godot 4), Effekseer (MIT, efeito de partícula com runtime WebGL e export de sprite 2D), Voxel Tools/godot_voxel (MIT, mundo cavável só Godot), Recast Navigation (zlib, navmesh/multidão, JS/WASM); lista é Godot-desktop, não web; categorias sem nome com escolha nossa: Material Maker (textura), Mesh2Motion (animação, MIT/CC0, no navegador), meshoptimizer/gltfpack (modelo leve), THREE.Terrain (terreno procedural web), raylib (próprio motor)
 - [Códigos de erro](erros/README.md): seção reservada pra consultar falha por código — como buscar e como ler cada entrada
 - [Códigos HTTP](erros/http.md): 2xx/3xx que confundem, 4xx, 5xx e o 418 I'm a teapot, buscáveis por número, com onde está o erro e tratativa quase pronta
 - [Erros de rede e navegador](erros/rede-e-navegador.md): CORS, Failed to fetch, ERR_CONNECTION_REFUSED, ERR_NAME_NOT_RESOLVED, timeout, mixed content e códigos de fechamento de WebSocket
@@ -77,12 +78,12 @@
 - [Engines web 2D/3D](catalogo/categorias/engines-web-2d-3d.md): 43 repositórios
 - [Shaders e pós-processamento](catalogo/categorias/shaders-e-pos-processamento.md): 43 repositórios
 - [Multiplayer, rede e backend](catalogo/categorias/multiplayer-rede-e-backend.md): 41 repositórios
-- [Terreno, mundo e ambiente](catalogo/categorias/terreno-mundo-e-ambiente.md): 37 repositórios
+- [Terreno, mundo e ambiente](catalogo/categorias/terreno-mundo-e-ambiente.md): 39 repositórios
 - [Narrativa e diálogo](catalogo/categorias/narrativa-e-dialogo.md): 33 repositórios
 - [Python e RPG](catalogo/categorias/python-e-rpg.md): 25 repositórios
-- [Personagens e animação 3D](catalogo/categorias/personagens-e-animacao-3d.md): 24 repositórios
+- [Personagens e animação 3D](catalogo/categorias/personagens-e-animacao-3d.md): 25 repositórios
 - [2D, canvas e vetor](catalogo/categorias/2d-canvas-e-vetor.md): 21 repositórios
-- [Animação, tween e partículas](catalogo/categorias/animacao-tween-e-particulas.md): 20 repositórios
+- [Animação, tween e partículas](catalogo/categorias/animacao-tween-e-particulas.md): 21 repositórios
 - [Física e colisão](catalogo/categorias/fisica-e-colisao.md): 18 repositórios
 - [Publicação, venda e distribuição](catalogo/categorias/publicacao-venda-e-distribuicao.md): 16 repositórios
 - [Pagamentos e Pix](catalogo/categorias/pagamentos-e-pix.md): 16 repositórios

@@ -1,4 +1,4 @@
-# Animação, tween e partículas (20)
+# Animação, tween e partículas (21)
 
 - [juliangarnier/anime](https://github.com/juliangarnier/anime) — 76205⭐ · JavaScript — Animação JS leve p/ DOM, SVG e objetos (UI e sprite).
 - [motiondivision/motion](https://github.com/motiondivision/motion) — 37038⭐ · TypeScript — Animação declarativa moderna (sucessor do Framer Motion).
@@ -12,6 +12,7 @@
 - [tsparticles/tsparticles](https://github.com/tsparticles/tsparticles) — 9185⭐ · TypeScript — Partículas configuráveis (fundo, confete, neve, rede).
 - [mrdoob/stats.js](https://github.com/mrdoob/stats.js) — 9164⭐ · JavaScript — Medidor de FPS/ms p/ otimizar o jogo.
 - [tengbao/vanta](https://github.com/tengbao/vanta) — 7590⭐ · JavaScript — Fundos 3D animados prontos; menu principal e tela de título com movimento sem modelar nada.
+- [effekseer/Effekseer](https://github.com/effekseer/Effekseer) — 2994⭐ · C — Editor de efeito de partícula (magia/explosão/hit) com runtime Unity/Unreal/Godot/WebGL e export de sprite 2D; ver ferramentas/repos-3d-do-reel.md.
 - [drawcall/Proton](https://github.com/drawcall/Proton) — 2607⭐ · JavaScript — Engine de partículas 2D/3D p/ canvas/WebGL.
 - [georgealways/lil-gui](https://github.com/georgealways/lil-gui) — 1671⭐ · JavaScript — Painel de controles p/ ajustar parâmetro ao vivo (luz, física, shader).
 - [filippocalippo/StykAnimate-App](https://github.com/filippocalippo/StykAnimate-App) — 1671⭐ · JavaScript — App de animação de boneco de palito para Windows, Linux e navegador; rascunhar movimento e cutscene simples.

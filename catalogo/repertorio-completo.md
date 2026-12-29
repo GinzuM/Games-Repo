@@ -1,6 +1,6 @@
 # Repertório de repositórios para criar jogos e software
 
-Levantamento no GitHub em 20/12/2026, escopo aberto: **2827 repositórios verificados** (nome, link e estrelas conferidos na API) úteis para criar jogos em qualquer plataforma — navegador, PC, Android, Linux e consoles antigos via homebrew — e qualquer gênero ou mecânica: mundo aberto, linear, beat 'em up, jogo de luta personalizado estilo MUGEN, RPG (inclusive Python), texto, 2D e 3D. Renders, mecânicas, cenários, modelos, sons, ferramentas, frontend, UX/UI e design systems, interfaces gráficas desktop/mobile/terminal, backend/hosting/contas/banco/segurança, qualidade/testes/DevOps, plataformas prontas (CMS, loja, fórum, chat), mapas, pagamentos Pix e publicação/venda. A preferência do Ginzu é navegador, gráfico simples (PS1–PS3, low-poly, pixel art) e a stack Vercel + Supabase, mas o repertório não se limita a isso, pensando também em itch.io, lojas e emuladores.
+Levantamento no GitHub em 20/12/2026, escopo aberto: **2831 repositórios verificados** (nome, link e estrelas conferidos na API) úteis para criar jogos em qualquer plataforma — navegador, PC, Android, Linux e consoles antigos via homebrew — e qualquer gênero ou mecânica: mundo aberto, linear, beat 'em up, jogo de luta personalizado estilo MUGEN, RPG (inclusive Python), texto, 2D e 3D. Renders, mecânicas, cenários, modelos, sons, ferramentas, frontend, UX/UI e design systems, interfaces gráficas desktop/mobile/terminal, backend/hosting/contas/banco/segurança, qualidade/testes/DevOps, plataformas prontas (CMS, loja, fórum, chat), mapas, pagamentos Pix e publicação/venda. A preferência do Ginzu é navegador, gráfico simples (PS1–PS3, low-poly, pixel art) e a stack Vercel + Supabase, mas o repertório não se limita a isso, pensando também em itch.io, lojas e emuladores.
 
 Foram revisados milhares de candidatos de buscas por categoria; o ruído (debloat do Windows via `.ps1`, gráfico de dados, terminal web, companion de IA, ROM hack/decompilação sem ferramenta reutilizável, emulador puro sem valor de criação, joguinho tutorial sem destaque, crypto/aposta) foi removido. Restou só o que serve para criar jogo, montar a interface e o site em volta dele ou botar tudo online com segurança. Estrelas são sinal de adoção, não de qualidade absoluta.
 
@@ -26,12 +26,12 @@ Foram revisados milhares de candidatos de buscas por categoria; o ruído (debloa
 - **Engines web 2D/3D:** 43
 - **Shaders e pós-processamento:** 43
 - **Multiplayer, rede e backend:** 41
-- **Terreno, mundo e ambiente:** 37
+- **Terreno, mundo e ambiente:** 39
 - **Narrativa e diálogo:** 33
 - **Python e RPG:** 25
-- **Personagens e animação 3D:** 24
+- **Personagens e animação 3D:** 25
 - **2D, canvas e vetor:** 21
-- **Animação, tween e partículas:** 20
+- **Animação, tween e partículas:** 21
 - **Física e colisão:** 18
 - **Publicação, venda e distribuição:** 16
 - **Pagamentos e Pix:** 16
@@ -107,7 +107,7 @@ Foram revisados milhares de candidatos de buscas por categoria; o ruído (debloa
 | 29 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80.3k | Backend, hosting e APIs | Servidor web rápido com HTTPS automático, ótimo reverse proxy |
 | 30 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 79.6k | Backend, hosting e APIs | Motor de busca distribuído e RESTful |
 
-## Catálogo completo (2827 repositórios)
+## Catálogo completo (2831 repositórios)
 
 ### Engines web 2D/3D (43)
 
@@ -403,7 +403,7 @@ Foram revisados milhares de candidatos de buscas por categoria; o ruído (debloa
 | [detomon/BlipKit](https://github.com/detomon/BlipKit) | 44 | C | Biblioteca C que emula o som de chips antigos: SFX e música chiptune gerados no código. |
 | [patausx/descry](https://github.com/patausx/descry) | 44 | C++ | Tracker e instrumento ao vivo para Nintendo 3DS, com síntese e samples. |
 
-### Animação, tween e partículas (20)
+### Animação, tween e partículas (21)
 
 | Repositório | ⭐ | Linguagem | Para que serve |
 |---|---|---|---|
@@ -427,6 +427,7 @@ Foram revisados milhares de candidatos de buscas por categoria; o ruído (debloa
 | [LottieFiles/dotlottie-web](https://github.com/LottieFiles/dotlottie-web) | 982 | TypeScript | Player Lottie/dotLottie rápido em Rust/WASM; animação vetorial leve em menu e HUD web. |
 | [nudibranchrecords/hedron](https://github.com/nudibranchrecords/hedron) | 518 | JavaScript | Apresentações visuais ao vivo com criações Three.js; fundos e efeitos reativos para jogo/show. |
 | [HarukiExplorer/TsubuNova](https://github.com/HarukiExplorer/TsubuNova) | 180 | JavaScript | Editor de VFX 3D no navegador: partículas e shaders exportáveis p/ engines. |
+| [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | 3.0k | C | Editor de efeito de partícula (magia/explosão/hit) com runtime Unity/Unreal/Godot/WebGL e export de sprite 2D; ver ferramentas/repos-3d-do-reel.md. |
 
 ### Assets, modelos e otimização (91)
 
@@ -1316,7 +1317,7 @@ Foram revisados milhares de candidatos de buscas por categoria; o ruído (debloa
 | [bbbbbr/gimp-rom-bin](https://github.com/bbbbbr/gimp-rom-bin) | 103 | C | Plugin do GIMP p/ ler e gravar tiles/sprites de ROM de SNES, NES, GB, GBA e Mega Drive. |
 | [AerialX/PSL1GHT](https://github.com/AerialX/PSL1GHT) | 58 | C | SDK open-source p/ PlayStation 3 homebrew. |
 
-### Personagens e animação 3D (24)
+### Personagens e animação 3D (25)
 
 | Repositório | ⭐ | Linguagem | Para que serve |
 |---|---|---|---|
@@ -1344,8 +1345,9 @@ Foram revisados milhares de candidatos de buscas por categoria; o ruído (debloa
 | [Kirakun0328/text-to-vrma](https://github.com/Kirakun0328/text-to-vrma) | 235 | JavaScript | Gera animação de avatar VRM a partir de texto (text-to-motion); movimento de personagem sem captura. |
 | [Kariaro/VRigUnity](https://github.com/Kariaro/VRigUnity) | 227 | C# | Rastreamento de mãos para avatar VRM no Unity usando MediaPipe. |
 | [tattn/VRMKit](https://github.com/tattn/VRMKit) | 207 | Swift | Loader e renderizador VRM em Swift; avatar 3D em app Apple. |
+| [Mesh2Motion/mesh2motion-app](https://github.com/Mesh2Motion/mesh2motion-app) | 4.0k | TypeScript | Mixamo aberto no navegador sem conta: encaixa esqueleto (humano/animal) e exporta GLB animado; ver ferramentas/repos-3d-do-reel.md. |
 
-### Terreno, mundo e ambiente (37)
+### Terreno, mundo e ambiente (39)
 
 | Repositório | ⭐ | Linguagem | Para que serve |
 |---|---|---|---|
@@ -1386,6 +1388,8 @@ Foram revisados milhares de candidatos de buscas por categoria; o ruído (debloa
 | [cyanfish-x/tellux](https://github.com/cyanfish-x/tellux) | 224 | TypeScript | Engine 3D de Terra em Three.js: terreno, 3D Tiles, atmosfera e nuvens para mundo aberto. |
 | [raguilar011095/planet_heightmap_generation](https://github.com/raguilar011095/planet_heightmap_generation) | 173 | JavaScript | Estúdio web de geração de planeta: tectônica, clima e heightmap. |
 | [maxliebscher/WeedsJS](https://github.com/maxliebscher/WeedsJS) | 161 | JavaScript | Grama, plantação e flores procedurais para Three.js/WebGPU; vegetação de cenário. |
+| [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | 5.8k | C++ | Terreno editável grande no Godot 4 (esculpir, pintar, plantar, clipmap/LOD); só Godot, ver ferramentas/repos-3d-do-reel.md. |
+| [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel) | 4.6k | C++ | Voxel Tools: mundo voxel cavável/destrutível no Godot 4 (bloco ou suave, caverna e túnel); só Godot, ver ferramentas/repos-3d-do-reel.md. |
 
 ### Narrativa e diálogo (33)
 

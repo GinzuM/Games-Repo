@@ -8849,6 +8849,18 @@
   "origem": "buscas frontend/ux/backend 2026-12-20"
  },
  {
+  "nome": "TokisanGames/Terrain3D",
+  "url": "https://github.com/TokisanGames/Terrain3D",
+  "estrelas": 5764,
+  "linguagem": "C++",
+  "descricao_github": "A high performance, editable terrain system for Godot 4.",
+  "licenca": "MIT",
+  "ultimo_push": "2026-12-29",
+  "categoria": "Terreno, mundo e ambiente",
+  "para_que_serve": "Terreno editável grande no Godot 4 (esculpir, pintar, plantar, clipmap/LOD); só Godot, ver ferramentas/repos-3d-do-reel.md.",
+  "origem": "reel @ogustavohenriquex 2026-12-29"
+ },
+ {
   "nome": "partykit/partykit",
   "url": "https://github.com/partykit/partykit",
   "estrelas": 5761,
@@ -10216,6 +10228,18 @@
   "origem": "revisão consoles/backend/mapas/pix"
  },
  {
+  "nome": "Zylann/godot_voxel",
+  "url": "https://github.com/Zylann/godot_voxel",
+  "estrelas": 4589,
+  "linguagem": "C++",
+  "descricao_github": "Voxel module for Godot Engine",
+  "licenca": "MIT",
+  "ultimo_push": "2026-12-29",
+  "categoria": "Terreno, mundo e ambiente",
+  "para_que_serve": "Voxel Tools: mundo voxel cavável/destrutível no Godot 4 (bloco ou suave, caverna e túnel); só Godot, ver ferramentas/repos-3d-do-reel.md.",
+  "origem": "reel @ogustavohenriquex 2026-12-29"
+ },
+ {
   "nome": "thedmd/imgui-node-editor",
   "url": "https://github.com/thedmd/imgui-node-editor",
   "estrelas": 4574,
@@ -10872,6 +10896,18 @@
   "categoria": "Engines web 2D/3D",
   "para_que_serve": "Engine HTML5 mobile 2D/3D muito usada em jogos web asiáticos.",
   "origem": "curado inicial"
+ },
+ {
+  "nome": "Mesh2Motion/mesh2motion-app",
+  "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+  "estrelas": 4026,
+  "linguagem": "TypeScript",
+  "descricao_github": "Import a 3D Model and automatically assign and export animations",
+  "licenca": "MIT (código) / CC0 (animações)",
+  "ultimo_push": "2026-12-29",
+  "categoria": "Personagens e animação 3D",
+  "para_que_serve": "Mixamo aberto no navegador sem conta: encaixa esqueleto (humano/animal) e exporta GLB animado; ver ferramentas/repos-3d-do-reel.md.",
+  "origem": "categoria do reel @ogustavohenriquex, escolha nossa 2026-12-29"
  },
  {
   "nome": "tildearrow/furnace",
@@ -13071,6 +13107,18 @@
   "categoria": "Narrativa e diálogo",
   "para_que_serve": "Criar ficção interativa/história ramificada no navegador.",
   "origem": "curado inicial"
+ },
+ {
+  "nome": "effekseer/Effekseer",
+  "url": "https://github.com/effekseer/Effekseer",
+  "estrelas": 2994,
+  "linguagem": "C",
+  "descricao_github": "Particle effect editing tool for games",
+  "licenca": "MIT",
+  "ultimo_push": "2026-12-29",
+  "categoria": "Animação, tween e partículas",
+  "para_que_serve": "Editor de efeito de partícula (magia/explosão/hit) com runtime Unity/Unreal/Godot/WebGL e export de sprite 2D; ver ferramentas/repos-3d-do-reel.md.",
+  "origem": "reel @ogustavohenriquex 2026-12-29"
  },
  {
   "nome": "fangpenlin/avataaars-generator",
