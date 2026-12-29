@@ -45,6 +45,13 @@
 - [Labs e treino](seguranca/labs-e-treino.md): DVWA, Juice Shop, WebGoat, Metasploitable, VulnHub, TryHackMe, Hack The Box, PortSwigger Academy, OverTheWire, picoCTF/CyLab, Hacker101, pwn.college, CyberDefenders — o que é grátis, ordem de estudo e sessão purple team
 - [OSINT de pessoas defensivo](seguranca/osint-pessoas.md): auditar a própria exposição com Sherlock/Maigret, Have I Been Pwned, EXIF com ExifTool, busca reversa de imagem e redução de pegada digital, limites LGPD, nada de doxxing
 
+- [Estudos](estudos/README.md): sites de estudo em geral por objetivo — programação, redes/TI, idiomas, matemática/ciências, faculdade aberta e técnicas de estudo, com o que é grátis e o limite
+- [Estudo de programação](estudos/programacao.md): freeCodeCamp, CS50, Exercism, Codewars, LeetCode, The Odin Project, MDN, W3Schools, Roadmap.sh, Kaggle Learn — formato, nível, português, grátis × pago
+- [Estudo de redes e TI](estudos/redes-e-ti.md): Cisco NetAcad/Skills for All, Professor Messer (CompTIA), NIC.br/EGI (IPv6, BGP, RPKI), Linux Foundation (LFS101)
+- [Estudo de idiomas](estudos/idiomas.md): Duolingo pro hábito diário, Anki pra repetição espaçada
+- [Matemática e ciências](estudos/matematica-e-ciencias.md): Khan Academy em português alinhada à BNCC, base que aparece em subnetting
+- [Faculdade aberta](estudos/faculdade-aberta.md): Coursera (audit acabou, prévia do 1º módulo), edX audit, MIT OpenCourseWare, Fundação Estudar/Na Prática, Sebrae, FGV (declaração, não certificado), Escola Virtual Bradesco, DIO, Alura, SENAI Play — conteúdo grátis × certificado grátis
+- [Técnicas de estudo](estudos/tecnicas-de-estudo.md): repetição espaçada/Anki, prática ativa, intercalar, Pomodoro, projeto junto, armadilhas
 - [Técnicas](tecnicas/README.md): seção de técnicas de construção de jogo — o mecanismo por trás do bonito e do rápido
 - [Otimização de jogo](tecnicas/otimizacao.md): Frustum Culling, Occlusion Culling e LOD explicados a fundo (Unity/Unreal/Godot/Three.js/web, custo e armadilha) e as irmãs pra web/celular — object pooling, sprite atlas, batching/instancing, dirty rectangles/cache de tile, particionamento espacial, chunk/streaming, mipmap, compressão de textura, draw calls, partículas, DPR cap, lógica fixa com interpolação, medir FPS de verdade; aplicação no Reino Minado (70–75 fps), BuddyPoke e mini-me/Room
 

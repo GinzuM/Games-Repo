@@ -17,7 +17,9 @@ São **2.827 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 7. **Quer aprender pentest, defesa e ethical hacking?** [`seguranca/`](seguranca/README.md) é a seção red+blue: [`seguranca/pentest-ferramentas.md`](seguranca/pentest-ferramentas.md) (Kali, AutoTor, Nmap, Burp, ZAP, Metasploit, sqlmap, Nuclei, BloodHound — por fase, com comando em lab e defesa correspondente), [`seguranca/defesa-blue-team.md`](seguranca/defesa-blue-team.md) (Wazuh, Zeek, Suricata, Sigma, YARA, MITRE ATT&CK, hardening, log, mini-SOC), [`seguranca/labs-e-treino.md`](seguranca/labs-e-treino.md) (DVWA, Juice Shop, WebGoat, TryHackMe, Hack The Box, PortSwigger Academy, OverTheWire, picoCTF, Hacker101, pwn.college, CyberDefenders — o que é grátis) e [`seguranca/osint-pessoas.md`](seguranca/osint-pessoas.md) (auditar a própria exposição, Sherlock/Maigret/EXIF, limites LGPD). Regra de ouro: só lab próprio ou alvo com autorização escrita.
 
-8. **Jogo engasgando ou querendo nascer rápido?** [`tecnicas/otimizacao.md`](tecnicas/otimizacao.md) documenta Frustum Culling, Occlusion Culling e LOD (do reel do @canalspawayz) e as técnicas irmãs pra web/celular: object pooling, sprite atlas, batching/instancing, cache de tile, particionamento espacial, chunk/streaming, mipmap, compressão de textura, draw calls, partículas, DPR cap, lógica fixa com interpolação e medição de FPS de verdade — com aplicação no Reino Minado (meta 70–75 fps), BuddyPoke e mini-me/Room.
+8. **Quer estudar (programação, redes, idioma, faculdade)?** [`estudos/`](estudos/README.md) é a seção de sites de estudo em geral, com subdivisão por área: [`estudos/programacao.md`](estudos/programacao.md) (freeCodeCamp, CS50, Exercism, LeetCode, Odin, MDN), [`estudos/redes-e-ti.md`](estudos/redes-e-ti.md) (NetAcad, Professor Messer, NIC.br, Linux Foundation), [`estudos/idiomas.md`](estudos/idiomas.md) (Duolingo, Anki), [`estudos/matematica-e-ciencias.md`](estudos/matematica-e-ciencias.md) (Khan Academy), [`estudos/faculdade-aberta.md`](estudos/faculdade-aberta.md) (Coursera, edX, MIT OCW, FGV, Bradesco, Sebrae, DIO — conteúdo grátis × certificado grátis) e [`estudos/tecnicas-de-estudo.md`](estudos/tecnicas-de-estudo.md) (repetição espaçada, prática ativa, Pomodoro).
+
+9. **Jogo engasgando ou querendo nascer rápido?** [`tecnicas/otimizacao.md`](tecnicas/otimizacao.md) documenta Frustum Culling, Occlusion Culling e LOD (do reel do @canalspawayz) e as técnicas irmãs pra web/celular: object pooling, sprite atlas, batching/instancing, cache de tile, particionamento espacial, chunk/streaming, mipmap, compressão de textura, draw calls, partículas, DPR cap, lógica fixa com interpolação e medição de FPS de verdade — com aplicação no Reino Minado (meta 70–75 fps), BuddyPoke e mini-me/Room.
 
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
@@ -111,6 +113,14 @@ osint/
 tecnicas/
   README.md                <- técnicas de construção: o mecanismo por trás do jogo
   otimizacao.md            <- frustum/occlusion culling, LOD, pooling, atlas, instancing, FPS
+estudos/
+  README.md                <- sites de estudo em geral, por objetivo
+  programacao.md           <- freeCodeCamp, CS50, Exercism, LeetCode, Odin, MDN, Kaggle
+  redes-e-ti.md            <- NetAcad, Professor Messer, NIC.br/EGI, Linux Foundation
+  idiomas.md               <- Duolingo (hábito) + Anki (memória)
+  matematica-e-ciencias.md <- Khan Academy em português, base pra subnetting
+  faculdade-aberta.md      <- Coursera, edX, MIT OCW, FGV, Bradesco, Sebrae, DIO, SENAI
+  tecnicas-de-estudo.md    <- repetição espaçada, prática ativa, Pomodoro, projeto junto
 seguranca/
   README.md                <- red+blue juntos, regra de ouro, trilha de estudo, Artex
   pentest-ferramentas.md   <- Kali, Nmap, Burp, ZAP, Metasploit, sqlmap, Nuclei, AD
