@@ -4,7 +4,7 @@ Onde treinar ataque e defesa **legalmente**: app vulnerável de propósito na su
 
 > ⚠️ **Regra de ouro: só lab próprio ou autorização explícita, por escrito, do dono do sistema.** Técnica aprendida aqui em sistema de terceiro sem permissão é crime no Brasil (Lei 12.737/2012) e demissão em qualquer lugar. App vulnerável **nunca** vai pra internet nem pra rede da empresa/casa sem isolamento: prenda em `127.0.0.1`, use rede host-only/interna, desligue quando terminar. Se a porta aparece como `0.0.0.0` no `docker ps`, qualquer um na sua rede alcança o alvo — corrija antes de brincar.
 
-Verificado em 2026-12-27: repositórios oficiais no GitHub (existência, atividade, licença, instalação) e páginas das plataformas quanto ao que é grátis. Plano gratuito muda sem aviso; confira na plataforma antes de contar com um limite.
+Verificado em 2026-12-27 (Hacker101 e pwn.college conferidos em 2026-12-29): repositórios oficiais no GitHub (existência, atividade, licença, instalação) e páginas das plataformas quanto ao que é grátis. Plano gratuito muda sem aviso; confira na plataforma antes de contar com um limite.
 
 ## Apps vulneráveis pra subir local (Docker)
 
@@ -68,10 +68,12 @@ Rede **host-only ou interna**, nunca bridged: máquina feita pra ser invadida, s
 | **PortSwigger Web Security Academy** [portswigger.net/web-security](https://portswigger.net/web-security) | **Tudo grátis**: teoria + laboratório por falha web (SQLi, XSS, SSRF, access control…) | Nada na Academy (Burp Pro é outro produto) | Web a fundo, do básico ao avançado — provavelmente o melhor curso grátis de web |
 | **OverTheWire** [overthewire.org](https://overthewire.org/) | **Tudo grátis**: wargames por SSH, nível a nível | — | Linux/terminal: comece pelo **Bandit** |
 | **picoCTF / CyLab Security Academy** [picoctf.org](https://picoctf.org/) | **Tudo grátis**: picoGym (prática permanente) + competição anual; em 2026 a plataforma passou a CyLab Security Academy (Carnegie Mellon), progresso mantido | — | CTF pra iniciante: web, cripto, forense, reversa em desafio curto |
+| **Hacker101** [hacker101.com](https://www.hacker101.com/) | **Tudo grátis**: videoaulas da HackerOne (playlists Newcomers e Burp Suite) + CTF com dezenas de níveis de falha web real (SQLi, XSS, autenticação…), dicas progressivas; precisa de conta HackerOne gratuita | — (26 pontos no CTF deixam elegível a convite pra programa privado de bug bounty) | Web no estilo bug bounty: achar, explorar e **reportar** bem |
+| **pwn.college** [pwn.college](https://pwn.college/) | **Tudo grátis**: plataforma da Arizona State University, dojos com aula + desafio no terminal/VS Code do navegador, sem instalar nada; Getting Started (Linux Luminarium etc.) e Core Material com faixas (belts) até a azul | — | Baixo nível a fundo: Linux, assembly, reversa e exploração de binário; pede constância, é currículo universitário |
 | **CyberDefenders** [cyberdefenders.org](https://cyberdefenders.org/) | Labs grátis de investigação (PCAP, memória, log, SIEM), com limite de máquina/trial | Pro: mais labs e trilhas | Blue team/DFIR com evidência de verdade |
 | **Blue Team Labs Online (BTLO)** [blueteamlabs.online](https://blueteamlabs.online/) | Desafios grátis de investigação (phishing, log, forense, threat hunting) | PRO: catálogo maior | Blue team gamificado, iniciante→intermediário |
 
-Leitura prática: **PortSwigger + OverTheWire + picoCTF são grátis sem asterisco** e rendem meses. TryHackMe/HTB grátis rendem bem no começo; pague só quando o limite grátis for o seu gargalo real, não por ansiedade. CyberDefenders/BTLO são o contrapeso blue: é onde você treina investigar o que o red fez.
+Leitura prática: **PortSwigger + OverTheWire + picoCTF + Hacker101 + pwn.college são grátis sem asterisco** e rendem meses. TryHackMe/HTB grátis rendem bem no começo; pague só quando o limite grátis for o seu gargalo real, não por ansiedade. CyberDefenders/BTLO são o contrapeso blue: é onde você treina investigar o que o red fez. Hacker101 é a ponte pra bug bounty de verdade (a conta e o relatório já são os da HackerOne); pwn.college é a faculdade grátis de baixo nível — não poste writeup dos desafios, é material de aula usado pra avaliar aluno.
 
 > Plataforma é ambiente autorizado por desenho: atacar a máquina/sala que ela te deu é o combinado. Sair do escopo (infra da plataforma, outro usuário) não é.
 
@@ -80,11 +82,11 @@ Leitura prática: **PortSwigger + OverTheWire + picoCTF são grátis sem asteris
 Pensada pra quem já é de TI (rede/Linux não é zero) e quer os dois lados sem se perder:
 
 1. **Base de terminal e rede (1–2 semanas, paralelo ao resto):** OverTheWire Bandit inteiro; TryHackMe Pre Security nas partes que faltarem. Sem terminal confortável, todo o resto trava.
-2. **Web guiado:** PortSwigger Academy na ordem SQLi → XSS → access control → SSRF, fazendo o lab depois de ler. Em paralelo, WebGoat/DVWA local na mesma falha da semana.
+2. **Web guiado:** PortSwigger Academy na ordem SQLi → XSS → access control → SSRF, fazendo o lab depois de ler. Em paralelo, WebGoat/DVWA local na mesma falha da semana. Quando quiser o clima de bug bounty, Hacker101: playlists Newcomers/Burp e os níveis fáceis do CTF.
 3. **Primeiro lab próprio completo:** Juice Shop local + DVWA no *impossible* lendo a correção. Anote: falha, exploração, correção, log que gerou.
 4. **Máquina inteira:** Metasploitable 2/3 ou VulnHub fácil na rede isolada: enumeração → acesso → escalação, escrevendo o passo a passo como se fosse relatório.
 5. **Blue em cima do que você já atacou:** suba o mini-SOC de `defesa-blue-team.md` (Wazuh + agente na VM vítima, Suricata na rede de lab) e repita os ataques dos passos 3–4 olhando o alerta. CyberDefenders/BTLO grátis pra treinar investigação com evidência alheia.
-6. **Sem roteiro:** Hack The Box (máquina fácil ativa) e picoCTF nos fins de semana; TryHackMe sala blue/SOC quando quiser o lado defensor guiado.
+6. **Sem roteiro:** Hack The Box (máquina fácil ativa) e picoCTF nos fins de semana; TryHackMe sala blue/SOC quando quiser o lado defensor guiado. Pra aprofundar baixo nível com currículo, pwn.college na ordem dos dojos (Linux Luminarium → Intro to Cybersecurity → faixas).
 7. **Repetir o ciclo por técnica MITRE:** escolha uma técnica (ex.: T1110 Brute Force), ataque no lab, detecte, ajuste regra, pinte no Navigator só depois de testado.
 
 Regra de ritmo: **terminou um lab, escreva 5 linhas** — o que era, como entrou, como corrige, que log/alerta gerou, o que faria diferente. Quem só coleta flag esquece; quem escreve, vira repertório (e portfólio).
@@ -120,4 +122,4 @@ Variações quando isso ficar fácil: upload de arquivo no DVWA e FIM do Wazuh p
 - [ ] Download de VM/imagem só da fonte oficial, hash conferido quando publicado
 - [ ] Escopo escrito pra qualquer teste fora do seu lab: dono, sistema, janela, o que pode e o que não pode
 
-Fontes: [DVWA](https://github.com/digininja/DVWA), [Juice Shop](https://github.com/juice-shop/juice-shop), [WebGoat](https://github.com/WebGoat/WebGoat), [Metasploitable3](https://github.com/rapid7/metasploitable3), [VulnHub](https://www.vulnhub.com/), [TryHackMe](https://tryhackme.com/), [Hack The Box](https://www.hackthebox.com/), [PortSwigger Web Security Academy](https://portswigger.net/web-security), [OverTheWire](https://overthewire.org/), [picoCTF](https://picoctf.org/), [CyberDefenders](https://cyberdefenders.org/), [Blue Team Labs Online](https://blueteamlabs.online/). Verificação feita em 2026-12-27; limites gratuitos e licenças conferem com as fontes oficiais nessa data e podem mudar.
+Fontes: [DVWA](https://github.com/digininja/DVWA), [Juice Shop](https://github.com/juice-shop/juice-shop), [WebGoat](https://github.com/WebGoat/WebGoat), [Metasploitable3](https://github.com/rapid7/metasploitable3), [VulnHub](https://www.vulnhub.com/), [TryHackMe](https://tryhackme.com/), [Hack The Box](https://www.hackthebox.com/), [PortSwigger Web Security Academy](https://portswigger.net/web-security), [OverTheWire](https://overthewire.org/), [picoCTF](https://picoctf.org/), [Hacker101](https://www.hacker101.com/), [pwn.college](https://pwn.college/dojos), [CyberDefenders](https://cyberdefenders.org/), [Blue Team Labs Online](https://blueteamlabs.online/). Verificação feita em 2026-12-27 (Hacker101 e pwn.college em 2026-12-29); limites gratuitos e licenças conferem com as fontes oficiais nessas datas e podem mudar.
