@@ -25,6 +25,8 @@ São **2.831 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 11. **Jogo engasgando ou querendo nascer rápido?** [`tecnicas/otimizacao.md`](tecnicas/otimizacao.md) documenta Frustum Culling, Occlusion Culling e LOD (do reel do @canalspawayz) e as técnicas irmãs pra web/celular: object pooling, sprite atlas, batching/instancing, cache de tile, particionamento espacial, chunk/streaming, mipmap, compressão de textura, draw calls, partículas, DPR cap, lógica fixa com interpolação e medição de FPS de verdade, mais o que o vídeo "A Arte de OTIMIZAR Jogos" (Artur Mendes) acrescenta: bolha de simulação/simulation LOD, loading escondido (airlock), disco e rede (compressão, packing, duplicação medida), quadrático escondido no boot (caso t0st/GTA Online) e gambiarra de reuso — com aplicação no Reino Minado (meta 70–75 fps), BuddyPoke e mini-me/Room.
 
+12. **Quer montar coisa física com Arduino/ESP32?** [`arduino/`](arduino/README.md) é o batidão completo: [`arduino/placas.md`](arduino/placas.md) (Uno R3/R4, Nano, Mega, Leonardo, Pro Mini, Due, Zero, MKR, Nano 33, Portenta, Giga, clones, ESP32/ESP8266 e Pico — MCU, memória, pinos, tensão, preço BR e qual comprar), [`arduino/como-programar.md`](arduino/como-programar.md) (IDE, PlatformIO, driver, bootloader, ICSP, upload tintin por tintin e troubleshooting), [`arduino/eletronica-e-pecas.md`](arduino/eletronica-e-pecas.md) (Ohm, sensor, relé, motor, display, protoboard, solda e segurança elétrica) e [`arduino/projetos.md`](arduino/projetos.md) (**200 projetos do GitHub verificados** por categoria — robótica, automação, IoT, wearables, música, jogos/controles, CNC/3D, drones, meteo, segurança/lab e arte — com peças, custo estimado, dificuldade e licença), mais trilha de aprendizado e kit inicial com custo no índice da seção.
+
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
 ## Preferências do Ginzu (resumo)
@@ -131,6 +133,13 @@ estudos/
   matematica-e-ciencias.md <- Khan Academy em português, base pra subnetting
   faculdade-aberta.md      <- Coursera, edX, MIT OCW, FGV, Bradesco, Sebrae, DIO, SENAI
   tecnicas-de-estudo.md    <- repetição espaçada, prática ativa, Pomodoro, projeto junto
+arduino/
+  README.md                <- batidão: índice, trilha de aprendizado, kit inicial com custo
+  placas.md                <- todos os modelos + clones + ESP32/Pico, preço BR, qual comprar
+  como-programar.md        <- IDE/PlatformIO, driver, bootloader, ICSP, upload, troubleshooting
+  eletronica-e-pecas.md    <- Ohm, sensores, relé, motor, display, solda, segurança elétrica
+  projetos.md              <- 200 projetos do GitHub verificados, por categoria, com custo/dificuldade
+  fontes.md                <- método, origem de preço/spec, o que não foi verificado
 seguranca/
   README.md                <- red+blue juntos, regra de ouro, trilha de estudo, Artex
   pentest-ferramentas.md   <- Kali, Nmap, Burp, ZAP, Metasploit, sqlmap, Nuclei, AD
