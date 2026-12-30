@@ -29,6 +29,8 @@ São **2.831 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 13. **Steam Deck quebrado ou pra consertar?** [`steam-deck/`](steam-deck/README.md) é a seção de manutenção total: modelos LCD/OLED e hardware completo, [`steam-deck/diagnostico.md`](steam-deck/diagnostico.md) (árvore de testes por sintoma — não liga, não carrega, sem imagem, drift, superaquece, bateria, WiFi, SSD, USB-C, loop de boot — do mais básico/menos intrusivo/mais barato ao mais complexo, com o que cada resultado indica), [`steam-deck/reparos.md`](steam-deck/reparos.md) (desmontar e trocar qualquer peça tintin por tintin: SSD, bateria, tela, analógico Hall, botões, ventoinha, placa; ferramentas, parafusos, tempo e dificuldade), [`steam-deck/pecas-e-precos.md`](steam-deck/pecas-e-precos.md) (preço BR verificado, onde comprar e o que NÃO serve entre LCD e OLED) e [`steam-deck/seguranca-e-fontes.md`](steam-deck/seguranca-e-fontes.md) (bateria de lítio, ESD, garantia/RMA no Brasil, quando não vale consertar e fontes/vídeos).
 
+14. **Personagem 3D que pendura em borda e cai de ragdoll?** [`tecnicas/unreal-gasp-ledge-ragdoll.md`](tecnicas/unreal-gasp-ledge-ragdoll.md) destrincha o reel do locodev.dev: GASP da Epic (motion matching em vez de máquina de estados, 500+ animações, ragdoll motorizado e get-up na 5.8), ledge system camada por camada (trace acha a borda, estado pendurado, motion warping cola a mão, IK planta mão e pé), ragdoll físico (physics asset, blend, levantar sem tranco) e o mercado de templates prontos — com o que dá pra reaproveitar em jogo web (raycast de borda, state machine de traversal, IK simples) e o que é só Unreal.
+
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
 ## Preferências do Ginzu (resumo)
@@ -127,6 +129,7 @@ tecnicas/
   otimizacao.md            <- frustum/occlusion culling, LOD, pooling, atlas, instancing, FPS, bolha de simulação, loading escondido, caso t0st
   sprite-stacking.md       <- falso 3D 2.5D: fatias 2D empilhadas, squash, cache, ply2d
   grama.md                 <- grama viva: card/lâmina, instancing, vento, bend map, LOD
+  unreal-gasp-ledge-ragdoll.md <- UE5: GASP/motion matching, ledge por trace+IK, ragdoll e get-up, templates
 estudos/
   README.md                <- sites de estudo em geral, por objetivo
   programacao.md           <- freeCodeCamp, CS50, Exercism, LeetCode, Odin, MDN, Kaggle
