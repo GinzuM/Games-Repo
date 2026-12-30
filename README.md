@@ -31,6 +31,8 @@ São **2.831 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 14. **Personagem 3D que pendura em borda e cai de ragdoll?** [`tecnicas/unreal-gasp-ledge-ragdoll.md`](tecnicas/unreal-gasp-ledge-ragdoll.md) destrincha o reel do locodev.dev: GASP da Epic (motion matching em vez de máquina de estados, 500+ animações, ragdoll motorizado e get-up na 5.8), ledge system camada por camada (trace acha a borda, estado pendurado, motion warping cola a mão, IK planta mão e pé), ragdoll físico (physics asset, blend, levantar sem tranco) e o mercado de templates prontos — com o que dá pra reaproveitar em jogo web (raycast de borda, state machine de traversal, IK simples) e o que é só Unreal.
 
+15. **Ataque sem graça, impacto que não pesa?** [`tecnicas/juice-ataque-de-gelo.md`](tecnicas/juice-ataque-de-gelo.md) documenta juice/game feel em camadas a partir do reel do vasilev.yegor (“8 steps to a juicy ice attack”, sem inventar os passos do vídeo): antecipação, projétil com rastro, impacto com flash/hitstop/shake em dose, cristalização no alvo, som em camadas, resíduo que derrete e quebra — com timing/easing, leitura sem esconder número, pooling de partícula e aplicação no Reino Minado e no Halloween.
+
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
 ## Preferências do Ginzu (resumo)
@@ -133,6 +135,7 @@ tecnicas/
   sprite-stacking.md       <- falso 3D 2.5D: fatias 2D empilhadas, squash, cache, ply2d
   grama.md                 <- grama viva: card/lâmina, instancing, vento, bend map, LOD
   unreal-gasp-ledge-ragdoll.md <- UE5: GASP/motion matching, ledge por trace+IK, ragdoll e get-up, templates
+  juice-ataque-de-gelo.md <- juice em camadas: antecipação, rastro, impacto, cristalização, som, resíduo, pooling
 estudos/
   README.md                <- sites de estudo em geral, por objetivo
   programacao.md           <- freeCodeCamp, CS50, Exercism, LeetCode, Odin, MDN, Kaggle
