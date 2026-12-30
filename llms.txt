@@ -68,6 +68,12 @@
 - [Eletrônica e peças](arduino/eletronica-e-pecas.md): Lei de Ohm, pull-up/divisor, sensores (DHT, HC-SR04, PIR, MPU6050, BME280), relé/transistor/MOSFET, motor/servo/passo e drivers, displays, HC-05/nRF24/LoRa, protoboard, solda e segurança elétrica (rede AC só com isolamento/relé em caixa)
 - [200 projetos Arduino](arduino/projetos.md): 200 projetos do GitHub verificados em 2026-12-29 (existência, atividade e licença) por categoria — robótica, automação residencial, IoT, wearables, música, jogos/controles, CNC/impressora 3D, drones, estação meteorológica, segurança/lab autorizado, LED/arte interativa — com peças, custo médio estimado BR, dificuldade e roteiro montar/programar
 
+- [Steam Deck](steam-deck/README.md): manutenção total — modelos LCD 64/256/512 e OLED 512/1TB, como identificar, hardware completo (APU, RAM, SSD 2230, bateria, tela, controles), SteamOS/BIOS/recovery, Windows, garantia/RMA no Brasil e quando não vale consertar
+- [Diagnóstico do Steam Deck](steam-deck/diagnostico.md): Deck sem funcionar, testes em ordem do mais básico/menos intrusivo/mais comum/mais barato ao mais complexo por sintoma — não liga, não carrega/LED, sem imagem, tela, drift, botão/gatilho, superaquece, ventoinha, bateria/inchada, WiFi/Bluetooth, SSD, som, USB-C/dock, microSD, loop de boot/SteamOS, BIOS, placa/curto; battery storage mode, reset EC, calibração, multímetro; o que cada resultado indica, peça provável e custo
+- [Reparos do Steam Deck](steam-deck/reparos.md): desmontar e trocar qualquer peça tintin por tintin — ferramentas, parafusos exatos LCD x OLED, ordem de abertura, bateria primeiro, SSD, bateria colada, tela, analógico/GuliKit Hall, botões/gatilhos, trackpads, ventoinha/pasta térmica, carcaça, placa-mãe, falantes, WiFi, USB-C soldado; tempo, dificuldade e cuidados (ZIF, ESD, autorroscante)
+- [Peças e preços Steam Deck](steam-deck/pecas-e-precos.md): reposição com preço BR verificado em 2026-12-29 e onde comprar (iFixit, Mercado Livre, AliExpress), compatibilidade LCD x OLED e o que não serve entre modelos
+- [Segurança e fontes Steam Deck](steam-deck/seguranca-e-fontes.md): bateria de lítio (inchaço, perfuração, descarte no Brasil), ESD, garantia/RMA sem suporte oficial Valve no Brasil, vender pra peças, fontes iFixit/Valve e vídeos de manutenção garimpados
+
 ## Categorias
 - [Backend, hosting e APIs](catalogo/categorias/backend-hosting-e-apis.md): 398 repositórios
 - [Gêneros, templates e exemplos](catalogo/categorias/generos-templates-e-exemplos.md): 307 repositórios

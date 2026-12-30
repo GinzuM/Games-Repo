@@ -27,6 +27,8 @@ São **2.831 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 12. **Quer montar coisa física com Arduino/ESP32?** [`arduino/`](arduino/README.md) é o batidão completo: [`arduino/placas.md`](arduino/placas.md) (Uno R3/R4, Nano, Mega, Leonardo, Pro Mini, Due, Zero, MKR, Nano 33, Portenta, Giga, clones, ESP32/ESP8266 e Pico — MCU, memória, pinos, tensão, preço BR e qual comprar), [`arduino/como-programar.md`](arduino/como-programar.md) (IDE, PlatformIO, driver, bootloader, ICSP, upload tintin por tintin e troubleshooting), [`arduino/eletronica-e-pecas.md`](arduino/eletronica-e-pecas.md) (Ohm, sensor, relé, motor, display, protoboard, solda e segurança elétrica) e [`arduino/projetos.md`](arduino/projetos.md) (**200 projetos do GitHub verificados** por categoria — robótica, automação, IoT, wearables, música, jogos/controles, CNC/3D, drones, meteo, segurança/lab e arte — com peças, custo estimado, dificuldade e licença), mais trilha de aprendizado e kit inicial com custo no índice da seção.
 
+13. **Steam Deck quebrado ou pra consertar?** [`steam-deck/`](steam-deck/README.md) é a seção de manutenção total: modelos LCD/OLED e hardware completo, [`steam-deck/diagnostico.md`](steam-deck/diagnostico.md) (árvore de testes por sintoma — não liga, não carrega, sem imagem, drift, superaquece, bateria, WiFi, SSD, USB-C, loop de boot — do mais básico/menos intrusivo/mais barato ao mais complexo, com o que cada resultado indica), [`steam-deck/reparos.md`](steam-deck/reparos.md) (desmontar e trocar qualquer peça tintin por tintin: SSD, bateria, tela, analógico Hall, botões, ventoinha, placa; ferramentas, parafusos, tempo e dificuldade), [`steam-deck/pecas-e-precos.md`](steam-deck/pecas-e-precos.md) (preço BR verificado, onde comprar e o que NÃO serve entre LCD e OLED) e [`steam-deck/seguranca-e-fontes.md`](steam-deck/seguranca-e-fontes.md) (bateria de lítio, ESD, garantia/RMA no Brasil, quando não vale consertar e fontes/vídeos).
+
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
 ## Preferências do Ginzu (resumo)
@@ -140,6 +142,12 @@ arduino/
   eletronica-e-pecas.md    <- Ohm, sensores, relé, motor, display, solda, segurança elétrica
   projetos.md              <- 200 projetos do GitHub verificados, por categoria, com custo/dificuldade
   fontes.md                <- método, origem de preço/spec, o que não foi verificado
+steam-deck/
+  README.md                <- modelos LCD/OLED, hardware, SteamOS/BIOS, garantia, quando não consertar
+  diagnostico.md           <- árvore de testes por sintoma, básico/menos intrusivo/barato -> complexo
+  reparos.md               <- desmontar/trocar qualquer peça tintin por tintin, ferramentas e parafusos
+  pecas-e-precos.md        <- peça de reposição: preço BR, onde comprar, LCD x OLED o que não serve
+  seguranca-e-fontes.md    <- lítio/ESD, RMA Brasil, vender pra peças, fontes e vídeos de manutenção
 seguranca/
   README.md                <- red+blue juntos, regra de ouro, trilha de estudo, Artex
   pentest-ferramentas.md   <- Kali, Nmap, Burp, ZAP, Metasploit, sqlmap, Nuclei, AD
