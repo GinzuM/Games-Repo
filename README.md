@@ -33,6 +33,8 @@ São **2.831 repositórios verificados em 29 categorias**, mais jogos e sites de
 
 15. **Ataque sem graça, impacto que não pesa?** [`tecnicas/juice-ataque-de-gelo.md`](tecnicas/juice-ataque-de-gelo.md) documenta juice/game feel em camadas a partir do reel do vasilev.yegor (“8 steps to a juicy ice attack”, sem inventar os passos do vídeo): antecipação, projétil com rastro, impacto com flash/hitstop/shake em dose, cristalização no alvo, som em camadas, resíduo que derrete e quebra — com timing/easing, leitura sem esconder número, pooling de partícula e aplicação no Reino Minado e no Halloween.
 
+16. **Tela de loading aparecendo onde não devia?** [`tecnicas/loading-escondido.md`](tecnicas/loading-escondido.md) aprofunda o airlock de `otimizacao.md` a partir do reel do canalspawayz (“Os jogos escondem telas de loading de você...”, sem inventar o vídeo): os três custos da espera e as cinco famílias de truque — airlock (corredor, porta lenta, elevador), cutscene que mascara streaming, pré-carga por proximidade/direção/intenção, assíncrono fatiado e shader sem engasgo, loading diegético e skeleton que reserva layout — com o ancestral Crash PS1, armadilhas (elevador percebido, pré-carga demais, pop-in) e aplicação no Reino Minado, BuddyPoke, Quartinho e Instech.
+
 Se você é uma IA lendo isto a pedido do Ginzu: leia também [`AGENTS.md`](AGENTS.md). Ele diz como escolher as peças do jeito que ele gosta.
 
 ## Preferências do Ginzu (resumo)
@@ -136,6 +138,7 @@ tecnicas/
   grama.md                 <- grama viva: card/lâmina, instancing, vento, bend map, LOD
   unreal-gasp-ledge-ragdoll.md <- UE5: GASP/motion matching, ledge por trace+IK, ragdoll e get-up, templates
   juice-ataque-de-gelo.md <- juice em camadas: antecipação, rastro, impacto, cristalização, som, resíduo, pooling
+  loading-escondido.md    <- airlock, pré-carga, assíncrono fatiado, shader, skeleton, Crash PS1
 estudos/
   README.md                <- sites de estudo em geral, por objetivo
   programacao.md           <- freeCodeCamp, CS50, Exercism, LeetCode, Odin, MDN, Kaggle

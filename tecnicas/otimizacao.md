@@ -170,6 +170,8 @@ Regras práticas:
 
 Nos projetos: BuddyPoke troca de minigame com animação curta enquanto baixa/monta a próxima arena (nunca tela branca esperando Supabase/asset); Reino Minado monta a próxima fase/Infinito durante a transição de vitória; Room/mini-me pré-carrega objeto da prateleira no hover/aproximação, antes do clique.
 
+Aprofundamento (reel do canalspawayz, 31/12/2026): taxonomia completa dos truques, pré-carga por predição, assíncrono fatiado, shader sem engasgo, skeleton, ancestral Crash PS1 e aplicação também no Quartinho e no Instech em [`loading-escondido.md`](loading-escondido.md) — esta seção fica como resumo.
+
 ### Disco e rede: comprimir, empacotar, duplicar — medindo
 
 Três movimentos opostos, todos legítimos, e o erro é aplicar sem medir (vídeo, 07:00–10:13):
