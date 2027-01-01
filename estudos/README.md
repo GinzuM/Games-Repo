@@ -6,6 +6,8 @@ Verificado em 2026-12-29 nas páginas oficiais. Preço, vaga e catálogo mudam s
 
 ## Subdivisões
 
+- [`sites-de-estudo.md`](sites-de-estudo.md) — **comece por aqui**: panorama de todos os sites de estudo com a finalidade de cada um, quando usar e grátis × pago, incluindo a prática em laboratório (SadServers e cia.) junto dos sites de aula.
+
 - [`programacao.md`](programacao.md) — freeCodeCamp, CS50, Exercism, Codewars, LeetCode, The Odin Project, MDN, W3Schools, Roadmap.sh, Kaggle Learn.
 - [`redes-e-ti.md`](redes-e-ti.md) — Cisco NetAcad/Skills for All, Professor Messer (CompTIA), NIC.br/EGI, Linux Foundation.
 - [`idiomas.md`](idiomas.md) — Duolingo e Anki.
@@ -16,6 +18,7 @@ Verificado em 2026-12-29 nas páginas oficiais. Preço, vaga e catálogo mudam s
 
 ## Como usar, por objetivo
 
+- **"Pra que serve cada site de estudo?"** → `sites-de-estudo.md`: finalidade, quando usar e grátis × pago de todos, com o SadServers (servidor quebrado pra consertar) junto dos sites de prática.
 - **"Quero aprender a programar do zero"** → `programacao.md`: freeCodeCamp (tem português parcial) ou The Odin Project (só inglês, mão na massa); base de computação de verdade é o CS50.
 - **"Trabalho com rede/TI e quero base e certificação"** → `redes-e-ti.md`: NetAcad pra base com laboratório, NIC.br pra IPv6/BGP de verdade, Professor Messer pra CompTIA, Linux Foundation pro Linux.
 - **"Quero inglês (ou outro idioma)"** → `idiomas.md`: Duolingo pro hábito diário, Anki pra memorizar vocabulário e termo técnico.
