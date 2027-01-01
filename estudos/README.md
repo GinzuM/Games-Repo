@@ -7,6 +7,7 @@ Verificado em 2026-12-29 nas páginas oficiais. Preço, vaga e catálogo mudam s
 ## Subdivisões
 
 - [`sites-de-estudo.md`](sites-de-estudo.md) — **comece por aqui**: panorama de todos os sites de estudo com a finalidade de cada um, quando usar e grátis × pago, incluindo a prática em laboratório (SadServers e cia.) junto dos sites de aula.
+- [`trilha-ciberseguranca.md`](trilha-ciberseguranca.md) — a trilha dele em 7 passos (redes, Linux, código, web, defesa, cloud, projetos), sem recomeçar do zero: objetivo, recurso grátis verificado, laboratório, projeto e critério de avanço por passo.
 
 - [`programacao.md`](programacao.md) — freeCodeCamp, CS50, Exercism, Codewars, LeetCode, The Odin Project, MDN, W3Schools, Roadmap.sh, Kaggle Learn.
 - [`redes-e-ti.md`](redes-e-ti.md) — Cisco NetAcad/Skills for All, Professor Messer (CompTIA), NIC.br/EGI, Linux Foundation.
