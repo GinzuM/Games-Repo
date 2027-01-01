@@ -174,6 +174,7 @@ seguranca/
   nmap-referencia.md       <- Nmap completo: 97 comandos, NSE defensivo, ndiff, auditoria semanal da própria rede
   wifi-ferramentas-do-post.md <- 5 ferramentas Wi-Fi (Aircrack-ng/Wifite/Kismet/Wireshark/Fing), lab isolado, checklist WPA3
   verificar-proprio-android.md <- alguém conectado no meu celular? checagem completa
+  mapa-61-ferramentas.md  <- 61 ferramentas em 8 categorias: 41 já documentadas, 20 novas, uma por vez na trilha
 ```
 
 Mantido pelo Ginzu com o Labubu. Contagem e categorias conferidas em 20/12/2026.
