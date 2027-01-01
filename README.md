@@ -176,7 +176,7 @@ seguranca/
   wifi-ferramentas-do-post.md <- 5 ferramentas Wi-Fi (Aircrack-ng/Wifite/Kismet/Wireshark/Fing), lab isolado, checklist WPA3
   verificar-proprio-android.md <- alguém conectado no meu celular? checagem completa
   mapa-61-ferramentas.md  <- 61 ferramentas em 8 categorias: 41 já documentadas, 20 novas, uma por vez na trilha
-  flipper-no-celular.md   <- Dolphy/FlipperDroid: limite físico do celular, APK só com hash e aparelho de teste
+  flipper-no-celular.md   <- Dolphy/FlipperDroid auditados no código: nenhum no celular principal, alternativas seguras por função
 ```
 
 Mantido pelo Ginzu com o Labubu. Contagem e categorias conferidas em 20/12/2026.
