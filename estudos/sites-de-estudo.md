@@ -60,7 +60,7 @@ Aqui não é assistir aula: é **fazer**, com máquina de verdade e teste cobran
 | **Alura** | Catálogo de formação em tecnologia em português | Só assinando; ação aberta pontual não libera catálogo | Pago (assinatura) |
 | **SENAI Play** | Microcurso industrial/tecnologia/gestão | Conteúdo rápido em português | Estudar grátis; avaliação/certificado pagos |
 
-Curso grátis de post de rede social, conferido um por um (Python EV.G/ENAP, Cibersegurança Cisco, IA generativa IBM, Inteligência Emocional Sebrae, Lógica IFRS — certificado de verdade × badge Credly): [`cursos-gratuitos-do-post.md`](cursos-gratuitos-do-post.md).
+Curso grátis de post de rede social, conferido um por um: [`cursos-gratuitos-do-post.md`](cursos-gratuitos-do-post.md) (Python EV.G/ENAP, Cibersegurança Cisco, IA generativa IBM, Inteligência Emocional Sebrae, Lógica IFRS — certificado de verdade × badge Credly) e [`nove-cursos-do-post.md`](nove-cursos-do-post.md) (IBM Data Analysis/SQL, DataCamp pago, AWS Prompt Engineering sem certificado, CS50 11 semanas, Microsoft Python fora do catálogo, Cisco Data Science badge, simulações Forage Deloitte/Siemens — só SQL e prompt entram na trilha).
 
 ## Planos e roadmaps de cibersegurança no GitHub — detalhe em [`../seguranca/repos-de-estudo-do-post.md`](../seguranca/repos-de-estudo-do-post.md)
 

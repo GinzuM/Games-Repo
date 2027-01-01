@@ -16,6 +16,7 @@ Verificado em 2026-12-29 nas páginas oficiais. Preço, vaga e catálogo mudam s
 - [`faculdade-aberta.md`](faculdade-aberta.md) — Coursera, edX, MIT OpenCourseWare, Fundação Estudar/Na Prática, Sebrae, FGV, Escola Virtual Bradesco, DIO, Alura, SENAI Play.
 - [`tecnicas-de-estudo.md`](tecnicas-de-estudo.md) — repetição espaçada, Pomodoro, prática ativa e como montar a rotina sem virar colecionador de curso.
 - [`cursos-gratuitos-do-post.md`](cursos-gratuitos-do-post.md) — os 5 cursos gratuitos do carrossel do @landerandrade verificados na fonte (Python EV.G/ENAP, Cibersegurança Cisco, IA generativa IBM, Inteligência Emocional Sebrae, Lógica IFRS): o que é certificado de verdade, o que é badge Credly, prazos e ordem um por semana.
+- [`nove-cursos-do-post.md`](nove-cursos-do-post.md) — os 9 cursos/simulações "com certificado" do carrossel do @fabianocarvalhojr verificados na fonte: a promessa de 9 dias não se sustenta (CS50 sozinho são 11 semanas), DataCamp exige Premium, Microsoft Python saiu do catálogo, Forage é simulação e não estágio; só SQL IBM e Prompt Engineering AWS entram na trilha dele.
 
 ## Como usar, por objetivo
 
@@ -26,7 +27,7 @@ Verificado em 2026-12-29 nas páginas oficiais. Preço, vaga e catálogo mudam s
 - **"Minha matemática tá fraca"** → `matematica-e-ciencias.md`: Khan Academy em português, alinhada à BNCC — a base que aparece em subnetting, porcentagem e lógica.
 - **"Quero curso com certificado grátis em português"** → `faculdade-aberta.md`: Escola Virtual Bradesco, Sebrae, Na Prática e bootcamp gratuito da DIO. FGV dá declaração de participação, não certificado.
 - **"Começo tudo e não termino nada"** → `tecnicas-de-estudo.md` antes de abrir mais uma aba.
-- **"Vi um post com curso grátis com certificado, é verdade?"** → `cursos-gratuitos-do-post.md`: os cinco do carrossel são grátis mesmo, mas Cisco e IBM entregam badge/credencial digital, não certificado PDF.
+- **"Vi um post com curso grátis com certificado, é verdade?"** → `cursos-gratuitos-do-post.md` (os cinco são grátis mesmo, Cisco e IBM entregam badge) e `nove-cursos-do-post.md` (os nove do outro carrossel: nem todos grátis, nem todos certificado, e 9 dias não fecha).
 
 ## A regra de ouro do estudo grátis
 
