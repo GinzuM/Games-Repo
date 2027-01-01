@@ -61,8 +61,29 @@ A legenda do post acerta: um por vez. Ordem sugerida pro Ginzu, que já trabalha
 
 Regra de avanço: só passa pro próximo quando conseguir explicar o anterior sem abrir o repo — o que é, onde falha e qual defesa enxerga. Se não explica, ainda é consulta, não conhecimento.
 
+## Adendo 2027-01-01 — três planos de estudo do carrossel do fabianocarvalhojr
+
+Outro post, mesma pergunta ("onde estudo de graça?"), resposta diferente: em vez de referência de consulta, são **planos/roadmaps** — mapa de ordem, não conteúdo. Verificados no GitHub público em 2027-01-01. Eles também estão junto dos sites de estudo, com finalidade de cada um, em [`../estudos/sites-de-estudo.md`](../estudos/sites-de-estudo.md).
+
+### 90DaysOfCyberSecurity — o calendário
+
+[farhanashrafdev/90DaysOfCyberSecurity](https://github.com/farhanashrafdev/90DaysOfCyberSecurity) (MIT, ~22,5 mil estrelas; último commit 2026-09-06): plano em blocos de dias — Network+ (1–7), Security+ (8–14), Linux (15–28), Python (29–42), análise de tráfego (43–56), Git (57–63), ELK (64–70), nuvem (71–77), revisão/prática (78–84), hacking (85–90) e até currículo/candidatura (91–95). **Versão em português existe de verdade** (`translations/portuguese`), mas é tradução resumida e sem acento do README — o material linkado continua quase todo em inglês. Entrega ordem e hábito diário; não entrega profundidade: uma semana pra Network+ inteiro é passeio, não estudo, pra quem já trabalha com rede.
+
+### security-study-plan — o mapa por função
+
+[jassics/security-study-plan](https://github.com/jassics/security-study-plan) (**sem licença declarada**, ~5,4 mil estrelas; commit 2026-12-13): **25 planos**, um por função — pentest web, AppSec, API, cloud (AWS/Azure/GCP), DevSecOps, blue team detecção/resposta, rede, mobile, Kubernetes, Docker, criptografia, GRC, IAM, threat modeling e mais. Inglês. É o mais útil dos três pra quem já sabe onde quer chegar: escolhe a função e segue aquele plano, ignorando os outros 24. Sem licença = ler e estudar à vontade, não republicar o conteúdo como seu.
+
+### Cybersecurity-Mastery-Roadmap — a enciclopédia de links
+
+[Hamed233/Cybersecurity-Mastery-Roadmap](https://github.com/Hamed233/Cybersecurity-Mastery-Roadmap) (**sem licença declarada**, ~4,1 mil estrelas; criado em 2025-04, último merge 2026-07-23): um README gigante (~83 KB) do iniciante ao avançado, com recurso curado por tópico e orientação de carreira. Inglês. Entrega panorama e link; o risco é o de sempre em roadmap gigante — colecionar tópico sem praticar nenhum.
+
+### Veredito: não empilhar plano em cima de plano
+
+O Ginzu já tem ordem própria neste repo — a trilha em fases do [`README.md`](README.md) desta seção, a ordem um-por-vez dos cinco repos acima, os [100 comandos](comandos-essenciais-lab.md), o [Nmap](nmap-referencia.md) e o SadServers. Plano novo por cima disso vira paralisia de mapa. Uso certo dos três: **90Days** só como calendário de hábito se um dia faltar ritmo (pulando os blocos que ele já vive no trabalho); **security-study-plan** como consulta quando escolher ênfase (red ou blue) e quiser o checklist da função; **Mastery-Roadmap** como índice de link quando um tópico específico aparecer. Um mapa manda — e o que manda é o da casa, porque foi montado pra realidade dele.
+
 ## Fontes
 
 - Repositórios verificados no GitHub público em 2026-12-30: swisskyrepo/PayloadsAllTheThings, danielmiessler/SecLists, jivoi/awesome-osint, HackTricks-wiki/hacktricks (dono, descrição, atividade e estrelas conferidos na data).
 - OWASP: owasp.org — Top 10, Cheat Sheet Series, Web Security Testing Guide e ASVS como projetos distintos da fundação.
 - Post de origem: carrossel do sidneyrodrigobr sobre estudar cibersegurança no GitHub, um por vez, laboratório próprio e autorização.
+- Adendo verificado em 2027-01-01: farhanashrafdev/90DaysOfCyberSecurity (MIT, tradução em português resumida), jassics/security-study-plan (25 planos por função, sem licença), Hamed233/Cybersecurity-Mastery-Roadmap (README único, sem licença) — dono, licença, atividade, idioma e estrutura conferidos na data. Post de origem: carrossel do fabianocarvalhojr, 3 repositórios pra estudar cibersegurança de graça.

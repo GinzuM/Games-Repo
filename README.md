@@ -172,6 +172,7 @@ seguranca/
   labs-e-treino.md         <- DVWA, Juice Shop, WebGoat, THM, HTB, PortSwigger, SadServers, Hacker101, pwn.college, CTF
   osint-pessoas.md         <- própria exposição, Sherlock/Maigret, EXIF, LGPD
   nmap-referencia.md       <- Nmap completo: 97 comandos, NSE defensivo, ndiff, auditoria semanal da própria rede
+  wifi-ferramentas-do-post.md <- 5 ferramentas Wi-Fi (Aircrack-ng/Wifite/Kismet/Wireshark/Fing), lab isolado, checklist WPA3
   verificar-proprio-android.md <- alguém conectado no meu celular? checagem completa
 ```
 

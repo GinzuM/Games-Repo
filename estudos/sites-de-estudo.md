@@ -62,6 +62,16 @@ Aqui não é assistir aula: é **fazer**, com máquina de verdade e teste cobran
 
 Curso grátis de post de rede social, conferido um por um (Python EV.G/ENAP, Cibersegurança Cisco, IA generativa IBM, Inteligência Emocional Sebrae, Lógica IFRS — certificado de verdade × badge Credly): [`cursos-gratuitos-do-post.md`](cursos-gratuitos-do-post.md).
 
+## Planos e roadmaps de cibersegurança no GitHub — detalhe em [`../seguranca/repos-de-estudo-do-post.md`](../seguranca/repos-de-estudo-do-post.md)
+
+Mapa de ordem, não conteúdo: dizem o que estudar em que sequência e linkam pra fora. Verificados em 2027-01-01. Regra da casa: **não empilhar plano em cima de plano** — a ordem que manda é a trilha do repertório; estes entram como calendário, checklist de função ou índice de link.
+
+| Repo | Finalidade | Quando usar | Grátis × pago |
+|---|---|---|---|
+| **90DaysOfCyberSecurity** (farhanashrafdev) | Calendário de 90 dias em blocos: Network+, Security+, Linux, Python, tráfego, Git, ELK, nuvem, hacking, currículo | Quando faltar ritmo/hábito diário; pular bloco que já vive no trabalho | Grátis, MIT; **versão em português existe** mas resumida e sem acento, material linkado em inglês |
+| **security-study-plan** (jassics) | **25 planos por função**: pentest web, AppSec, cloud, DevSecOps, blue team, rede, mobile, GRC… | Ao escolher ênfase (red/blue) e querer o checklist daquela função — um plano, não os 25 | Grátis pra ler/estudar, inglês, **sem licença declarada** (não republicar como seu) |
+| **Cybersecurity-Mastery-Roadmap** (Hamed233) | README gigante do iniciante ao avançado, recurso curado por tópico + carreira | Índice de link quando um tópico específico aparecer | Grátis pra ler/estudar, inglês, **sem licença declarada**; risco de colecionar tópico sem praticar |
+
 ## Idiomas, base e método
 
 | Site | Finalidade | Quando usar | Grátis × pago |
