@@ -169,6 +169,7 @@ seguranca/
   defesa-blue-team.md      <- Wazuh, Zeek, Suricata, Sigma, YARA, ATT&CK, mini-SOC
   labs-e-treino.md         <- DVWA, Juice Shop, WebGoat, THM, HTB, PortSwigger, Hacker101, pwn.college, CTF
   osint-pessoas.md         <- própria exposição, Sherlock/Maigret, EXIF, LGPD
+  nmap-referencia.md       <- Nmap completo: 97 comandos, NSE defensivo, ndiff, auditoria semanal da própria rede
   verificar-proprio-android.md <- alguém conectado no meu celular? checagem completa
 ```
 
